@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_168",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 8201.77,
+    "contrast_score": 59.47,
+    "brightness_score": 235.75,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "AEON CO ,",
+    "raw_value": null,
+    "confidence": 0.8754,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-22",
+    "raw_value": "22/03/2018",
+    "confidence": 0.8204,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "AEON CO ,",
+        "raw_value": null,
+        "confidence": 0.6531,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6531,
+        "review_required": true
+      },
+      "confidence": 0.6531,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(M) BHD ,",
+        "raw_value": null,
+        "confidence": 0.3791,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3791,
+        "review_required": true
+      },
+      "confidence": 0.3791,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(126926-H)",
+        "raw_value": null,
+        "confidence": 0.6631,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6631,
+        "review_required": true
+      },
+      "confidence": 0.6631,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "3 FLOOR ,",
+        "raw_value": null,
+        "confidence": 0.7337,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7337,
+        "review_required": false
+      },
+      "confidence": 0.7337,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "AEON  TAMAN MALURI SC",
+        "raw_value": null,
+        "confidence": 0.5294,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5294,
+        "review_required": true
+      },
+      "confidence": 0.5294,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 5.57,
+    "raw_value": null,
+    "confidence": 0.8729,
+    "review_required": false
+  },
+  "overall_confidence": 0.8562,
+  "review_required": false
+}

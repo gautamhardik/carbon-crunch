@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_002",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1521.64,
+    "contrast_score": 65.18,
+    "brightness_score": 131.39,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "TRADER JOE'$",
+    "raw_value": null,
+    "confidence": 0.8503,
+    "review_required": false
+  },
+  "date": {
+    "value": "2014-06-28",
+    "raw_value": "06-28-2014",
+    "confidence": 0.7953,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "TRADER JOE'$",
+        "raw_value": null,
+        "confidence": 0.4787,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4787,
+        "review_required": true
+      },
+      "confidence": 0.4787,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "2001,Greenvi Ile Ave",
+        "raw_value": null,
+        "confidence": 0.6643,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6643,
+        "review_required": true
+      },
+      "confidence": 0.6643,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Da| Ias",
+        "raw_value": null,
+        "confidence": 0.3835,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3835,
+        "review_required": true
+      },
+      "confidence": 0.3835,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "75206",
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "confidence": 1.0,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Store #403",
+        "raw_value": null,
+        "confidence": 0.9044,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9044,
+        "review_required": false
+      },
+      "confidence": 0.9044,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 4683.0,
+    "raw_value": null,
+    "confidence": 0.8478,
+    "review_required": false
+  },
+  "overall_confidence": 0.8311,
+  "review_required": false
+}

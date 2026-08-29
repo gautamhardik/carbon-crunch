@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_014",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 12637.21,
+    "contrast_score": 69.95,
+    "brightness_score": 223.98,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "DOLLAR TREE",
+    "raw_value": null,
+    "confidence": 0.847,
+    "review_required": false
+  },
+  "date": {
+    "value": "2022-09-17",
+    "raw_value": "9/17/22",
+    "confidence": 0.792,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "DOLLAR TREE",
+        "raw_value": null,
+        "confidence": 0.9853,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9853,
+        "review_required": false
+      },
+      "confidence": 0.9853,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Store# 156",
+        "raw_value": null,
+        "confidence": 0.6319,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6319,
+        "review_required": true
+      },
+      "confidence": 0.6319,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(517) 993-0356",
+        "raw_value": null,
+        "confidence": 0.7388,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7388,
+        "review_required": false
+      },
+      "confidence": 0.7388,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "1941 W Grand River Ave.",
+        "raw_value": null,
+        "confidence": 0.773,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.773,
+        "review_required": false
+      },
+      "confidence": 0.773,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Suite 101",
+        "raw_value": null,
+        "confidence": 0.991,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.991,
+        "review_required": false
+      },
+      "confidence": 0.991,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 1.82,
+    "raw_value": null,
+    "confidence": 0.8445,
+    "review_required": false
+  },
+  "overall_confidence": 0.8278,
+  "review_required": false
+}

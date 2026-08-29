@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_012",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1675.97,
+    "contrast_score": 42.8,
+    "brightness_score": 130.92,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "walnart_",
+    "raw_value": null,
+    "confidence": 0.833,
+    "review_required": false
+  },
+  "date": {
+    "value": "2021-10-16",
+    "raw_value": "10/16/21",
+    "confidence": 0.778,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Give",
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "confidence": 1.0,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "us  feedback",
+        "raw_value": null,
+        "confidence": 0.712,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.712,
+        "review_required": false
+      },
+      "confidence": 0.712,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "survey",
+        "raw_value": null,
+        "confidence": 0.7729,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7729,
+        "review_required": false
+      },
+      "confidence": 0.7729,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Thank youfeID",
+        "raw_value": null,
+        "confidence": 0.4065,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4065,
+        "review_required": true
+      },
+      "confidence": 0.4065,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "{7ODRSJ99F3X",
+        "raw_value": null,
+        "confidence": 0.2023,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2023,
+        "review_required": true
+      },
+      "confidence": 0.2023,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 35.05,
+    "raw_value": null,
+    "confidence": 0.8305,
+    "review_required": false
+  },
+  "overall_confidence": 0.8138,
+  "review_required": false
+}

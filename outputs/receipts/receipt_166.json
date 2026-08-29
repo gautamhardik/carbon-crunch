@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_166",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2741.0,
+    "contrast_score": 47.37,
+    "brightness_score": 188.36,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "MYDIN",
+    "raw_value": null,
+    "confidence": 0.8386,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-04-02",
+    "raw_value": "4/02/2017",
+    "confidence": 0.7836,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "MYDIN",
+        "raw_value": null,
+        "confidence": 0.9459,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9459,
+        "review_required": false
+      },
+      "confidence": 0.9459,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TRI  SHAAS SDN BHD (728515-H)",
+        "raw_value": null,
+        "confidence": 0.6075,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6075,
+        "review_required": true
+      },
+      "confidence": 0.6075,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "MYDIN MART  SRI  MUDA",
+        "raw_value": null,
+        "confidence": 0.3569,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3569,
+        "review_required": true
+      },
+      "confidence": 0.3569,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "4-20 , Jalan Ria 25/62 Taman Srj Muda",
+        "raw_value": null,
+        "confidence": 0.7685,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7685,
+        "review_required": false
+      },
+      "confidence": 0.7685,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Saksyen 25,",
+        "raw_value": null,
+        "confidence": 0.4029,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4029,
+        "review_required": true
+      },
+      "confidence": 0.4029,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "raw_value": null,
+    "confidence": 0.8361,
+    "review_required": false
+  },
+  "overall_confidence": 0.8194,
+  "review_required": false
+}

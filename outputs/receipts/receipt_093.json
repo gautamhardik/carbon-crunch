@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_093",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2442.91,
+    "contrast_score": 21.96,
+    "brightness_score": 252.56,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "Hozt]'",
+    "raw_value": null,
+    "confidence": 0.7385,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4835,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Hozt]'",
+        "raw_value": null,
+        "confidence": 0.2101,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2101,
+        "review_required": true
+      },
+      "confidence": 0.2101,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "@NHAKKA INTERNATIONAL SDNBHD",
+        "raw_value": null,
+        "confidence": 0.5534,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5534,
+        "review_required": true
+      },
+      "confidence": 0.5534,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(e67388-1jj",
+        "raw_value": null,
+        "confidence": 0.1026,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1026,
+        "review_required": true
+      },
+      "confidence": 0.1026,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "\"12; Jalan Tampoi7i4 Kawasan Perncuslian",
+        "raw_value": null,
+        "confidence": 0.1418,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1418,
+        "review_required": true
+      },
+      "confidence": 0.1418,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Tampol,gj200 Johor Bahru; iohor",
+        "raw_value": null,
+        "confidence": 0.3207,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3207,
+        "review_required": true
+      },
+      "confidence": 0.3207,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 52.2,
+    "raw_value": null,
+    "confidence": 0.736,
+    "review_required": false
+  },
+  "overall_confidence": 0.6527,
+  "review_required": true
+}

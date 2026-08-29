@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_083",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 3339.55,
+    "contrast_score": 21.48,
+    "brightness_score": 252.66,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "Reg",
+    "raw_value": null,
+    "confidence": 0.7136,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4586,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "[ozo62:",
+        "raw_value": null,
+        "confidence": 0.31,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.31,
+        "review_required": true
+      },
+      "confidence": 0.31,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "IWARAKUYA PERMASCITY SDN BHp",
+        "raw_value": null,
+        "confidence": 0.4221,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4221,
+        "review_required": true
+      },
+      "confidence": 0.4221,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Reg",
+        "raw_value": null,
+        "confidence": 0.9964,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9964,
+        "review_required": false
+      },
+      "confidence": 0.9964,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "'PenA3 3HARA",
+        "raw_value": null,
+        "confidence": 0.0259,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0259,
+        "review_required": true
+      },
+      "confidence": 0.0259,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "#JALAN",
+        "raw_value": null,
+        "confidence": 0.9903,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9903,
+        "review_required": false
+      },
+      "confidence": 0.9903,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 90.0,
+    "raw_value": null,
+    "confidence": 0.7111,
+    "review_required": false
+  },
+  "overall_confidence": 0.6278,
+  "review_required": true
+}

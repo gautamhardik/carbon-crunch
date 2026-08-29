@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_085",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 3997.19,
+    "contrast_score": 25.34,
+    "brightness_score": 251.87,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "YHM Aeon Tebrau City",
+    "raw_value": null,
+    "confidence": 0.8533,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-11-03",
+    "raw_value": "11/03/2018",
+    "confidence": 0.7983,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "96064",
+        "raw_value": null,
+        "confidence": 0.1126,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1126,
+        "review_required": true
+      },
+      "confidence": 0.1126,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "YHM Aeon Tebrau City",
+        "raw_value": null,
+        "confidence": 0.9512,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9512,
+        "review_required": false
+      },
+      "confidence": 0.9512,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "8117 , Second Floor _",
+        "raw_value": null,
+        "confidence": 0.6069,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6069,
+        "review_required": true
+      },
+      "confidence": 0.6069,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Aeon Tebrau City ,",
+        "raw_value": null,
+        "confidence": 0.7369,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7369,
+        "review_required": false
+      },
+      "confidence": 0.7369,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "1,_ Jalan Desa_Tebrau;",
+        "raw_value": null,
+        "confidence": 0.7325,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7325,
+        "review_required": false
+      },
+      "confidence": 0.7325,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 49.7,
+    "raw_value": null,
+    "confidence": 0.8508,
+    "review_required": false
+  },
+  "overall_confidence": 0.8341,
+  "review_required": false
+}

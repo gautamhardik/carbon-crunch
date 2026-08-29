@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_147",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 321.59,
+    "contrast_score": 37.28,
+    "brightness_score": 241.17,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "BANDARPUTERL",
+    "raw_value": null,
+    "confidence": 0.7705,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.5155,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "EVERGREEN LiGHT SDN BhD",
+        "raw_value": null,
+        "confidence": 0.2569,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2569,
+        "review_required": true
+      },
+      "confidence": 0.2569,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(877859U)",
+        "raw_value": null,
+        "confidence": 0.2876,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2876,
+        "review_required": true
+      },
+      "confidence": 0.2876,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "NOj  LANPUTERI7/4,",
+        "raw_value": null,
+        "confidence": 0.1481,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1481,
+        "review_required": true
+      },
+      "confidence": 0.1481,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BANDARPUTERL",
+        "raw_value": null,
+        "confidence": 0.9213,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9213,
+        "review_required": false
+      },
+      "confidence": 0.9213,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "47100PucKonc BELANGOR",
+        "raw_value": null,
+        "confidence": 0.3449,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3449,
+        "review_required": true
+      },
+      "confidence": 0.3449,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 56.0,
+    "raw_value": null,
+    "confidence": 0.768,
+    "review_required": false
+  },
+  "overall_confidence": 0.6847,
+  "review_required": true
+}

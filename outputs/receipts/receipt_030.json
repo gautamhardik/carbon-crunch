@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_030",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 3906.26,
+    "contrast_score": 41.27,
+    "brightness_score": 241.8,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "tan chay yee",
+    "raw_value": null,
+    "confidence": 0.8631,
+    "review_required": false
+  },
+  "date": {
+    "value": "2019-02-01",
+    "raw_value": "02/01/2019",
+    "confidence": 0.8081,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "tan chay yee",
+        "raw_value": null,
+        "confidence": 0.7645,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7645,
+        "review_required": false
+      },
+      "confidence": 0.7645,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "OJC MARKETING SDN BHD",
+        "raw_value": null,
+        "confidence": 0.9938,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9938,
+        "review_required": false
+      },
+      "confidence": 0.9938,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Roc NO: 538358-H",
+        "raw_value": null,
+        "confidence": 0.5747,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5747,
+        "review_required": true
+      },
+      "confidence": 0.5747,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "NO 2 & 4 JALAN BAYU 4",
+        "raw_value": null,
+        "confidence": 0.556,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.556,
+        "review_required": true
+      },
+      "confidence": 0.556,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BANDAR SERI ALAM;",
+        "raw_value": null,
+        "confidence": 0.9152,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9152,
+        "review_required": false
+      },
+      "confidence": 0.9152,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 170.0,
+    "raw_value": null,
+    "confidence": 0.8606,
+    "review_required": false
+  },
+  "overall_confidence": 0.8439,
+  "review_required": false
+}

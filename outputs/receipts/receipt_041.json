@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_041",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 472.61,
+    "contrast_score": 25.18,
+    "brightness_score": 219.22,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "SWC ENTERPRISE SDN BHD",
+    "raw_value": null,
+    "confidence": 0.9063,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-08-01",
+    "raw_value": "08/01/2018",
+    "confidence": 0.8513,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SWC ENTERPRISE SDN BHD",
+        "raw_value": null,
+        "confidence": 0.9884,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9884,
+        "review_required": false
+      },
+      "confidence": 0.9884,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(1125830-V)",
+        "raw_value": null,
+        "confidence": 0.9937,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9937,
+        "review_required": false
+      },
+      "confidence": 0.9937,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO,",
+        "raw_value": null,
+        "confidence": 0.2073,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2073,
+        "review_required": true
+      },
+      "confidence": 0.2073,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "5-7 ,",
+        "raw_value": null,
+        "confidence": 0.5586,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5586,
+        "review_required": true
+      },
+      "confidence": 0.5586,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Jalan Mahagoni 7/1,",
+        "raw_value": null,
+        "confidence": 0.9253,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9253,
+        "review_required": false
+      },
+      "confidence": 0.9253,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 8.0,
+    "raw_value": null,
+    "confidence": 0.9038,
+    "review_required": false
+  },
+  "overall_confidence": 0.8871,
+  "review_required": false
+}

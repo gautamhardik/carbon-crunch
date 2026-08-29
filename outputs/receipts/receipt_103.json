@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_103",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2322.41,
+    "contrast_score": 20.85,
+    "brightness_score": 252.77,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "Abzilz:",
+    "raw_value": null,
+    "confidence": 0.7234,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4684,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "JUNHAKKA INTERNATIONAL SDNBHP",
+        "raw_value": null,
+        "confidence": 0.2278,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2278,
+        "review_required": true
+      },
+      "confidence": 0.2278,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "22 Mar 20j8",
+        "raw_value": null,
+        "confidence": 0.7477,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7477,
+        "review_required": false
+      },
+      "confidence": 0.7477,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "887388-U)",
+        "raw_value": null,
+        "confidence": 0.8293,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8293,
+        "review_required": false
+      },
+      "confidence": 0.8293,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "{12 Jalal Tampol 34Kawasam Perndustlan:",
+        "raw_value": null,
+        "confidence": 0.2203,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2203,
+        "review_required": true
+      },
+      "confidence": 0.2203,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "ampol,31200 Johor Bahru Jahor}",
+        "raw_value": null,
+        "confidence": 0.2573,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2573,
+        "review_required": true
+      },
+      "confidence": 0.2573,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 57.6,
+    "raw_value": null,
+    "confidence": 0.7209,
+    "review_required": false
+  },
+  "overall_confidence": 0.6376,
+  "review_required": true
+}

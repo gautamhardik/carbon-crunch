@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_164",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2375.75,
+    "contrast_score": 45.55,
+    "brightness_score": 190.79,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "Seksyen 25,",
+    "raw_value": null,
+    "confidence": 0.8713,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-03-13",
+    "raw_value": "13/03/2017",
+    "confidence": 0.8163,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "TRI SHAAS SDN BHD (728515-M)",
+        "raw_value": null,
+        "confidence": 0.433,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.433,
+        "review_required": true
+      },
+      "confidence": 0.433,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "MYoIn MART SRI MUDA",
+        "raw_value": null,
+        "confidence": 0.4115,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4115,
+        "review_required": true
+      },
+      "confidence": 0.4115,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "420 , Jalan Ria 25/62 Taman Sri Muda",
+        "raw_value": null,
+        "confidence": 0.7363,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7363,
+        "review_required": false
+      },
+      "confidence": 0.7363,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Seksyen 25,",
+        "raw_value": null,
+        "confidence": 0.9207,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9207,
+        "review_required": false
+      },
+      "confidence": 0.9207,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "40400 Shah ATam Selangor",
+        "raw_value": null,
+        "confidence": 0.8434,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8434,
+        "review_required": false
+      },
+      "confidence": 0.8434,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "raw_value": null,
+    "confidence": 0.8688,
+    "review_required": false
+  },
+  "overall_confidence": 0.8521,
+  "review_required": false
+}

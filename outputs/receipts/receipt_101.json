@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_101",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2451.18,
+    "contrast_score": 19.82,
+    "brightness_score": 252.91,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "A,",
+    "raw_value": null,
+    "confidence": 0.7484,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-22",
+    "raw_value": "22-03-2018",
+    "confidence": 0.6934,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'(p303",
+        "raw_value": null,
+        "confidence": 0.1364,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1364,
+        "review_required": true
+      },
+      "confidence": 0.1364,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Slx",
+        "raw_value": null,
+        "confidence": 0.2355,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2355,
+        "review_required": true
+      },
+      "confidence": 0.2355,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SeFoinn Enteapriery",
+        "raw_value": null,
+        "confidence": 0.082,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.082,
+        "review_required": true
+      },
+      "confidence": 0.082,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "866;",
+        "raw_value": null,
+        "confidence": 0.6792,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6792,
+        "review_required": true
+      },
+      "confidence": 0.6792,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'No J48 16 Jalan ]",
+        "raw_value": null,
+        "confidence": 0.1384,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1384,
+        "review_required": true
+      },
+      "confidence": 0.1384,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 21.0,
+    "raw_value": null,
+    "confidence": 0.7459,
+    "review_required": false
+  },
+  "overall_confidence": 0.7292,
+  "review_required": false
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_058",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1127.95,
+    "contrast_score": 34.17,
+    "brightness_score": 245.04,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "UROKO JAPANESE CUISINE SDN BHD",
+    "raw_value": null,
+    "confidence": 0.906,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-20",
+    "raw_value": "20/03/2018",
+    "confidence": 0.851,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "waS.",
+        "raw_value": null,
+        "confidence": 0.1417,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1417,
+        "review_required": true
+      },
+      "confidence": 0.1417,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "UROKO JAPANESE CUISINE SDN BHD",
+        "raw_value": null,
+        "confidence": 0.9906,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9906,
+        "review_required": false
+      },
+      "confidence": 0.9906,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "224-1, JALAN 17/54,",
+        "raw_value": null,
+        "confidence": 0.9453,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9453,
+        "review_required": false
+      },
+      "confidence": 0.9453,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "SECTION 17,",
+        "raw_value": null,
+        "confidence": 0.675,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.675,
+        "review_required": true
+      },
+      "confidence": 0.675,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "46400 PETALING JAYA,",
+        "raw_value": null,
+        "confidence": 0.6439,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6439,
+        "review_required": true
+      },
+      "confidence": 0.6439,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 53.0,
+    "raw_value": null,
+    "confidence": 0.9035,
+    "review_required": false
+  },
+  "overall_confidence": 0.8868,
+  "review_required": false
+}

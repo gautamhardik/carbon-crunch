@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_091",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 7334.71,
+    "contrast_score": 34.03,
+    "brightness_score": 249.19,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "RESTAURANT",
+    "raw_value": null,
+    "confidence": 0.8505,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-03",
+    "raw_value": "03 Mar 18",
+    "confidence": 0.7955,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Aoz662",
+        "raw_value": null,
+        "confidence": 0.4466,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4466,
+        "review_required": true
+      },
+      "confidence": 0.4466,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "RESTAURANT",
+        "raw_value": null,
+        "confidence": 0.9776,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9776,
+        "review_required": false
+      },
+      "confidence": 0.9776,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TONY  ROMA '5 AECN TEARAU CITY",
+        "raw_value": null,
+        "confidence": 0.3844,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3844,
+        "review_required": true
+      },
+      "confidence": 0.3844,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "GRAND  COMPANIONS  SON BHD  (285560-H)",
+        "raw_value": null,
+        "confidence": 0.6111,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6111,
+        "review_required": true
+      },
+      "confidence": 0.6111,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Lot G112, AEON MALL TEERAU City",
+        "raw_value": null,
+        "confidence": 0.5574,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5574,
+        "review_required": true
+      },
+      "confidence": 0.5574,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 269.4,
+    "raw_value": null,
+    "confidence": 0.848,
+    "review_required": false
+  },
+  "overall_confidence": 0.8313,
+  "review_required": false
+}

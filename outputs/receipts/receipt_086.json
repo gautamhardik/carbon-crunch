@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_086",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 339.66,
+    "contrast_score": 15.08,
+    "brightness_score": 250.97,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "TAP",
+    "raw_value": null,
+    "confidence": 0.7721,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.5171,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "BREWERY",
+        "raw_value": null,
+        "confidence": 0.8962,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8962,
+        "review_required": false
+      },
+      "confidence": 0.8962,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TAP",
+        "raw_value": null,
+        "confidence": 0.9105,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9105,
+        "review_required": false
+      },
+      "confidence": 0.9105,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Dwner by Castle: Blie: S7B",
+        "raw_value": null,
+        "confidence": 0.3244,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3244,
+        "review_required": true
+      },
+      "confidence": 0.3244,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "11035683-T)!",
+        "raw_value": null,
+        "confidence": 0.1655,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1655,
+        "review_required": true
+      },
+      "confidence": 0.1655,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "GST %o",
+        "raw_value": null,
+        "confidence": 0.3107,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3107,
+        "review_required": true
+      },
+      "confidence": 0.3107,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 179.0,
+    "raw_value": null,
+    "confidence": 0.7696,
+    "review_required": false
+  },
+  "overall_confidence": 0.6863,
+  "review_required": true
+}

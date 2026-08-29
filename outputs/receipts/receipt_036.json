@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_036",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1252.37,
+    "contrast_score": 40.48,
+    "brightness_score": 240.21,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "190",
+    "raw_value": null,
+    "confidence": 0.8727,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-01-18",
+    "raw_value": "18/01/2018",
+    "confidence": 0.8177,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "4 prFz.",
+        "raw_value": null,
+        "confidence": 0.1024,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1024,
+        "review_required": true
+      },
+      "confidence": 0.1024,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Gerbang Alaf Restaurants Sdn Bhd",
+        "raw_value": null,
+        "confidence": 0.5263,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5263,
+        "review_required": true
+      },
+      "confidence": 0.5263,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(65351-M)",
+        "raw_value": null,
+        "confidence": 0.9961,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9961,
+        "review_required": false
+      },
+      "confidence": 0.9961,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "formerIy known as",
+        "raw_value": null,
+        "confidence": 0.8812,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8812,
+        "review_required": false
+      },
+      "confidence": 0.8812,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "GoIden Arches Restaurants Sdn Bhd",
+        "raw_value": null,
+        "confidence": 0.7592,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7592,
+        "review_required": false
+      },
+      "confidence": 0.7592,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 38.9,
+    "raw_value": null,
+    "confidence": 0.8702,
+    "review_required": false
+  },
+  "overall_confidence": 0.8535,
+  "review_required": false
+}

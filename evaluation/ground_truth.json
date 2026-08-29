@@ -1,0 +1,243 @@
+{
+  "metadata": {
+    "total_benchmark_samples": 33,
+    "development_count": 24,
+    "holdout_count": 9,
+    "partition_rule": "Stratified by image quality (GOOD, DEGRADED, POOR) and layout type"
+  },
+  "development": {
+    "receipt_001": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_002": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_003": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_004": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_007": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_008": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_009": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_011": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_005": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_006": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_012": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_023": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_025": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_026": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_028": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_029": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_010": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_024": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_027": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_068": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_073": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_075": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_076": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_077": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    }
+  },
+  "holdout": {
+    "receipt_013": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_014": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_015": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_030": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_031": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_032": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_079": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_080": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    },
+    "receipt_081": {
+      "ocr_text": "",
+      "store_name": null,
+      "date": null,
+      "items": [],
+      "total_amount": null
+    }
+  }
+}

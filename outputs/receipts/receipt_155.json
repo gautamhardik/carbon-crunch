@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_155",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 224.41,
+    "contrast_score": 35.02,
+    "brightness_score": 224.82,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+    "raw_value": null,
+    "confidence": 0.9123,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-05-30",
+    "raw_value": "30/05/2017",
+    "confidence": 0.8573,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "VIOPAC MARKETING SDN BHD (1070687-M)",
+        "raw_value": null,
+        "confidence": 0.7455,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7455,
+        "review_required": false
+      },
+      "confidence": 0.7455,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+        "raw_value": null,
+        "confidence": 0.9737,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9737,
+        "review_required": false
+      },
+      "confidence": 0.9737,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TEL: 03-91334364",
+        "raw_value": null,
+        "confidence": 0.9712,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9712,
+        "review_required": false
+      },
+      "confidence": 0.9712,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "FAX: 03-91310522",
+        "raw_value": null,
+        "confidence": 0.9775,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9775,
+        "review_required": false
+      },
+      "confidence": 0.9775,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "WW:",
+        "raw_value": null,
+        "confidence": 0.5474,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5474,
+        "review_required": true
+      },
+      "confidence": 0.5474,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 17.75,
+    "raw_value": null,
+    "confidence": 0.9098,
+    "review_required": false
+  },
+  "overall_confidence": 0.8931,
+  "review_required": false
+}

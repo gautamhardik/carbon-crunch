@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_034",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 8147.44,
+    "contrast_score": 33.64,
+    "brightness_score": 250.48,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "PERNIAGAAN ZHENG KUI",
+    "raw_value": null,
+    "confidence": 0.8404,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.5854,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Avxo4s",
+        "raw_value": null,
+        "confidence": 0.159,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.159,
+        "review_required": true
+      },
+      "confidence": 0.159,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "PERNIAGAAN ZHENG KUI",
+        "raw_value": null,
+        "confidence": 0.839,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.839,
+        "review_required": false
+      },
+      "confidence": 0.839,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "JMo325955-V",
+        "raw_value": null,
+        "confidence": 0.5399,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5399,
+        "review_required": true
+      },
+      "confidence": 0.5399,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "NO.69 JALAN PERMAS 9/5",
+        "raw_value": null,
+        "confidence": 0.4397,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4397,
+        "review_required": true
+      },
+      "confidence": 0.4397,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BANDAR BARU PERMAS JAYA",
+        "raw_value": null,
+        "confidence": 0.8341,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8341,
+        "review_required": false
+      },
+      "confidence": 0.8341,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 0.02,
+    "raw_value": null,
+    "confidence": 0.8379,
+    "review_required": false
+  },
+  "overall_confidence": 0.7546,
+  "review_required": true
+}

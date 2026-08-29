@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_088",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 922.78,
+    "contrast_score": 28.8,
+    "brightness_score": 247.52,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "THREE",
+    "raw_value": null,
+    "confidence": 0.8792,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-03",
+    "raw_value": "03/03/2018",
+    "confidence": 0.8242,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "THREE",
+        "raw_value": null,
+        "confidence": 0.9992,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9992,
+        "review_required": false
+      },
+      "confidence": 0.9992,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "STOOGES",
+        "raw_value": null,
+        "confidence": 0.9978,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9978,
+        "review_required": false
+      },
+      "confidence": 0.9978,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "BISTRO & CAFE",
+        "raw_value": null,
+        "confidence": 0.9658,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9658,
+        "review_required": false
+      },
+      "confidence": 0.9658,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "SS21/14 ,",
+        "raw_value": null,
+        "confidence": 0.7677,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7677,
+        "review_required": false
+      },
+      "confidence": 0.7677,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "DAMANSARA UTAMA",
+        "raw_value": null,
+        "confidence": 0.6196,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6196,
+        "review_required": true
+      },
+      "confidence": 0.6196,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 174.9,
+    "raw_value": null,
+    "confidence": 0.8767,
+    "review_required": false
+  },
+  "overall_confidence": 0.86,
+  "review_required": false
+}

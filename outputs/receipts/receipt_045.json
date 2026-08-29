@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_045",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2356.2,
+    "contrast_score": 43.11,
+    "brightness_score": 191.52,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "BHD",
+    "raw_value": null,
+    "confidence": 0.9008,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-11-20",
+    "raw_value": "20/11/2017",
+    "confidence": 0.8458,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LIGHTROOM GALLERY SDN",
+        "raw_value": null,
+        "confidence": 0.6881,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6881,
+        "review_required": true
+      },
+      "confidence": 0.6881,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BHD",
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "confidence": 0.9998,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "No:",
+        "raw_value": null,
+        "confidence": 0.9656,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9656,
+        "review_required": false
+      },
+      "confidence": 0.9656,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "28, TALAN ASTANA 1C,",
+        "raw_value": null,
+        "confidence": 0.8717,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8717,
+        "review_required": false
+      },
+      "confidence": 0.8717,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "BANDAR  IBUKIT RAJA,",
+        "raw_value": null,
+        "confidence": 0.2791,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2791,
+        "review_required": true
+      },
+      "confidence": 0.2791,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 20.0,
+    "raw_value": null,
+    "confidence": 0.8983,
+    "review_required": false
+  },
+  "overall_confidence": 0.8816,
+  "review_required": false
+}

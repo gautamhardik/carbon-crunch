@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_132",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 205.43,
+    "contrast_score": 42.74,
+    "brightness_score": 228.57,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "39 SrEED MART S/8 (519537.X}",
+    "raw_value": null,
+    "confidence": 0.7579,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.5029,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "39 SrEED MART S/8 (519537.X}",
+        "raw_value": null,
+        "confidence": 0.22,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.22,
+        "review_required": true
+      },
+      "confidence": 0.22,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "LCT",
+        "raw_value": null,
+        "confidence": 0.4617,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4617,
+        "review_required": true
+      },
+      "confidence": 0.4617,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "T. 2811, JALAK AngsA,",
+        "raw_value": null,
+        "confidence": 0.1062,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1062,
+        "review_required": true
+      },
+      "confidence": 0.1062,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TahAN BERKELEY",
+        "raw_value": null,
+        "confidence": 0.298,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.298,
+        "review_required": true
+      },
+      "confidence": 0.298,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "41150 KlanG, SLAnGoR",
+        "raw_value": null,
+        "confidence": 0.2038,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2038,
+        "review_required": true
+      },
+      "confidence": 0.2038,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 141.56,
+    "raw_value": null,
+    "confidence": 0.7554,
+    "review_required": false
+  },
+  "overall_confidence": 0.6721,
+  "review_required": true
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_018",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 438.81,
+    "contrast_score": 55.41,
+    "brightness_score": 156.42,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "WHOLE FOODS",
+    "raw_value": null,
+    "confidence": 0.9163,
+    "review_required": false
+  },
+  "date": {
+    "value": "2020-09-15",
+    "raw_value": "9/15/2020",
+    "confidence": 0.8613,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "WHOLE FOODS",
+        "raw_value": null,
+        "confidence": 0.9994,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9994,
+        "review_required": false
+      },
+      "confidence": 0.9994,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "MARKET",
+        "raw_value": null,
+        "confidence": 0.9942,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9942,
+        "review_required": false
+      },
+      "confidence": 0.9942,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Sunnyvale",
+        "raw_value": null,
+        "confidence": 0.9069,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9069,
+        "review_required": false
+      },
+      "confidence": 0.9069,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "SVL  408-419-1290",
+        "raw_value": null,
+        "confidence": 0.7643,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7643,
+        "review_required": false
+      },
+      "confidence": 0.7643,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Mc Kinley Ave",
+        "raw_value": null,
+        "confidence": 0.9774,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9774,
+        "review_required": false
+      },
+      "confidence": 0.9774,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 1.29,
+    "raw_value": null,
+    "confidence": 0.9138,
+    "review_required": false
+  },
+  "overall_confidence": 0.8971,
+  "review_required": false
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_167",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 7326.68,
+    "contrast_score": 53.86,
+    "brightness_score": 240.03,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "ADVANCO COMPANY",
+    "raw_value": null,
+    "confidence": 0.9247,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-23",
+    "raw_value": "23/03/2018",
+    "confidence": 0.8697,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ADVANCO COMPANY",
+        "raw_value": null,
+        "confidence": 0.9968,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9968,
+        "review_required": false
+      },
+      "confidence": 0.9968,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Company",
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "confidence": 0.9998,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "No:",
+        "raw_value": null,
+        "confidence": 0.3929,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3929,
+        "review_required": true
+      },
+      "confidence": 0.3929,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "725186-V",
+        "raw_value": null,
+        "confidence": 0.9961,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9961,
+        "review_required": false
+      },
+      "confidence": 0.9961,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO 183, Jalan Wangsa Delima 12,",
+        "raw_value": null,
+        "confidence": 0.8464,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8464,
+        "review_required": false
+      },
+      "confidence": 0.8464,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 83.0,
+    "raw_value": null,
+    "confidence": 0.9222,
+    "review_required": false
+  },
+  "overall_confidence": 0.9055,
+  "review_required": false
+}

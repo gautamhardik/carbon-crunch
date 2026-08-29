@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_079",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2408.44,
+    "contrast_score": 20.87,
+    "brightness_score": 252.84,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "Aop91",
+    "raw_value": null,
+    "confidence": 0.7406,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4856,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Aop91",
+        "raw_value": null,
+        "confidence": 0.1877,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1877,
+        "review_required": true
+      },
+      "confidence": 0.1877,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "UNIHAKKA_",
+        "raw_value": null,
+        "confidence": 0.7857,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7857,
+        "review_required": false
+      },
+      "confidence": 0.7857,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "INTERNATIRNAL",
+        "raw_value": null,
+        "confidence": 0.7146,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7146,
+        "review_required": false
+      },
+      "confidence": 0.7146,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "BHD}",
+        "raw_value": null,
+        "confidence": 0.2432,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2432,
+        "review_required": true
+      },
+      "confidence": 0.2432,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'12Mar 20j8 i819",
+        "raw_value": null,
+        "confidence": 0.3785,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3785,
+        "review_required": true
+      },
+      "confidence": 0.3785,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 98.2,
+    "raw_value": null,
+    "confidence": 0.7381,
+    "review_required": false
+  },
+  "overall_confidence": 0.6548,
+  "review_required": true
+}

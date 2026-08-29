@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_084",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 3497.45,
+    "contrast_score": 23.42,
+    "brightness_score": 252.3,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "'202p81",
+    "raw_value": null,
+    "confidence": 0.7497,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4947,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'202p81",
+        "raw_value": null,
+        "confidence": 0.1041,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1041,
+        "review_required": true
+      },
+      "confidence": 0.1041,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "\"YHM' Reon Tebrau City",
+        "raw_value": null,
+        "confidence": 0.1276,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1276,
+        "review_required": true
+      },
+      "confidence": 0.1276,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "{5111,3Second Floor ;",
+        "raw_value": null,
+        "confidence": 0.1245,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1245,
+        "review_required": true
+      },
+      "confidence": 0.1245,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JAeon Tebrau City;",
+        "raw_value": null,
+        "confidence": 0.298,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.298,
+        "review_required": true
+      },
+      "confidence": 0.298,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Jalan Desa_Vebrau,",
+        "raw_value": null,
+        "confidence": 0.2566,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2566,
+        "review_required": true
+      },
+      "confidence": 0.2566,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 82.0,
+    "raw_value": null,
+    "confidence": 0.7472,
+    "review_required": false
+  },
+  "overall_confidence": 0.6639,
+  "review_required": true
+}

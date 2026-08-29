@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_138",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 1038.66,
+    "contrast_score": 33.59,
+    "brightness_score": 244.53,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "3180303",
+    "raw_value": null,
+    "confidence": 0.8715,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.6165,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "3180303",
+        "raw_value": null,
+        "confidence": 0.8158,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8158,
+        "review_required": false
+      },
+      "confidence": 0.8158,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "CzxJzH)",
+        "raw_value": null,
+        "confidence": 0.2722,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2722,
+        "review_required": true
+      },
+      "confidence": 0.2722,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "UANFING STATIONERY SDN BHD",
+        "raw_value": null,
+        "confidence": 0.692,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.692,
+        "review_required": true
+      },
+      "confidence": 0.692,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(162761-M)",
+        "raw_value": null,
+        "confidence": 0.8955,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8955,
+        "review_required": false
+      },
+      "confidence": 0.8955,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "N0 32 2 33 JALAN SR 1,9 SEKSYEN 9",
+        "raw_value": null,
+        "confidence": 0.5185,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5185,
+        "review_required": true
+      },
+      "confidence": 0.5185,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 9.0,
+    "raw_value": null,
+    "confidence": 0.869,
+    "review_required": false
+  },
+  "overall_confidence": 0.7857,
+  "review_required": true
+}

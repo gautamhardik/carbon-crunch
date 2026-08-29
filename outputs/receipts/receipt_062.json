@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_062",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 759.68,
+    "contrast_score": 29.9,
+    "brightness_score": 248.89,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "(001451637-M)",
+    "raw_value": null,
+    "confidence": 0.9099,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-01-15",
+    "raw_value": "15/01/2018",
+    "confidence": 0.8549,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "TED HENG STATIONERY & BODKS",
+        "raw_value": null,
+        "confidence": 0.4761,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4761,
+        "review_required": true
+      },
+      "confidence": 0.4761,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(001451637-M)",
+        "raw_value": null,
+        "confidence": 0.9294,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9294,
+        "review_required": false
+      },
+      "confidence": 0.9294,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO. 53, JALAN DESAR, 45600 BATANG BERJUNTAI",
+        "raw_value": null,
+        "confidence": 0.3479,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3479,
+        "review_required": true
+      },
+      "confidence": 0.3479,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SELANGOR DARUL EHSAN",
+        "raw_value": null,
+        "confidence": 0.9664,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9664,
+        "review_required": false
+      },
+      "confidence": 0.9664,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "raw_value": null,
+        "confidence": 0.9954,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9954,
+        "review_required": false
+      },
+      "confidence": 0.9954,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 52.0,
+    "raw_value": null,
+    "confidence": 0.9074,
+    "review_required": false
+  },
+  "overall_confidence": 0.8907,
+  "review_required": false
+}

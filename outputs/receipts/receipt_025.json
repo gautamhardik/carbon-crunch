@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_025",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 4071.45,
+    "contrast_score": 41.32,
+    "brightness_score": 241.21,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "tan woon yann",
+    "raw_value": null,
+    "confidence": 0.8574,
+    "review_required": false
+  },
+  "date": {
+    "value": "2019-12-01",
+    "raw_value": "12-01-19",
+    "confidence": 0.8024,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "tan woon yann",
+        "raw_value": null,
+        "confidence": 0.9356,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9356,
+        "review_required": false
+      },
+      "confidence": 0.9356,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "MR 0.I.Y",
+        "raw_value": null,
+        "confidence": 0.273,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.273,
+        "review_required": true
+      },
+      "confidence": 0.273,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Johor) SDN BHD",
+        "raw_value": null,
+        "confidence": 0.3976,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3976,
+        "review_required": true
+      },
+      "confidence": 0.3976,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(CO,REG",
+        "raw_value": null,
+        "confidence": 0.8748,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8748,
+        "review_required": false
+      },
+      "confidence": 0.8748,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "933109-X)",
+        "raw_value": null,
+        "confidence": 0.984,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.984,
+        "review_required": false
+      },
+      "confidence": 0.984,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 3.88,
+    "raw_value": null,
+    "confidence": 0.8549,
+    "review_required": false
+  },
+  "overall_confidence": 0.8382,
+  "review_required": false
+}

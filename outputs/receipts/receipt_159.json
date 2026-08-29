@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_159",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 291.7,
+    "contrast_score": 37.34,
+    "brightness_score": 232.07,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "IKEA",
+    "raw_value": null,
+    "confidence": 0.8993,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.6443,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "IKANO HANDEL SDN BHD",
+        "raw_value": null,
+        "confidence": 0.6079,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6079,
+        "review_required": true
+      },
+      "confidence": 0.6079,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(1074617K)",
+        "raw_value": null,
+        "confidence": 0.6086,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6086,
+        "review_required": true
+      },
+      "confidence": 0.6086,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "IKEA",
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "confidence": 0.9998,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Cheras",
+        "raw_value": null,
+        "confidence": 0.9896,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9896,
+        "review_required": false
+      },
+      "confidence": 0.9896,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "No 24 Jalan Cochrane",
+        "raw_value": null,
+        "confidence": 0.6784,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6784,
+        "review_required": true
+      },
+      "confidence": 0.6784,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "raw_value": null,
+    "confidence": 0.8968,
+    "review_required": false
+  },
+  "overall_confidence": 0.8135,
+  "review_required": true
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_056",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 658.65,
+    "contrast_score": 37.32,
+    "brightness_score": 243.62,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "OLDTOWN",
+    "raw_value": null,
+    "confidence": 0.8821,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-22",
+    "raw_value": "22 Mar 18",
+    "confidence": 0.8271,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "st Jzr -",
+        "raw_value": null,
+        "confidence": 0.443,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.443,
+        "review_required": true
+      },
+      "confidence": 0.443,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "OLDTOWN",
+        "raw_value": null,
+        "confidence": 0.9997,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9997,
+        "review_required": false
+      },
+      "confidence": 0.9997,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "WHITE",
+        "raw_value": null,
+        "confidence": 0.9963,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9963,
+        "review_required": false
+      },
+      "confidence": 0.9963,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "COFFEE",
+        "raw_value": null,
+        "confidence": 0.9976,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9976,
+        "review_required": false
+      },
+      "confidence": 0.9976,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Old Town Kopitiam Sdn Bhd (716269-X)",
+        "raw_value": null,
+        "confidence": 0.6559,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6559,
+        "review_required": true
+      },
+      "confidence": 0.6559,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 1.71,
+    "raw_value": null,
+    "confidence": 0.8796,
+    "review_required": false
+  },
+  "overall_confidence": 0.8629,
+  "review_required": false
+}

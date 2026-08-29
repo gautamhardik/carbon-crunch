@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_066",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 34832.42,
+    "contrast_score": 54.11,
+    "brightness_score": 238.78,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "(001451 637-M)",
+    "raw_value": null,
+    "confidence": 0.8701,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-15",
+    "raw_value": "15/03/2018",
+    "confidence": 0.8151,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "867753277",
+        "raw_value": null,
+        "confidence": 0.0283,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0283,
+        "review_required": true
+      },
+      "confidence": 0.0283,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TED HENG ST_TIuNERK & Booke)",
+        "raw_value": null,
+        "confidence": 0.1182,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1182,
+        "review_required": true
+      },
+      "confidence": 0.1182,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(001451 637-M)",
+        "raw_value": null,
+        "confidence": 0.8602,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8602,
+        "review_required": false
+      },
+      "confidence": 0.8602,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "No. 53; JALANGBESAR; 45600 BATANG",
+        "raw_value": null,
+        "confidence": 0.4011,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4011,
+        "review_required": true
+      },
+      "confidence": 0.4011,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BerzGita",
+        "raw_value": null,
+        "confidence": 0.0697,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0697,
+        "review_required": true
+      },
+      "confidence": 0.0697,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 127.2,
+    "raw_value": null,
+    "confidence": 0.8676,
+    "review_required": false
+  },
+  "overall_confidence": 0.8509,
+  "review_required": false
+}

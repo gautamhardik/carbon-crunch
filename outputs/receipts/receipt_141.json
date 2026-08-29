@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_141",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 520.88,
+    "contrast_score": 44.55,
+    "brightness_score": 228.03,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "THAI DELICIOUS RESTAURANT",
+    "raw_value": null,
+    "confidence": 0.893,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-02-02",
+    "raw_value": "02/02/2017",
+    "confidence": 0.838,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "THAI DELICIOUS RESTAURANT",
+        "raw_value": null,
+        "confidence": 0.8843,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8843,
+        "review_required": false
+      },
+      "confidence": 0.8843,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO.22 JALAN PUTERI 2/4",
+        "raw_value": null,
+        "confidence": 0.7818,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7818,
+        "review_required": false
+      },
+      "confidence": 0.7818,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "BANDAR PUTERI",
+        "raw_value": null,
+        "confidence": 0.9449,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9449,
+        "review_required": false
+      },
+      "confidence": 0.9449,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "47100 PUCHONG, SELANGOR",
+        "raw_value": null,
+        "confidence": 0.8018,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8018,
+        "review_required": false
+      },
+      "confidence": 0.8018,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "03-8051 9514",
+        "raw_value": null,
+        "confidence": 0.5979,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5979,
+        "review_required": true
+      },
+      "confidence": 0.5979,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 92.8,
+    "raw_value": null,
+    "confidence": 0.8905,
+    "review_required": false
+  },
+  "overall_confidence": 0.8738,
+  "review_required": false
+}

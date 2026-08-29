@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_008",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1413.49,
+    "contrast_score": 45.7,
+    "brightness_score": 152.18,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "See",
+    "raw_value": null,
+    "confidence": 0.7442,
+    "review_required": false
+  },
+  "date": {
+    "value": "2016-07-22",
+    "raw_value": "07/22/16",
+    "confidence": 0.6892,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "[l6t",
+        "raw_value": null,
+        "confidence": 0.026,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.026,
+        "review_required": true
+      },
+      "confidence": 0.026,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "efrecelpt for",
+        "raw_value": null,
+        "confidence": 0.4405,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4405,
+        "review_required": true
+      },
+      "confidence": 0.4405,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Your",
+        "raw_value": null,
+        "confidence": 0.6909,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6909,
+        "review_required": true
+      },
+      "confidence": 0.6909,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Win s1000",
+        "raw_value": null,
+        "confidence": 0.4912,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4912,
+        "review_required": true
+      },
+      "confidence": 0.4912,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "pe}",
+        "raw_value": null,
+        "confidence": 0.0492,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0492,
+        "review_required": true
+      },
+      "confidence": 0.0492,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "raw_value": null,
+    "confidence": 0.7417,
+    "review_required": false
+  },
+  "overall_confidence": 0.725,
+  "review_required": false
+}

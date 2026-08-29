@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_031",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 4840.5,
+    "contrast_score": 44.41,
+    "brightness_score": 240.08,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "chay yee",
+    "raw_value": null,
+    "confidence": 0.8971,
+    "review_required": false
+  },
+  "date": {
+    "value": "2019-11-01",
+    "raw_value": "11/01/2019",
+    "confidence": 0.8421,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "tan",
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "confidence": 1.0,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "chay yee",
+        "raw_value": null,
+        "confidence": 0.9787,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9787,
+        "review_required": false
+      },
+      "confidence": 0.9787,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "SOON HUAT MACHINERY ENTERPRISE",
+        "raw_value": null,
+        "confidence": 0.9262,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9262,
+        "review_required": false
+      },
+      "confidence": 0.9262,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(Jm0352019-ki",
+        "raw_value": null,
+        "confidence": 0.4272,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4272,
+        "review_required": true
+      },
+      "confidence": 0.4272,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "NO.53 JALAN PUTRA 1,",
+        "raw_value": null,
+        "confidence": 0.9289,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9289,
+        "review_required": false
+      },
+      "confidence": 0.9289,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 327.0,
+    "raw_value": null,
+    "confidence": 0.8946,
+    "review_required": false
+  },
+  "overall_confidence": 0.8779,
+  "review_required": false
+}

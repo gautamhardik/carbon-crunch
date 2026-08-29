@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_111",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2662.16,
+    "contrast_score": 19.73,
+    "brightness_score": 253.1,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "Rogizy",
+    "raw_value": null,
+    "confidence": 0.7299,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4749,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "WaXX8",
+        "raw_value": null,
+        "confidence": 0.0056,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0056,
+        "review_required": true
+      },
+      "confidence": 0.0056,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Klkg",
+        "raw_value": null,
+        "confidence": 0.0776,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0776,
+        "review_required": true
+      },
+      "confidence": 0.0776,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'ONHAVTATTERNITON L SDNE",
+        "raw_value": null,
+        "confidence": 0.0223,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0223,
+        "review_required": true
+      },
+      "confidence": 0.0223,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "29 Mar",
+        "raw_value": null,
+        "confidence": 0.94,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.94,
+        "review_required": false
+      },
+      "confidence": 0.94,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "4edo4",
+        "raw_value": null,
+        "confidence": 0.0404,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0404,
+        "review_required": true
+      },
+      "confidence": 0.0404,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 82.1,
+    "raw_value": null,
+    "confidence": 0.7274,
+    "review_required": false
+  },
+  "overall_confidence": 0.6441,
+  "review_required": true
+}

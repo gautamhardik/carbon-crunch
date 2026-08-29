@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_028",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 3455.57,
+    "contrast_score": 41.53,
+    "brightness_score": 240.56,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "chay",
+    "raw_value": null,
+    "confidence": 0.8819,
+    "review_required": false
+  },
+  "date": {
+    "value": "2019-09-01",
+    "raw_value": "09/01/2019",
+    "confidence": 0.8269,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "tan",
+        "raw_value": null,
+        "confidence": 0.7091,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7091,
+        "review_required": false
+      },
+      "confidence": 0.7091,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "ABC HO TRADING",
+        "raw_value": null,
+        "confidence": 0.7748,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7748,
+        "review_required": false
+      },
+      "confidence": 0.7748,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "No,284,JALAN HARMONI 3/2 ,",
+        "raw_value": null,
+        "confidence": 0.5934,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5934,
+        "review_required": true
+      },
+      "confidence": 0.5934,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TAMAI DESA HARMONI,",
+        "raw_value": null,
+        "confidence": 0.5161,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5161,
+        "review_required": true
+      },
+      "confidence": 0.5161,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "81100 JOHOR BAHRU JOHOR",
+        "raw_value": null,
+        "confidence": 0.9793,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9793,
+        "review_required": false
+      },
+      "confidence": 0.9793,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 15.5,
+    "raw_value": null,
+    "confidence": 0.8794,
+    "review_required": false
+  },
+  "overall_confidence": 0.8627,
+  "review_required": false
+}

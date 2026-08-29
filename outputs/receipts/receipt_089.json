@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_089",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 798.27,
+    "contrast_score": 28.02,
+    "brightness_score": 247.27,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "The",
+    "raw_value": null,
+    "confidence": 0.9046,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-05-03",
+    "raw_value": "5/3/2018",
+    "confidence": 0.8496,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Geoventure",
+        "raw_value": null,
+        "confidence": 0.75,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.75,
+        "review_required": false
+      },
+      "confidence": 0.75,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Taste",
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "confidence": 0.9998,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "The",
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "confidence": 0.9999,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Sdn Bhd",
+        "raw_value": null,
+        "confidence": 0.6826,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6826,
+        "review_required": true
+      },
+      "confidence": 0.6826,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "965857-A",
+        "raw_value": null,
+        "confidence": 0.9341,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9341,
+        "review_required": false
+      },
+      "confidence": 0.9341,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 15.0,
+    "raw_value": null,
+    "confidence": 0.9021,
+    "review_required": false
+  },
+  "overall_confidence": 0.8854,
+  "review_required": false
+}

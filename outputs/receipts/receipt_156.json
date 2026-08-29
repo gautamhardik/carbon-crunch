@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_156",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 342.01,
+    "contrast_score": 33.99,
+    "brightness_score": 241.69,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "704427-T",
+    "raw_value": null,
+    "confidence": 0.8719,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-10-18",
+    "raw_value": "18-10-17",
+    "confidence": 0.8169,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "D.I,Y",
+        "raw_value": null,
+        "confidence": 0.3458,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3458,
+        "review_required": true
+      },
+      "confidence": 0.3458,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SDN  BHD",
+        "raw_value": null,
+        "confidence": 0.5665,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5665,
+        "review_required": true
+      },
+      "confidence": 0.5665,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(CO,REG",
+        "raw_value": null,
+        "confidence": 0.68,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.68,
+        "review_required": true
+      },
+      "confidence": 0.68,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "704427-T",
+        "raw_value": null,
+        "confidence": 0.9881,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9881,
+        "review_required": false
+      },
+      "confidence": 0.9881,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Lot   1851-4",
+        "raw_value": null,
+        "confidence": 0.5024,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5024,
+        "review_required": true
+      },
+      "confidence": 0.5024,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 5.9,
+    "raw_value": null,
+    "confidence": 0.8694,
+    "review_required": false
+  },
+  "overall_confidence": 0.8527,
+  "review_required": false
+}

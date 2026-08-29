@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_104",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 7917.97,
+    "contrast_score": 38.57,
+    "brightness_score": 244.91,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "Vlozus",
+    "raw_value": null,
+    "confidence": 0.8365,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-23",
+    "raw_value": "23/03/2018",
+    "confidence": 0.7815,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "TQFOR SHOPPING WITH nyNEWS com)",
+        "raw_value": null,
+        "confidence": 0.556,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.556,
+        "review_required": true
+      },
+      "confidence": 0.556,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "PAGOH REST AND SERVICE AREA",
+        "raw_value": null,
+        "confidence": 0.6877,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6877,
+        "review_required": true
+      },
+      "confidence": 0.6877,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "LOT Rl, KWs REHAT & RAWAT PAGOH ARAII UTARA,",
+        "raw_value": null,
+        "confidence": 0.2737,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2737,
+        "review_required": true
+      },
+      "confidence": 0.2737,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SiMPANG AMPAT PAGOH, LEBUHRAYA UTARA SELATAN ,",
+        "raw_value": null,
+        "confidence": 0.451,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.451,
+        "review_required": true
+      },
+      "confidence": 0.451,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "84606,PAGOI  JOHOR",
+        "raw_value": null,
+        "confidence": 0.4719,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4719,
+        "review_required": true
+      },
+      "confidence": 0.4719,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 10.0,
+    "raw_value": null,
+    "confidence": 0.834,
+    "review_required": false
+  },
+  "overall_confidence": 0.8173,
+  "review_required": false
+}

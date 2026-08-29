@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_145",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 166.38,
+    "contrast_score": 34.59,
+    "brightness_score": 222.62,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "Company",
+    "raw_value": null,
+    "confidence": 0.8965,
+    "review_required": false
+  },
+  "date": {
+    "value": "2037-10-20",
+    "raw_value": "10.20.37",
+    "confidence": 0.8415,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "HON KWA HARDWARE TRADING",
+        "raw_value": null,
+        "confidence": 0.749,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.749,
+        "review_required": false
+      },
+      "confidence": 0.749,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Company",
+        "raw_value": null,
+        "confidence": 0.9995,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9995,
+        "review_required": false
+      },
+      "confidence": 0.9995,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "No;",
+        "raw_value": null,
+        "confidence": 0.5688,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5688,
+        "review_required": true
+      },
+      "confidence": 0.5688,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "001055194X",
+        "raw_value": null,
+        "confidence": 0.836,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.836,
+        "review_required": false
+      },
+      "confidence": 0.836,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "N 37,JALAN MANIS 7, TAMAN SEGAR,",
+        "raw_value": null,
+        "confidence": 0.7849,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7849,
+        "review_required": false
+      },
+      "confidence": 0.7849,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "raw_value": null,
+    "confidence": 0.894,
+    "review_required": false
+  },
+  "overall_confidence": 0.8773,
+  "review_required": false
+}

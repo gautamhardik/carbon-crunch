@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_003",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2491.84,
+    "contrast_score": 84.3,
+    "brightness_score": 115.12,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "SPAR",
+    "raw_value": null,
+    "confidence": 0.8813,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.6263,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SPAR",
+        "raw_value": null,
+        "confidence": 0.7689,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7689,
+        "review_required": false
+      },
+      "confidence": 0.7689,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Te]",
+        "raw_value": null,
+        "confidence": 0.5932,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5932,
+        "review_required": true
+      },
+      "confidence": 0.5932,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "036-4481240",
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "confidence": 0.9999,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "ema",
+        "raw_value": null,
+        "confidence": 0.6885,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6885,
+        "review_required": true
+      },
+      "confidence": 0.6885,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "bergsparetelkomsa , net",
+        "raw_value": null,
+        "confidence": 0.7646,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7646,
+        "review_required": false
+      },
+      "confidence": 0.7646,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 0.59,
+    "raw_value": null,
+    "confidence": 0.8788,
+    "review_required": false
+  },
+  "overall_confidence": 0.7955,
+  "review_required": true
+}

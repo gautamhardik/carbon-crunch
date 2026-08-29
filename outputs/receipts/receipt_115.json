@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_115",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 560.78,
+    "contrast_score": 35.47,
+    "brightness_score": 244.19,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "Nandos:",
+    "raw_value": null,
+    "confidence": 0.8794,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-28",
+    "raw_value": "28 Mar 18",
+    "confidence": 0.8244,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Nandos:",
+        "raw_value": null,
+        "confidence": 0.9101,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9101,
+        "review_required": false
+      },
+      "confidence": 0.9101,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "PeRi-PERI CHICKEN",
+        "raw_value": null,
+        "confidence": 0.3838,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3838,
+        "review_required": true
+      },
+      "confidence": 0.3838,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Nando 's Chickenland Malaysia",
+        "raw_value": null,
+        "confidence": 0.8216,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8216,
+        "review_required": false
+      },
+      "confidence": 0.8216,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Sdn Bhd",
+        "raw_value": null,
+        "confidence": 0.9979,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9979,
+        "review_required": false
+      },
+      "confidence": 0.9979,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Nando ' s",
+        "raw_value": null,
+        "confidence": 0.4421,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4421,
+        "review_required": true
+      },
+      "confidence": 0.4421,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 122.0,
+    "raw_value": null,
+    "confidence": 0.8769,
+    "review_required": false
+  },
+  "overall_confidence": 0.8602,
+  "review_required": false
+}

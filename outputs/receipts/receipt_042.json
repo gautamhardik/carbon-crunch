@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_042",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1456.49,
+    "contrast_score": 48.07,
+    "brightness_score": 180.76,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "TRADING",
+    "raw_value": null,
+    "confidence": 0.847,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-12-29",
+    "raw_value": "29-12-2017",
+    "confidence": 0.792,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SAM",
+        "raw_value": null,
+        "confidence": 0.9106,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9106,
+        "review_required": false
+      },
+      "confidence": 0.9106,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "SAM",
+        "raw_value": null,
+        "confidence": 0.9797,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9797,
+        "review_required": false
+      },
+      "confidence": 0.9797,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TRADING",
+        "raw_value": null,
+        "confidence": 0.998,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.998,
+        "review_required": false
+      },
+      "confidence": 0.998,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(742016-W)",
+        "raw_value": null,
+        "confidence": 0.6565,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6565,
+        "review_required": true
+      },
+      "confidence": 0.6565,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "67,JLN MEWAH 25/63 TmN SRI MUDA,",
+        "raw_value": null,
+        "confidence": 0.6107,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6107,
+        "review_required": true
+      },
+      "confidence": 0.6107,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "raw_value": null,
+    "confidence": 0.8445,
+    "review_required": false
+  },
+  "overall_confidence": 0.8278,
+  "review_required": false
+}

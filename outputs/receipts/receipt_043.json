@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_043",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1607.98,
+    "contrast_score": 47.34,
+    "brightness_score": 190.8,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "AIK",
+    "raw_value": null,
+    "confidence": 0.7943,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-06-15",
+    "raw_value": "15/06/2017",
+    "confidence": 0.7393,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "AIK",
+        "raw_value": null,
+        "confidence": 0.996,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.996,
+        "review_required": false
+      },
+      "confidence": 0.996,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "HuAT",
+        "raw_value": null,
+        "confidence": 0.6599,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6599,
+        "review_required": true
+      },
+      "confidence": 0.6599,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "HARDWeke",
+        "raw_value": null,
+        "confidence": 0.4549,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4549,
+        "review_required": true
+      },
+      "confidence": 0.4549,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "ENTERERiee",
+        "raw_value": null,
+        "confidence": 0.1268,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1268,
+        "review_required": true
+      },
+      "confidence": 0.1268,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(SETIA",
+        "raw_value": null,
+        "confidence": 0.9745,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9745,
+        "review_required": false
+      },
+      "confidence": 0.9745,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "raw_value": null,
+    "confidence": 0.7918,
+    "review_required": false
+  },
+  "overall_confidence": 0.7751,
+  "review_required": false
+}

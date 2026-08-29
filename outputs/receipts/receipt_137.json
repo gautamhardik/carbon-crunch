@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_137",
+  "status": "REVIEW_REQUIRED",
+  "image_quality": {
+    "blur_score": 292.77,
+    "contrast_score": 14.52,
+    "brightness_score": 251.38,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "3180303_",
+    "raw_value": null,
+    "confidence": 0.7145,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-20",
+    "raw_value": "20/03/2018",
+    "confidence": 0.6595,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "3180303_",
+        "raw_value": null,
+        "confidence": 0.7735,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7735,
+        "review_required": false
+      },
+      "confidence": 0.7735,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "handicaaft & TailorinG",
+        "raw_value": null,
+        "confidence": 0.1049,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1049,
+        "review_required": true
+      },
+      "confidence": 0.1049,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "19,JALANKANCIL;",
+        "raw_value": null,
+        "confidence": 0.9223,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9223,
+        "review_required": false
+      },
+      "confidence": 0.9223,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "FFJALAN pupu,",
+        "raw_value": null,
+        "confidence": 0.1967,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1967,
+        "review_required": true
+      },
+      "confidence": 0.1967,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "65100 KUALALUMPUR:",
+        "raw_value": null,
+        "confidence": 0.1514,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1514,
+        "review_required": true
+      },
+      "confidence": 0.1514,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 963.0,
+    "raw_value": null,
+    "confidence": 0.712,
+    "review_required": false
+  },
+  "overall_confidence": 0.6953,
+  "review_required": true
+}

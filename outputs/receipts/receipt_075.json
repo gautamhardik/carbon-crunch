@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_075",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2736.75,
+    "contrast_score": 20.73,
+    "brightness_score": 252.94,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "Hao577",
+    "raw_value": null,
+    "confidence": 0.7324,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4774,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Hao577",
+        "raw_value": null,
+        "confidence": 0.15,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.15,
+        "review_required": true
+      },
+      "confidence": 0.15,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "UNIHAKKA",
+        "raw_value": null,
+        "confidence": 0.6701,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6701,
+        "review_required": true
+      },
+      "confidence": 0.6701,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'BHD:",
+        "raw_value": null,
+        "confidence": 0.4877,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4877,
+        "review_required": true
+      },
+      "confidence": 0.4877,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "\"NTERNATioMAL 'SDN!",
+        "raw_value": null,
+        "confidence": 0.0622,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0622,
+        "review_required": true
+      },
+      "confidence": 0.0622,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "{867388 Uja",
+        "raw_value": null,
+        "confidence": 0.0573,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0573,
+        "review_required": true
+      },
+      "confidence": 0.0573,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 97.1,
+    "raw_value": null,
+    "confidence": 0.7299,
+    "review_required": false
+  },
+  "overall_confidence": 0.6466,
+  "review_required": true
+}

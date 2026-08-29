@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_024",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 863.13,
+    "contrast_score": 24.13,
+    "brightness_score": 248.19,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "tan;woon",
+    "raw_value": null,
+    "confidence": 0.7138,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4588,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "tan;woon",
+        "raw_value": null,
+        "confidence": 0.9835,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9835,
+        "review_required": false
+      },
+      "confidence": 0.9835,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "INDAH 'GIETS& KONE: DECO",
+        "raw_value": null,
+        "confidence": 0.1607,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1607,
+        "review_required": true
+      },
+      "confidence": 0.1607,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "HJALANSDEDAE 13;",
+        "raw_value": null,
+        "confidence": 0.2335,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2335,
+        "review_required": true
+      },
+      "confidence": 0.2335,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(Akan JCHOR ZAYA;",
+        "raw_value": null,
+        "confidence": 0.0315,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0315,
+        "review_required": true
+      },
+      "confidence": 0.0315,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "811007JQHDR' BAHRU , JoHOR:",
+        "raw_value": null,
+        "confidence": 0.2227,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2227,
+        "review_required": true
+      },
+      "confidence": 0.2227,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 60.34,
+    "raw_value": null,
+    "confidence": 0.7113,
+    "review_required": false
+  },
+  "overall_confidence": 0.628,
+  "review_required": true
+}

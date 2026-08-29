@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_110",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 1453.6,
+    "contrast_score": 17.18,
+    "brightness_score": 253.47,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "'uWac",
+    "raw_value": null,
+    "confidence": 0.6685,
+    "review_required": true
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4135,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "{CONTENTO",
+        "raw_value": null,
+        "confidence": 0.3905,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3905,
+        "review_required": true
+      },
+      "confidence": 0.3905,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'uWac",
+        "raw_value": null,
+        "confidence": 0.0423,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0423,
+        "review_required": true
+      },
+      "confidence": 0.0423,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'15; JALAH:PERHAS. 1077; PERHAS",
+        "raw_value": null,
+        "confidence": 0.0964,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0964,
+        "review_required": true
+      },
+      "confidence": 0.0964,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "181750SMASAI #JOHOR",
+        "raw_value": null,
+        "confidence": 0.0487,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0487,
+        "review_required": true
+      },
+      "confidence": 0.0487,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "72o7o3Z18317215",
+        "raw_value": null,
+        "confidence": 0.1776,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1776,
+        "review_required": true
+      },
+      "confidence": 0.1776,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 8.0,
+    "raw_value": null,
+    "confidence": 0.666,
+    "review_required": true
+  },
+  "overall_confidence": 0.5827,
+  "review_required": true
+}

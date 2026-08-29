@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_015",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 747.82,
+    "contrast_score": 63.01,
+    "brightness_score": 73.72,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "(305) 835-8204",
+    "raw_value": null,
+    "confidence": 0.7863,
+    "review_required": false
+  },
+  "date": {
+    "value": "2014-02-20",
+    "raw_value": "2/20/14",
+    "confidence": 0.7313,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Dollar TnEe Stores, Inc.",
+        "raw_value": null,
+        "confidence": 0.5313,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5313,
+        "review_required": true
+      },
+      "confidence": 0.5313,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Storem 4561",
+        "raw_value": null,
+        "confidence": 0.4242,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4242,
+        "review_required": true
+      },
+      "confidence": 0.4242,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(305) 835-8204",
+        "raw_value": null,
+        "confidence": 0.4883,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4883,
+        "review_required": true
+      },
+      "confidence": 0.4883,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "7900 Nn 27th Ave",
+        "raw_value": null,
+        "confidence": 0.4716,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4716,
+        "review_required": true
+      },
+      "confidence": 0.4716,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Suite [-3",
+        "raw_value": null,
+        "confidence": 0.5217,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5217,
+        "review_required": true
+      },
+      "confidence": 0.5217,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 80.21,
+    "raw_value": null,
+    "confidence": 0.7838,
+    "review_required": false
+  },
+  "overall_confidence": 0.7671,
+  "review_required": false
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_128",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 317.82,
+    "contrast_score": 31.04,
+    "brightness_score": 245.62,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "LIAN CHI PU TIAN VEGETARIAN",
+    "raw_value": null,
+    "confidence": 0.8995,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-06-01",
+    "raw_value": "06/01/18",
+    "confidence": 0.8445,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LIAN CHI PU TIAN VEGETARIAN",
+        "raw_value": null,
+        "confidence": 0.9458,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9458,
+        "review_required": false
+      },
+      "confidence": 0.9458,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "RESTAURANT SDN BHD",
+        "raw_value": null,
+        "confidence": 0.8139,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8139,
+        "review_required": false
+      },
+      "confidence": 0.8139,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "1095514-X",
+        "raw_value": null,
+        "confidence": 0.9329,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9329,
+        "review_required": false
+      },
+      "confidence": 0.9329,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(GST ID No",
+        "raw_value": null,
+        "confidence": 0.9951,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9951,
+        "review_required": false
+      },
+      "confidence": 0.9951,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "001147416576)",
+        "raw_value": null,
+        "confidence": 0.9609,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9609,
+        "review_required": false
+      },
+      "confidence": 0.9609,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 53.55,
+    "raw_value": null,
+    "confidence": 0.897,
+    "review_required": false
+  },
+  "overall_confidence": 0.8803,
+  "review_required": false
+}

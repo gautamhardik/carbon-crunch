@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_038",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 518.94,
+    "contrast_score": 50.62,
+    "brightness_score": 210.51,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "ULU YAM LAMA",
+    "raw_value": null,
+    "confidence": 0.8345,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-05-02",
+    "raw_value": "05/02/2018",
+    "confidence": 0.7795,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "SIN Lianhap So4 Bhd",
+        "raw_value": null,
+        "confidence": 0.1497,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1497,
+        "review_required": true
+      },
+      "confidence": 0.1497,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "LaT 13,JALAN",
+        "raw_value": null,
+        "confidence": 0.3458,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3458,
+        "review_required": true
+      },
+      "confidence": 0.3458,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SiN Lianhap SdN bhd",
+        "raw_value": null,
+        "confidence": 0.1164,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1164,
+        "review_required": true
+      },
+      "confidence": 0.1164,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "LaT 13 , JALAN IpOH;",
+        "raw_value": null,
+        "confidence": 0.397,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.397,
+        "review_required": true
+      },
+      "confidence": 0.397,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "KG BATU 30",
+        "raw_value": null,
+        "confidence": 0.5721,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5721,
+        "review_required": true
+      },
+      "confidence": 0.5721,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 7.3,
+    "raw_value": null,
+    "confidence": 0.832,
+    "review_required": false
+  },
+  "overall_confidence": 0.8153,
+  "review_required": false
+}

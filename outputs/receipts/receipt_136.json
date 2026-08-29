@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_136",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 964.41,
+    "contrast_score": 29.18,
+    "brightness_score": 246.81,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "3180303",
+    "raw_value": null,
+    "confidence": 0.8769,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.6219,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "3180303",
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "confidence": 1.0,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "LAN HING STATIONERY SDN BHD",
+        "raw_value": null,
+        "confidence": 0.6851,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6851,
+        "review_required": true
+      },
+      "confidence": 0.6851,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "162761-M)",
+        "raw_value": null,
+        "confidence": 0.7454,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7454,
+        "review_required": false
+      },
+      "confidence": 0.7454,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TAMAN SERDANG RAYA,",
+        "raw_value": null,
+        "confidence": 0.7299,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7299,
+        "review_required": false
+      },
+      "confidence": 0.7299,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "4J30u SERI KEMBANGAN; SELANGOR",
+        "raw_value": null,
+        "confidence": 0.5471,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5471,
+        "review_required": true
+      },
+      "confidence": 0.5471,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 50.0,
+    "raw_value": null,
+    "confidence": 0.8744,
+    "review_required": false
+  },
+  "overall_confidence": 0.7911,
+  "review_required": true
+}

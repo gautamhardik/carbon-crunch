@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_146",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 410.63,
+    "contrast_score": 40.86,
+    "brightness_score": 238.42,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "(CO,REG",
+    "raw_value": null,
+    "confidence": 0.855,
+    "review_required": false
+  },
+  "date": {
+    "value": "1713-11-24",
+    "raw_value": "24-11-1713",
+    "confidence": 0.8,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "D,I.Y.",
+        "raw_value": null,
+        "confidence": 0.4539,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4539,
+        "review_required": true
+      },
+      "confidence": 0.4539,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SDN BHD",
+        "raw_value": null,
+        "confidence": 0.6095,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6095,
+        "review_required": true
+      },
+      "confidence": 0.6095,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(CO,REG",
+        "raw_value": null,
+        "confidence": 0.8581,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8581,
+        "review_required": false
+      },
+      "confidence": 0.8581,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "704427-T",
+        "raw_value": null,
+        "confidence": 0.6012,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6012,
+        "review_required": true
+      },
+      "confidence": 0.6012,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "LOT  1851-4",
+        "raw_value": null,
+        "confidence": 0.5316,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5316,
+        "review_required": true
+      },
+      "confidence": 0.5316,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 3.9,
+    "raw_value": null,
+    "confidence": 0.8525,
+    "review_required": false
+  },
+  "overall_confidence": 0.8358,
+  "review_required": false
+}

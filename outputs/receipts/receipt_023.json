@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_023",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2056.72,
+    "contrast_score": 35.58,
+    "brightness_score": 244.83,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "tan woon yann",
+    "raw_value": null,
+    "confidence": 0.8127,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-12-25",
+    "raw_value": "25/12/2018",
+    "confidence": 0.7577,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "tan woon yann",
+        "raw_value": null,
+        "confidence": 0.7049,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7049,
+        "review_required": false
+      },
+      "confidence": 0.7049,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Book TA _k (TAMAN DAYA) SDN BMD",
+        "raw_value": null,
+        "confidence": 0.4929,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4929,
+        "review_required": true
+      },
+      "confidence": 0.4929,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "789H17-W",
+        "raw_value": null,
+        "confidence": 0.357,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.357,
+        "review_required": true
+      },
+      "confidence": 0.357,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TAMAN DAYA;",
+        "raw_value": null,
+        "confidence": 0.7475,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7475,
+        "review_required": false
+      },
+      "confidence": 0.7475,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "81100 JOHOR BAHRU",
+        "raw_value": null,
+        "confidence": 0.9634,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9634,
+        "review_required": false
+      },
+      "confidence": 0.9634,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 9.0,
+    "raw_value": null,
+    "confidence": 0.8102,
+    "review_required": false
+  },
+  "overall_confidence": 0.7935,
+  "review_required": false
+}

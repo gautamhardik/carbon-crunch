@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_100",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 3761.33,
+    "contrast_score": 26.66,
+    "brightness_score": 251.23,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "Ao3o96",
+    "raw_value": null,
+    "confidence": 0.8507,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-23",
+    "raw_value": "2018-03-23",
+    "confidence": 0.7957,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Ao3o96",
+        "raw_value": null,
+        "confidence": 0.5088,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5088,
+        "review_required": true
+      },
+      "confidence": 0.5088,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Morganflelde",
+        "raw_value": null,
+        "confidence": 0.5182,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5182,
+        "review_required": true
+      },
+      "confidence": 0.5182,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Home 0",
+        "raw_value": null,
+        "confidence": 0.3717,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3717,
+        "review_required": true
+      },
+      "confidence": 0.3717,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Sricky Bcrea #",
+        "raw_value": null,
+        "confidence": 0.3623,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3623,
+        "review_required": true
+      },
+      "confidence": 0.3623,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "ineless Kitchenette Sdn Bhd",
+        "raw_value": null,
+        "confidence": 0.958,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.958,
+        "review_required": false
+      },
+      "confidence": 0.958,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 593.1,
+    "raw_value": null,
+    "confidence": 0.8482,
+    "review_required": false
+  },
+  "overall_confidence": 0.8315,
+  "review_required": false
+}

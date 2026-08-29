@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_139",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 966.66,
+    "contrast_score": 30.48,
+    "brightness_score": 246.36,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "3180303",
+    "raw_value": null,
+    "confidence": 0.8714,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.6164,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "3180303",
+        "raw_value": null,
+        "confidence": 0.7675,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7675,
+        "review_required": false
+      },
+      "confidence": 0.7675,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "IANHING STATIONERY SDN BHID",
+        "raw_value": null,
+        "confidence": 0.8016,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8016,
+        "review_required": false
+      },
+      "confidence": 0.8016,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "162761-M)",
+        "raw_value": null,
+        "confidence": 0.8624,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8624,
+        "review_required": false
+      },
+      "confidence": 0.8624,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO. 32 & 33 JALAN SR 1/9, SEKSYEN 9",
+        "raw_value": null,
+        "confidence": 0.4719,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4719,
+        "review_required": true
+      },
+      "confidence": 0.4719,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TAMAN SERDANG RAYA;",
+        "raw_value": null,
+        "confidence": 0.8325,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8325,
+        "review_required": false
+      },
+      "confidence": 0.8325,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 0.68,
+    "raw_value": null,
+    "confidence": 0.8689,
+    "review_required": false
+  },
+  "overall_confidence": 0.7856,
+  "review_required": true
+}

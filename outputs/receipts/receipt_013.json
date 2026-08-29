@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_013",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 5982.86,
+    "contrast_score": 45.94,
+    "brightness_score": 158.14,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "Walmart",
+    "raw_value": null,
+    "confidence": 0.8918,
+    "review_required": false
+  },
+  "date": {
+    "value": "2020-10-18",
+    "raw_value": "10/18/20",
+    "confidence": 0.8368,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Give us feedback",
+        "raw_value": null,
+        "confidence": 0.9746,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9746,
+        "review_required": false
+      },
+      "confidence": 0.9746,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "survey .walmart",
+        "raw_value": null,
+        "confidence": 0.9022,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9022,
+        "review_required": false
+      },
+      "confidence": 0.9022,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "com",
+        "raw_value": null,
+        "confidence": 0.4241,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4241,
+        "review_required": true
+      },
+      "confidence": 0.4241,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "you! ID #: ZPB65JWCFZ2",
+        "raw_value": null,
+        "confidence": 0.6913,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6913,
+        "review_required": true
+      },
+      "confidence": 0.6913,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Walmart",
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "confidence": 0.9999,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 11.3,
+    "raw_value": null,
+    "confidence": 0.8893,
+    "review_required": false
+  },
+  "overall_confidence": 0.8726,
+  "review_required": false
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_068",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 288.6,
+    "contrast_score": 20.67,
+    "brightness_score": 251.56,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "WUTPPERISES@EDAD",
+    "raw_value": null,
+    "confidence": 0.6574,
+    "review_required": true
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4024,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "WUTPPERISES@EDAD",
+        "raw_value": null,
+        "confidence": 0.029,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.029,
+        "review_required": true
+      },
+      "confidence": 0.029,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "1El2503",
+        "raw_value": null,
+        "confidence": 0.0501,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0501,
+        "review_required": true
+      },
+      "confidence": 0.0501,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "812 AG Jalan Wzk Rermad &y'",
+        "raw_value": null,
+        "confidence": 0.0244,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0244,
+        "review_required": true
+      },
+      "confidence": 0.0244,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Fuez",
+        "raw_value": null,
+        "confidence": 0.2126,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2126,
+        "review_required": true
+      },
+      "confidence": 0.2126,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Wizna %ol Rermalz",
+        "raw_value": null,
+        "confidence": 0.045,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.045,
+        "review_required": true
+      },
+      "confidence": 0.045,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 4642.0,
+    "raw_value": null,
+    "confidence": 0.6549,
+    "review_required": true
+  },
+  "overall_confidence": 0.5716,
+  "review_required": true
+}

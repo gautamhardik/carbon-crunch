@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_140",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 814.53,
+    "contrast_score": 46.4,
+    "brightness_score": 235.79,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "Banh Mi CafE",
+    "raw_value": null,
+    "confidence": 0.867,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-10-29",
+    "raw_value": "29-10-2017",
+    "confidence": 0.812,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Banh Mi CafE",
+        "raw_value": null,
+        "confidence": 0.5656,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5656,
+        "review_required": true
+      },
+      "confidence": 0.5656,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Dimt Iiki: banh Ii cafe sdn bhd 1110644-W",
+        "raw_value": null,
+        "confidence": 0.5436,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5436,
+        "review_required": true
+      },
+      "confidence": 0.5436,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Ja lan Futeri 7/10",
+        "raw_value": null,
+        "confidence": 0.7291,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7291,
+        "review_required": false
+      },
+      "confidence": 0.7291,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Bandar Puter i",
+        "raw_value": null,
+        "confidence": 0.677,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.677,
+        "review_required": true
+      },
+      "confidence": 0.677,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "47100 Puchong",
+        "raw_value": null,
+        "confidence": 0.8912,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8912,
+        "review_required": false
+      },
+      "confidence": 0.8912,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 25.0,
+    "raw_value": null,
+    "confidence": 0.8645,
+    "review_required": false
+  },
+  "overall_confidence": 0.8478,
+  "review_required": false
+}

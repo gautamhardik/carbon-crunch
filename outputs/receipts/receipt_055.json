@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_055",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1304.62,
+    "contrast_score": 28.42,
+    "brightness_score": 246.25,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "1 80 0 4 8",
+    "raw_value": null,
+    "confidence": 0.8749,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-18",
+    "raw_value": "18/03/18",
+    "confidence": 0.8199,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "1 80 0 4 8",
+        "raw_value": null,
+        "confidence": 0.6044,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6044,
+        "review_required": true
+      },
+      "confidence": 0.6044,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Shell ISNI PETRO TRAding",
+        "raw_value": null,
+        "confidence": 0.1778,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1778,
+        "review_required": true
+      },
+      "confidence": 0.1778,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "No; 002643278-A",
+        "raw_value": null,
+        "confidence": 0.5807,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5807,
+        "review_required": true
+      },
+      "confidence": 0.5807,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Cowpzb85",
+        "raw_value": null,
+        "confidence": 0.1336,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1336,
+        "review_required": true
+      },
+      "confidence": 0.1336,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Lon\"",
+        "raw_value": null,
+        "confidence": 0.2383,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2383,
+        "review_required": true
+      },
+      "confidence": 0.2383,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "raw_value": null,
+    "confidence": 0.8724,
+    "review_required": false
+  },
+  "overall_confidence": 0.8557,
+  "review_required": false
+}

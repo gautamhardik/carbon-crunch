@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_051",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2365.03,
+    "contrast_score": 43.68,
+    "brightness_score": 191.87,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "BHD",
+    "raw_value": null,
+    "confidence": 0.8986,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-12-20",
+    "raw_value": "20/12/2017",
+    "confidence": 0.8436,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LIGHTROOM_ GALLERY SDN",
+        "raw_value": null,
+        "confidence": 0.718,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.718,
+        "review_required": false
+      },
+      "confidence": 0.718,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "BHD",
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "confidence": 0.9999,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "JALAN ASTANA iC,",
+        "raw_value": null,
+        "confidence": 0.6878,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6878,
+        "review_required": true
+      },
+      "confidence": 0.6878,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BANDAR BUKIT RAJA,",
+        "raw_value": null,
+        "confidence": 0.3568,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3568,
+        "review_required": true
+      },
+      "confidence": 0.3568,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "41050",
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "confidence": 1.0,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "raw_value": null,
+    "confidence": 0.8961,
+    "review_required": false
+  },
+  "overall_confidence": 0.8794,
+  "review_required": false
+}

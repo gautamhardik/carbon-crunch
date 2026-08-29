@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_105",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2369.6,
+    "contrast_score": 21.16,
+    "brightness_score": 252.73,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "A8zttb",
+    "raw_value": null,
+    "confidence": 0.758,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.503,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "UNIHAKKA INTERNATIONALSDN BKD?",
+        "raw_value": null,
+        "confidence": 0.5145,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5145,
+        "review_required": true
+      },
+      "confidence": 0.5145,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "{24 Mer 201 _",
+        "raw_value": null,
+        "confidence": 0.1779,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1779,
+        "review_required": true
+      },
+      "confidence": 0.1779,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "{067388-U)",
+        "raw_value": null,
+        "confidence": 0.1984,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1984,
+        "review_required": true
+      },
+      "confidence": 0.1984,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "[12; Jalan Tampoi 7i4 Kawasan _",
+        "raw_value": null,
+        "confidence": 0.24,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.24,
+        "review_required": true
+      },
+      "confidence": 0.24,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "{Tampol8",
+        "raw_value": null,
+        "confidence": 0.3648,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3648,
+        "review_required": true
+      },
+      "confidence": 0.3648,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 59.2,
+    "raw_value": null,
+    "confidence": 0.7555,
+    "review_required": false
+  },
+  "overall_confidence": 0.6722,
+  "review_required": true
+}

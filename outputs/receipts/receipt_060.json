@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_060",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2587.12,
+    "contrast_score": 49.51,
+    "brightness_score": 238.57,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "FUYI MINI MARKET",
+    "raw_value": null,
+    "confidence": 0.9161,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-01-25",
+    "raw_value": "25/01/2018",
+    "confidence": 0.8611,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "FUYI MINI MARKET",
+        "raw_value": null,
+        "confidence": 0.8579,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8579,
+        "review_required": false
+      },
+      "confidence": 0.8579,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "BR No_",
+        "raw_value": null,
+        "confidence": 0.9701,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9701,
+        "review_required": false
+      },
+      "confidence": 0.9701,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "0195932-X",
+        "raw_value": null,
+        "confidence": 0.749,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.749,
+        "review_required": false
+      },
+      "confidence": 0.749,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO 43-45-47G",
+        "raw_value": null,
+        "confidence": 0.7251,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7251,
+        "review_required": false
+      },
+      "confidence": 0.7251,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TAMAN BEJATI",
+        "raw_value": null,
+        "confidence": 0.9141,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9141,
+        "review_required": false
+      },
+      "confidence": 0.9141,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 9.0,
+    "raw_value": null,
+    "confidence": 0.9136,
+    "review_required": false
+  },
+  "overall_confidence": 0.8969,
+  "review_required": false
+}

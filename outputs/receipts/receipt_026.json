@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_026",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2473.62,
+    "contrast_score": 33.47,
+    "brightness_score": 245.93,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "tan woon yann",
+    "raw_value": null,
+    "confidence": 0.831,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.576,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "tan woon yann",
+        "raw_value": null,
+        "confidence": 0.9992,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9992,
+        "review_required": false
+      },
+      "confidence": 0.9992,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "YONGFATT ENTERPRISE",
+        "raw_value": null,
+        "confidence": 0.9967,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9967,
+        "review_required": false
+      },
+      "confidence": 0.9967,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "#M0517726)",
+        "raw_value": null,
+        "confidence": 0.3525,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3525,
+        "review_required": true
+      },
+      "confidence": 0.3525,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "81100 JOHOR BAHRU",
+        "raw_value": null,
+        "confidence": 0.9137,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9137,
+        "review_required": false
+      },
+      "confidence": 0.9137,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "raw_value": null,
+        "confidence": 0.9894,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9894,
+        "review_required": false
+      },
+      "confidence": 0.9894,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 80.91,
+    "raw_value": null,
+    "confidence": 0.8285,
+    "review_required": false
+  },
+  "overall_confidence": 0.7452,
+  "review_required": true
+}

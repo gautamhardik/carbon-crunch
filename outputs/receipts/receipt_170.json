@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_170",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 7428.06,
+    "contrast_score": 49.14,
+    "brightness_score": 240.97,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "AEON Co_",
+    "raw_value": null,
+    "confidence": 0.8517,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-14",
+    "raw_value": "14/03/2018",
+    "confidence": 0.7967,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "AEON Co_",
+        "raw_value": null,
+        "confidence": 0.8745,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8745,
+        "review_required": false
+      },
+      "confidence": 0.8745,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(m) BHD ( 126926-H)",
+        "raw_value": null,
+        "confidence": 0.5338,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5338,
+        "review_required": true
+      },
+      "confidence": 0.5338,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "3RD FLR ,",
+        "raw_value": null,
+        "confidence": 0.682,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.682,
+        "review_required": true
+      },
+      "confidence": 0.682,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "AEON TAMAN MALURI SC",
+        "raw_value": null,
+        "confidence": 0.4849,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4849,
+        "review_required": true
+      },
+      "confidence": 0.4849,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JLN JEJAKA ,",
+        "raw_value": null,
+        "confidence": 0.8104,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8104,
+        "review_required": false
+      },
+      "confidence": 0.8104,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 0.7,
+    "raw_value": null,
+    "confidence": 0.8492,
+    "review_required": false
+  },
+  "overall_confidence": 0.8325,
+  "review_required": false
+}

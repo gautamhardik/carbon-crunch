@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_149",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 299.21,
+    "contrast_score": 47.1,
+    "brightness_score": 234.56,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "KON KWA HARDWARE TRADING",
+    "raw_value": null,
+    "confidence": 0.883,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.628,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "KON KWA HARDWARE TRADING",
+        "raw_value": null,
+        "confidence": 0.7561,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7561,
+        "review_required": false
+      },
+      "confidence": 0.7561,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Campany Reg; Na. : 001055194X",
+        "raw_value": null,
+        "confidence": 0.3985,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3985,
+        "review_required": true
+      },
+      "confidence": 0.3985,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "NO 37, JALAN MANIS 7, TAMAN SEGAR,",
+        "raw_value": null,
+        "confidence": 0.6358,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6358,
+        "review_required": true
+      },
+      "confidence": 0.6358,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "56100 CHERAS; KUALA LuMPUR;",
+        "raw_value": null,
+        "confidence": 0.621,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.621,
+        "review_required": true
+      },
+      "confidence": 0.621,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "+603-9130 2672",
+        "raw_value": null,
+        "confidence": 0.7266,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7266,
+        "review_required": false
+      },
+      "confidence": 0.7266,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 18.49,
+    "raw_value": null,
+    "confidence": 0.8805,
+    "review_required": false
+  },
+  "overall_confidence": 0.7972,
+  "review_required": true
+}

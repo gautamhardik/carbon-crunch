@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_005",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 550.47,
+    "contrast_score": 38.57,
+    "brightness_score": 119.63,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "WAL+MART",
+    "raw_value": null,
+    "confidence": 0.7918,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.5368,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "WAL+MART",
+        "raw_value": null,
+        "confidence": 0.4542,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4542,
+        "review_required": true
+      },
+      "confidence": 0.4542,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Save money. Live better.",
+        "raw_value": null,
+        "confidence": 0.634,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.634,
+        "review_required": true
+      },
+      "confidence": 0.634,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "WE SELL FOR LESS",
+        "raw_value": null,
+        "confidence": 0.7592,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7592,
+        "review_required": false
+      },
+      "confidence": 0.7592,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "MANAGEr",
+        "raw_value": null,
+        "confidence": 0.3052,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3052,
+        "review_required": true
+      },
+      "confidence": 0.3052,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Bez s5edion",
+        "raw_value": null,
+        "confidence": 0.004,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.004,
+        "review_required": true
+      },
+      "confidence": 0.004,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 3.0,
+    "raw_value": null,
+    "confidence": 0.7893,
+    "review_required": false
+  },
+  "overall_confidence": 0.706,
+  "review_required": true
+}

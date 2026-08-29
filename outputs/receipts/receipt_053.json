@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_053",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2293.82,
+    "contrast_score": 42.06,
+    "brightness_score": 186.19,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "BHD",
+    "raw_value": null,
+    "confidence": 0.8682,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-11-20",
+    "raw_value": "20/11/2017",
+    "confidence": 0.8132,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "LIGHTROOM GALLERY  SDN",
+        "raw_value": null,
+        "confidence": 0.5829,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5829,
+        "review_required": true
+      },
+      "confidence": 0.5829,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "No:",
+        "raw_value": null,
+        "confidence": 0.6593,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6593,
+        "review_required": true
+      },
+      "confidence": 0.6593,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "28,, JALAN ASTANA 1G0",
+        "raw_value": null,
+        "confidence": 0.1094,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1094,
+        "review_required": true
+      },
+      "confidence": 0.1094,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BANDAR BUKIT RAJA,",
+        "raw_value": null,
+        "confidence": 0.7925,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7925,
+        "review_required": false
+      },
+      "confidence": 0.7925,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "KLANG SELANGOR D. E",
+        "raw_value": null,
+        "confidence": 0.9381,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9381,
+        "review_required": false
+      },
+      "confidence": 0.9381,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "raw_value": null,
+    "confidence": 0.8657,
+    "review_required": false
+  },
+  "overall_confidence": 0.849,
+  "review_required": false
+}

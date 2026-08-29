@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_160",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 449.75,
+    "contrast_score": 36.2,
+    "brightness_score": 234.56,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "IKANO HANDELSDN BHD",
+    "raw_value": null,
+    "confidence": 0.8997,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-09-08",
+    "raw_value": "09/08/17",
+    "confidence": 0.8447,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "IKANO HANDELSDN BHD",
+        "raw_value": null,
+        "confidence": 0.9142,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9142,
+        "review_required": false
+      },
+      "confidence": 0.9142,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(1074617K)",
+        "raw_value": null,
+        "confidence": 0.8081,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8081,
+        "review_required": false
+      },
+      "confidence": 0.8081,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "IKEA",
+        "raw_value": null,
+        "confidence": 0.9997,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9997,
+        "review_required": false
+      },
+      "confidence": 0.9997,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Cheras",
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "confidence": 1.0,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "No 24 Jalan Cochrane",
+        "raw_value": null,
+        "confidence": 0.6979,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6979,
+        "review_required": true
+      },
+      "confidence": 0.6979,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 80.0,
+    "raw_value": null,
+    "confidence": 0.8972,
+    "review_required": false
+  },
+  "overall_confidence": 0.8805,
+  "review_required": false
+}

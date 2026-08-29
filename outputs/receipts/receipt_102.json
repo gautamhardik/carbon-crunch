@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_102",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2294.96,
+    "contrast_score": 20.8,
+    "brightness_score": 252.79,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "'Knz Izz",
+    "raw_value": null,
+    "confidence": 0.7482,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-25",
+    "raw_value": "25 Mar 2018",
+    "confidence": 0.6932,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'Knz Izz",
+        "raw_value": null,
+        "confidence": 0.1595,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1595,
+        "review_required": true
+      },
+      "confidence": 0.1595,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "UNIHAKKA INTERNATIONALSDN BAp}",
+        "raw_value": null,
+        "confidence": 0.3453,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3453,
+        "review_required": true
+      },
+      "confidence": 0.3453,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(867388-U) -",
+        "raw_value": null,
+        "confidence": 0.2579,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2579,
+        "review_required": true
+      },
+      "confidence": 0.2579,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "s1z;Jalen Tampol",
+        "raw_value": null,
+        "confidence": 0.2212,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2212,
+        "review_required": true
+      },
+      "confidence": 0.2212,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "00-Jobui",
+        "raw_value": null,
+        "confidence": 0.0879,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0879,
+        "review_required": true
+      },
+      "confidence": 0.0879,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 55.5,
+    "raw_value": null,
+    "confidence": 0.7457,
+    "review_required": false
+  },
+  "overall_confidence": 0.729,
+  "review_required": false
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_046",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2316.36,
+    "contrast_score": 48.31,
+    "brightness_score": 180.31,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "JALAN",
+    "raw_value": null,
+    "confidence": 0.8277,
+    "review_required": false
+  },
+  "date": {
+    "value": "2001-02-01",
+    "raw_value": "2-1-1",
+    "confidence": 0.7727,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "RESTORAN  HASSANBISTRO",
+        "raw_value": null,
+        "confidence": 0.5881,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5881,
+        "review_required": true
+      },
+      "confidence": 0.5881,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "NO,2-1-1",
+        "raw_value": null,
+        "confidence": 0.5714,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5714,
+        "review_required": true
+      },
+      "confidence": 0.5714,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JALAN",
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "confidence": 0.9998,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "FTIA PRINA 0",
+        "raw_value": null,
+        "confidence": 0.7819,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7819,
+        "review_required": false
+      },
+      "confidence": 0.7819,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "U 13/0 SET' \"l AM  40170",
+        "raw_value": null,
+        "confidence": 0.2025,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2025,
+        "review_required": true
+      },
+      "confidence": 0.2025,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 15.0,
+    "raw_value": null,
+    "confidence": 0.8252,
+    "review_required": false
+  },
+  "overall_confidence": 0.8085,
+  "review_required": false
+}

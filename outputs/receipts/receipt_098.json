@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_098",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 4265.05,
+    "contrast_score": 25.51,
+    "brightness_score": 251.79,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "YONG TAT HARDWARE TRADING",
+    "raw_value": null,
+    "confidence": 0.866,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-13",
+    "raw_value": "13/03/2018",
+    "confidence": 0.811,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "#ozo ?2",
+        "raw_value": null,
+        "confidence": 0.2262,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2262,
+        "review_required": true
+      },
+      "confidence": 0.2262,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "YONG TAT HARDWARE TRADING",
+        "raw_value": null,
+        "confidence": 0.7343,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7343,
+        "review_required": false
+      },
+      "confidence": 0.7343,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "{JMo292437-D)",
+        "raw_value": null,
+        "confidence": 0.4205,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4205,
+        "review_required": true
+      },
+      "confidence": 0.4205,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "NQ 4,JALAN PERJIRANAN 10,",
+        "raw_value": null,
+        "confidence": 0.6386,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6386,
+        "review_required": true
+      },
+      "confidence": 0.6386,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TAMAN AIR BIRU;",
+        "raw_value": null,
+        "confidence": 0.5968,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5968,
+        "review_required": true
+      },
+      "confidence": 0.5968,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 95.17,
+    "raw_value": null,
+    "confidence": 0.8635,
+    "review_required": false
+  },
+  "overall_confidence": 0.8468,
+  "review_required": false
+}

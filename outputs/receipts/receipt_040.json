@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_040",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1698.6,
+    "contrast_score": 47.09,
+    "brightness_score": 227.92,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "CROSS CHANNEL NE WORK SDN. BHD_",
+    "raw_value": null,
+    "confidence": 0.8936,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-12-31",
+    "raw_value": "31/12/2017",
+    "confidence": 0.8386,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "CROSS CHANNEL NE WORK SDN. BHD_",
+        "raw_value": null,
+        "confidence": 0.4796,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4796,
+        "review_required": true
+      },
+      "confidence": 0.4796,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "47, JALAN MERANTI 1, SEK: 3,",
+        "raw_value": null,
+        "confidence": 0.59,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.59,
+        "review_required": true
+      },
+      "confidence": 0.59,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BANDAR UTAMA BATANG KALI ,",
+        "raw_value": null,
+        "confidence": 0.6046,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6046,
+        "review_required": true
+      },
+      "confidence": 0.6046,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "44300 BATANG KALI, SELANGOR;",
+        "raw_value": null,
+        "confidence": 0.439,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.439,
+        "review_required": true
+      },
+      "confidence": 0.439,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Tel",
+        "raw_value": null,
+        "confidence": 0.9977,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9977,
+        "review_required": false
+      },
+      "confidence": 0.9977,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 0.45,
+    "raw_value": null,
+    "confidence": 0.8911,
+    "review_required": false
+  },
+  "overall_confidence": 0.8744,
+  "review_required": false
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_070",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 747.91,
+    "contrast_score": 33.64,
+    "brightness_score": 238.85,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "RAIT",
+    "raw_value": null,
+    "confidence": 0.8341,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-01-24",
+    "raw_value": "24-01-18",
+    "confidence": 0.7791,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "99 SPEED HART",
+        "raw_value": null,
+        "confidence": 0.9238,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9238,
+        "review_required": false
+      },
+      "confidence": 0.9238,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "SR 619F1-X)",
+        "raw_value": null,
+        "confidence": 0.1456,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1456,
+        "review_required": true
+      },
+      "confidence": 0.1456,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Lot P I, 2811, JALAN",
+        "raw_value": null,
+        "confidence": 0.4548,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4548,
+        "review_required": true
+      },
+      "confidence": 0.4548,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TAMAN:AERKELEY",
+        "raw_value": null,
+        "confidence": 0.1986,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1986,
+        "review_required": true
+      },
+      "confidence": 0.1986,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "41150",
+        "raw_value": null,
+        "confidence": 0.9947,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9947,
+        "review_required": false
+      },
+      "confidence": 0.9947,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 2.5,
+    "raw_value": null,
+    "confidence": 0.8316,
+    "review_required": false
+  },
+  "overall_confidence": 0.8149,
+  "review_required": false
+}

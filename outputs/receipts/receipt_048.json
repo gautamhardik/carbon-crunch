@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_048",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2517.06,
+    "contrast_score": 45.05,
+    "brightness_score": 182.98,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "ASIA MART",
+    "raw_value": null,
+    "confidence": 0.8894,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-12-22",
+    "raw_value": "22/12/2017",
+    "confidence": 0.8344,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ASIA MART",
+        "raw_value": null,
+        "confidence": 0.959,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.959,
+        "review_required": false
+      },
+      "confidence": 0.959,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(SA0264195-T)",
+        "raw_value": null,
+        "confidence": 0.7703,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7703,
+        "review_required": false
+      },
+      "confidence": 0.7703,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO.23 BATU 10, TAMAN",
+        "raw_value": null,
+        "confidence": 0.6998,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6998,
+        "review_required": true
+      },
+      "confidence": 0.6998,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JALAN KAPAR, 42200 KLANG,",
+        "raw_value": null,
+        "confidence": 0.9523,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9523,
+        "review_required": false
+      },
+      "confidence": 0.9523,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "GST ID",
+        "raw_value": null,
+        "confidence": 0.9868,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9868,
+        "review_required": false
+      },
+      "confidence": 0.9868,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 25.0,
+    "raw_value": null,
+    "confidence": 0.8869,
+    "review_required": false
+  },
+  "overall_confidence": 0.8702,
+  "review_required": false
+}

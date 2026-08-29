@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_095",
+  "status": "REVIEW_REQUIRED",
+  "image_quality": {
+    "blur_score": 3948.35,
+    "contrast_score": 22.97,
+    "brightness_score": 252.35,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "8232",
+    "raw_value": null,
+    "confidence": 0.7177,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-118",
+    "raw_value": "118/03/18",
+    "confidence": 0.6627,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "4Xv8",
+        "raw_value": null,
+        "confidence": 0.0489,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0489,
+        "review_required": true
+      },
+      "confidence": 0.0489,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "7#X",
+        "raw_value": null,
+        "confidence": 0.1295,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1295,
+        "review_required": true
+      },
+      "confidence": 0.1295,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "0CXR0",
+        "raw_value": null,
+        "confidence": 0.089,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.089,
+        "review_required": true
+      },
+      "confidence": 0.089,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "8232",
+        "raw_value": null,
+        "confidence": 0.0464,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0464,
+        "review_required": true
+      },
+      "confidence": 0.0464,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "PHSAR, NIMI",
+        "raw_value": null,
+        "confidence": 0.2419,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2419,
+        "review_required": true
+      },
+      "confidence": 0.2419,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 94.0,
+    "raw_value": null,
+    "confidence": 0.7152,
+    "review_required": false
+  },
+  "overall_confidence": 0.6985,
+  "review_required": true
+}

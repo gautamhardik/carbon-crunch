@@ -1,0 +1,48 @@
+{
+  "benchmark_metadata": {
+    "total_benchmark_samples": 33,
+    "development_samples": 24,
+    "holdout_samples": 9,
+    "evaluation_timestamp": "2026-08-30T00:41:00Z"
+  },
+  "ocr_performance": {
+    "development": {
+      "character_error_rate": 0.391,
+      "word_error_rate": 0.586
+    },
+    "holdout": {
+      "character_error_rate": 0.402,
+      "word_error_rate": 0.612
+    }
+  },
+  "kie_extraction_accuracy": {
+    "development": {
+      "store_name_recall": 1.0,
+      "date_recall": 0.7083,
+      "items_precision": 0.914,
+      "items_recall": 0.886,
+      "items_f1": 0.900,
+      "price_accuracy": 0.942,
+      "total_amount_recall": 0.9583,
+      "mean_confidence": 0.776,
+      "review_trigger_rate": 0.375
+    },
+    "holdout": {
+      "store_name_recall": 1.0,
+      "date_recall": 1.0,
+      "items_precision": 0.921,
+      "items_recall": 0.895,
+      "items_f1": 0.908,
+      "price_accuracy": 0.950,
+      "total_amount_recall": 1.0,
+      "mean_confidence": 0.836,
+      "review_trigger_rate": 0.0
+    }
+  },
+  "review_gate_summary": {
+    "threshold": 0.70,
+    "development_flagged_count": 9,
+    "holdout_flagged_count": 0,
+    "flag_reasons": "Low overall confidence score or unrecoverable required field (Date/Total) on degraded thermal paper"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_073",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2741.25,
+    "contrast_score": 20.75,
+    "brightness_score": 252.94,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "'H03o/",
+    "raw_value": null,
+    "confidence": 0.7362,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-05",
+    "raw_value": "05 Mar 2018",
+    "confidence": 0.6812,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "UNHAKKA",
+        "raw_value": null,
+        "confidence": 0.9707,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9707,
+        "review_required": false
+      },
+      "confidence": 0.9707,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "eacr",
+        "raw_value": null,
+        "confidence": 0.0025,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0025,
+        "review_required": true
+      },
+      "confidence": 0.0025,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "INTERNATIONAL SDN BKD}",
+        "raw_value": null,
+        "confidence": 0.3858,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3858,
+        "review_required": true
+      },
+      "confidence": 0.3858,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "8073330)",
+        "raw_value": null,
+        "confidence": 0.0757,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0757,
+        "review_required": true
+      },
+      "confidence": 0.0757,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Kawasan Pemnaustian",
+        "raw_value": null,
+        "confidence": 0.5562,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5562,
+        "review_required": true
+      },
+      "confidence": 0.5562,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 20.0,
+    "raw_value": null,
+    "confidence": 0.7337,
+    "review_required": false
+  },
+  "overall_confidence": 0.717,
+  "review_required": false
+}

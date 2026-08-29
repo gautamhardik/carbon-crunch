@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_097",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 4020.28,
+    "contrast_score": 24.79,
+    "brightness_score": 251.98,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "HARPWARE TRADING",
+    "raw_value": null,
+    "confidence": 0.7296,
+    "review_required": false
+  },
+  "date": {
+    "value": "2001-12-04",
+    "raw_value": "12.4.1",
+    "confidence": 0.6746,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "YYONG:TAT: .",
+        "raw_value": null,
+        "confidence": 0.1277,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1277,
+        "review_required": true
+      },
+      "confidence": 0.1277,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "HARPWARE TRADING",
+        "raw_value": null,
+        "confidence": 0.5441,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5441,
+        "review_required": true
+      },
+      "confidence": 0.5441,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'JMQ292487-D",
+        "raw_value": null,
+        "confidence": 0.4616,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4616,
+        "review_required": true
+      },
+      "confidence": 0.4616,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'NQ # JALAN PERJIRANAN t0,",
+        "raw_value": null,
+        "confidence": 0.2678,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2678,
+        "review_required": true
+      },
+      "confidence": 0.2678,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "AMAN AIR BR)",
+        "raw_value": null,
+        "confidence": 0.247,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.247,
+        "review_required": true
+      },
+      "confidence": 0.247,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 72.0,
+    "raw_value": null,
+    "confidence": 0.7271,
+    "review_required": false
+  },
+  "overall_confidence": 0.7104,
+  "review_required": false
+}

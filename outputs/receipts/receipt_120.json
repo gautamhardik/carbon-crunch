@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_120",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 565.11,
+    "contrast_score": 24.18,
+    "brightness_score": 248.47,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "'No' 4",
+    "raw_value": null,
+    "confidence": 0.8059,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-25",
+    "raw_value": "25/03/18",
+    "confidence": 0.7509,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "ISTAR GROCER SDN BHD; (1171881-W):",
+        "raw_value": null,
+        "confidence": 0.3986,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3986,
+        "review_required": true
+      },
+      "confidence": 0.3986,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'No' 4",
+        "raw_value": null,
+        "confidence": 0.7118,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7118,
+        "review_required": false
+      },
+      "confidence": 0.7118,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Desa Pandan} Qff kampong Pandats",
+        "raw_value": null,
+        "confidence": 0.351,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.351,
+        "review_required": true
+      },
+      "confidence": 0.351,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "55100 Kuala Lumpur_",
+        "raw_value": null,
+        "confidence": 0.54,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.54,
+        "review_required": true
+      },
+      "confidence": 0.54,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'(GSTIREGNO: 000915943424);",
+        "raw_value": null,
+        "confidence": 0.7443,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7443,
+        "review_required": false
+      },
+      "confidence": 0.7443,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 67.0,
+    "raw_value": null,
+    "confidence": 0.8034,
+    "review_required": false
+  },
+  "overall_confidence": 0.7867,
+  "review_required": false
+}

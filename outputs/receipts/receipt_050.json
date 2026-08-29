@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_050",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1962.52,
+    "contrast_score": 45.24,
+    "brightness_score": 197.15,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "ELECTRICAL",
+    "raw_value": null,
+    "confidence": 0.8118,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-12-22",
+    "raw_value": "22/12/2017",
+    "confidence": 0.7568,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "HOME MASTeR KARDWARE &",
+        "raw_value": null,
+        "confidence": 0.2993,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2993,
+        "review_required": true
+      },
+      "confidence": 0.2993,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "ELECTRICAL",
+        "raw_value": null,
+        "confidence": 0.9235,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9235,
+        "review_required": false
+      },
+      "confidence": 0.9235,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Na.t13G & T15G, JALAN SETIA GEMDILANG",
+        "raw_value": null,
+        "confidence": 0.2916,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2916,
+        "review_required": true
+      },
+      "confidence": 0.2916,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "UtjeG DANDAR SETIA ALAM,",
+        "raw_value": null,
+        "confidence": 0.3729,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3729,
+        "review_required": true
+      },
+      "confidence": 0.3729,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "40170 BANDAR SETIA ALAM,",
+        "raw_value": null,
+        "confidence": 0.7625,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7625,
+        "review_required": false
+      },
+      "confidence": 0.7625,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 15.9,
+    "raw_value": null,
+    "confidence": 0.8093,
+    "review_required": false
+  },
+  "overall_confidence": 0.7926,
+  "review_required": false
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_142",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 748.49,
+    "contrast_score": 64.31,
+    "brightness_score": 226.59,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "(M)",
+    "raw_value": null,
+    "confidence": 0.8797,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-12-23",
+    "raw_value": "23/12/17",
+    "confidence": 0.8247,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "POPULAR",
+        "raw_value": null,
+        "confidence": 0.6088,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6088,
+        "review_required": true
+      },
+      "confidence": 0.6088,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BOok",
+        "raw_value": null,
+        "confidence": 0.6091,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6091,
+        "review_required": true
+      },
+      "confidence": 0.6091,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Co_",
+        "raw_value": null,
+        "confidence": 0.3519,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3519,
+        "review_required": true
+      },
+      "confidence": 0.3519,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(M)",
+        "raw_value": null,
+        "confidence": 0.9874,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9874,
+        "review_required": false
+      },
+      "confidence": 0.9874,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "SDN",
+        "raw_value": null,
+        "confidence": 0.999,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.999,
+        "review_required": false
+      },
+      "confidence": 0.999,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 4.2,
+    "raw_value": null,
+    "confidence": 0.8772,
+    "review_required": false
+  },
+  "overall_confidence": 0.8605,
+  "review_required": false
+}

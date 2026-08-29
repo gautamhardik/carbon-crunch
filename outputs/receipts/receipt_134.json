@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_134",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 418.01,
+    "contrast_score": 42.89,
+    "brightness_score": 238.56,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "AEON CO , (M) Bhd ( 126926-H)",
+    "raw_value": null,
+    "confidence": 0.8435,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.5885,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "AEON CO , (M) Bhd ( 126926-H)",
+        "raw_value": null,
+        "confidence": 0.395,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.395,
+        "review_required": true
+      },
+      "confidence": 0.395,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SRD FLR , AEON TAMAN MALURI SC",
+        "raw_value": null,
+        "confidence": 0.3432,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3432,
+        "review_required": true
+      },
+      "confidence": 0.3432,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JLN JEJAKA , TAMAN MALURI",
+        "raw_value": null,
+        "confidence": 0.7186,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7186,
+        "review_required": false
+      },
+      "confidence": 0.7186,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "CHERAS",
+        "raw_value": null,
+        "confidence": 0.6583,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6583,
+        "review_required": true
+      },
+      "confidence": 0.6583,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "55100 KUALA  LUMPUR",
+        "raw_value": null,
+        "confidence": 0.4847,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4847,
+        "review_required": true
+      },
+      "confidence": 0.4847,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 16.71,
+    "raw_value": null,
+    "confidence": 0.841,
+    "review_required": false
+  },
+  "overall_confidence": 0.7577,
+  "review_required": true
+}

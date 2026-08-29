@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_010",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 327.44,
+    "contrast_score": 20.0,
+    "brightness_score": 154.3,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "800'",
+    "raw_value": null,
+    "confidence": 0.7207,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4657,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "00 [Yramia | 9U",
+        "raw_value": null,
+        "confidence": 0.002,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.002,
+        "review_required": true
+      },
+      "confidence": 0.002,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "S8 -knce",
+        "raw_value": null,
+        "confidence": 0.0184,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0184,
+        "review_required": true
+      },
+      "confidence": 0.0184,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "800'",
+        "raw_value": null,
+        "confidence": 0.2678,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2678,
+        "review_required": true
+      },
+      "confidence": 0.2678,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "cece",
+        "raw_value": null,
+        "confidence": 0.8807,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8807,
+        "review_required": false
+      },
+      "confidence": 0.8807,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "or' your} chunce",
+        "raw_value": null,
+        "confidence": 0.3178,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3178,
+        "review_required": true
+      },
+      "confidence": 0.3178,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 962.0,
+    "raw_value": null,
+    "confidence": 0.7182,
+    "review_required": false
+  },
+  "overall_confidence": 0.6349,
+  "review_required": true
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_022",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1741.16,
+    "contrast_score": 73.46,
+    "brightness_score": 107.63,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "Winco",
+    "raw_value": null,
+    "confidence": 0.8386,
+    "review_required": false
+  },
+  "date": {
+    "value": "2014-09-08",
+    "raw_value": "09/08/14",
+    "confidence": 0.7836,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Winco",
+        "raw_value": null,
+        "confidence": 0.5275,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5275,
+        "review_required": true
+      },
+      "confidence": 0.5275,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Eoods",
+        "raw_value": null,
+        "confidence": 0.128,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.128,
+        "review_required": true
+      },
+      "confidence": 0.128,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "luw Phe ) eud",
+        "raw_value": null,
+        "confidence": 0.0301,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0301,
+        "review_required": true
+      },
+      "confidence": 0.0301,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "14 45184",
+        "raw_value": null,
+        "confidence": 0.1516,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1516,
+        "review_required": true
+      },
+      "confidence": 0.1516,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "75137",
+        "raw_value": null,
+        "confidence": 0.947,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.947,
+        "review_required": false
+      },
+      "confidence": 0.947,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 3.88,
+    "raw_value": null,
+    "confidence": 0.8361,
+    "review_required": false
+  },
+  "overall_confidence": 0.8194,
+  "review_required": false
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_064",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 3977.86,
+    "contrast_score": 36.33,
+    "brightness_score": 249.0,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "(001451437-M}",
+    "raw_value": null,
+    "confidence": 0.8931,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-01-27",
+    "raw_value": "27/01/2018",
+    "confidence": 0.8381,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "TEQ HENG STGATIQNERK & EOOKS",
+        "raw_value": null,
+        "confidence": 0.2066,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2066,
+        "review_required": true
+      },
+      "confidence": 0.2066,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(001451437-M}",
+        "raw_value": null,
+        "confidence": 0.5861,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5861,
+        "review_required": true
+      },
+      "confidence": 0.5861,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "NO. 53, JALAN BESAR, 45600",
+        "raw_value": null,
+        "confidence": 0.3257,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3257,
+        "review_required": true
+      },
+      "confidence": 0.3257,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BATATG QERYUNTA}",
+        "raw_value": null,
+        "confidence": 0.1829,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1829,
+        "review_required": true
+      },
+      "confidence": 0.1829,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SELANGOR DARUL EHSANIA",
+        "raw_value": null,
+        "confidence": 0.1438,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1438,
+        "review_required": true
+      },
+      "confidence": 0.1438,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 25.8,
+    "raw_value": null,
+    "confidence": 0.8906,
+    "review_required": false
+  },
+  "overall_confidence": 0.8739,
+  "review_required": false
+}

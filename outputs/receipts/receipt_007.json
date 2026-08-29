@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_007",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1202.7,
+    "contrast_score": 51.41,
+    "brightness_score": 146.73,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "chance",
+    "raw_value": null,
+    "confidence": 0.7896,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-05-04",
+    "raw_value": "05/04/17",
+    "confidence": 0.7346,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "' `",
+        "raw_value": null,
+        "confidence": 0.3039,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3039,
+        "review_required": true
+      },
+      "confidence": 0.3039,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "See back of receipt for",
+        "raw_value": null,
+        "confidence": 0.7612,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7612,
+        "review_required": false
+      },
+      "confidence": 0.7612,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "chance",
+        "raw_value": null,
+        "confidence": 0.9725,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9725,
+        "review_required": false
+      },
+      "confidence": 0.9725,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "win $1000",
+        "raw_value": null,
+        "confidence": 0.8399,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8399,
+        "review_required": false
+      },
+      "confidence": 0.8399,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "ID #:",
+        "raw_value": null,
+        "confidence": 0.76,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.76,
+        "review_required": false
+      },
+      "confidence": 0.76,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 76.6,
+    "raw_value": null,
+    "confidence": 0.7871,
+    "review_required": false
+  },
+  "overall_confidence": 0.7704,
+  "review_required": false
+}

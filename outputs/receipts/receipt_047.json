@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_047",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 963.73,
+    "contrast_score": 31.64,
+    "brightness_score": 202.53,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "99 Speen MaRT S/8 {519537-X)",
+    "raw_value": null,
+    "confidence": 0.7593,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-11-20",
+    "raw_value": "20-11-17",
+    "confidence": 0.7043,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "99 Speen MaRT S/8 {519537-X)",
+        "raw_value": null,
+        "confidence": 0.1377,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1377,
+        "review_required": true
+      },
+      "confidence": 0.1377,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "LOT P.t. 2811, JALAN ANGSA,",
+        "raw_value": null,
+        "confidence": 0.1544,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1544,
+        "review_required": true
+      },
+      "confidence": 0.1544,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Taman BeRKeLEY",
+        "raw_value": null,
+        "confidence": 0.0865,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0865,
+        "review_required": true
+      },
+      "confidence": 0.0865,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "G1150 KlaHC, SELANCOR",
+        "raw_value": null,
+        "confidence": 0.1289,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1289,
+        "review_required": true
+      },
+      "confidence": 0.1289,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "1413-SETIA ALAM 2",
+        "raw_value": null,
+        "confidence": 0.5378,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5378,
+        "review_required": true
+      },
+      "confidence": 0.5378,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 7.0,
+    "raw_value": null,
+    "confidence": 0.7568,
+    "review_required": false
+  },
+  "overall_confidence": 0.7401,
+  "review_required": false
+}

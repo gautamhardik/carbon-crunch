@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_099",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 4167.68,
+    "contrast_score": 27.94,
+    "brightness_score": 251.22,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "PERNIAGAAN ZKENG HUI",
+    "raw_value": null,
+    "confidence": 0.8526,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-16",
+    "raw_value": "16/03/2018",
+    "confidence": 0.7976,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Ap 206)",
+        "raw_value": null,
+        "confidence": 0.1493,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1493,
+        "review_required": true
+      },
+      "confidence": 0.1493,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "PERNIAGAAN ZKENG HUI",
+        "raw_value": null,
+        "confidence": 0.8435,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8435,
+        "review_required": false
+      },
+      "confidence": 0.8435,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "JMo325955-V",
+        "raw_value": null,
+        "confidence": 0.554,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.554,
+        "review_required": true
+      },
+      "confidence": 0.554,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "NO.5g JALAN PERMAS 9/6",
+        "raw_value": null,
+        "confidence": 0.5509,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5509,
+        "review_required": true
+      },
+      "confidence": 0.5509,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BANDAR BARU PERMAS JAYA",
+        "raw_value": null,
+        "confidence": 0.7496,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7496,
+        "review_required": false
+      },
+      "confidence": 0.7496,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 8.0,
+    "raw_value": null,
+    "confidence": 0.8501,
+    "review_required": false
+  },
+  "overall_confidence": 0.8334,
+  "review_required": false
+}

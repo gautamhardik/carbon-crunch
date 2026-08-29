@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_131",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 222.66,
+    "contrast_score": 40.75,
+    "brightness_score": 227.87,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "99 SPEED MART S/B (519537-X)",
+    "raw_value": null,
+    "confidence": 0.8175,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-02-20",
+    "raw_value": "20-02-18",
+    "confidence": 0.7625,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "99 SPEED MART S/B (519537-X)",
+        "raw_value": null,
+        "confidence": 0.626,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.626,
+        "review_required": true
+      },
+      "confidence": 0.626,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Lot P.T. 2811, JALAN ANCSA,",
+        "raw_value": null,
+        "confidence": 0.3953,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3953,
+        "review_required": true
+      },
+      "confidence": 0.3953,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TAMAN BERKELEY",
+        "raw_value": null,
+        "confidence": 0.6713,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6713,
+        "review_required": true
+      },
+      "confidence": 0.6713,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "41150 KLANG, SELANGOR",
+        "raw_value": null,
+        "confidence": 0.6098,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6098,
+        "review_required": true
+      },
+      "confidence": 0.6098,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "1249-Thn Pandan CahayA",
+        "raw_value": null,
+        "confidence": 0.3025,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3025,
+        "review_required": true
+      },
+      "confidence": 0.3025,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 9.9,
+    "raw_value": null,
+    "confidence": 0.815,
+    "review_required": false
+  },
+  "overall_confidence": 0.7983,
+  "review_required": false
+}

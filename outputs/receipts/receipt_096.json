@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_096",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 1119.64,
+    "contrast_score": 15.68,
+    "brightness_score": 253.84,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "RESTAURAWISsiN{u_tis",
+    "raw_value": null,
+    "confidence": 0.7185,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4635,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "RESTAURAWISsiN{u_tis",
+        "raw_value": null,
+        "confidence": 0.0171,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0171,
+        "review_required": true
+      },
+      "confidence": 0.0171,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "K3-173,JLS IBRAHIM Sult",
+        "raw_value": null,
+        "confidence": 0.0687,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0687,
+        "review_required": true
+      },
+      "confidence": 0.0687,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'80300   JQHOR; BAHRU",
+        "raw_value": null,
+        "confidence": 0.0918,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0918,
+        "review_required": true
+      },
+      "confidence": 0.0918,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JOhor",
+        "raw_value": null,
+        "confidence": 0.3271,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3271,
+        "review_required": true
+      },
+      "confidence": 0.3271,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "HPP",
+        "raw_value": null,
+        "confidence": 0.8123,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8123,
+        "review_required": false
+      },
+      "confidence": 0.8123,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 0.0,
+    "raw_value": null,
+    "confidence": 0.516,
+    "review_required": true
+  },
+  "overall_confidence": 0.566,
+  "review_required": true
+}

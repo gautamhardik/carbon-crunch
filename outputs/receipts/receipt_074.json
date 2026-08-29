@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_074",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 4602.94,
+    "contrast_score": 25.63,
+    "brightness_score": 251.73,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "AEON Co_",
+    "raw_value": null,
+    "confidence": 0.7863,
+    "review_required": false
+  },
+  "date": {
+    "value": "2016-06-03",
+    "raw_value": "06/03/2016",
+    "confidence": 0.7313,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "AEON Co_",
+        "raw_value": null,
+        "confidence": 0.8689,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8689,
+        "review_required": false
+      },
+      "confidence": 0.8689,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(M) BHD (126926-X)",
+        "raw_value": null,
+        "confidence": 0.4702,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4702,
+        "review_required": true
+      },
+      "confidence": 0.4702,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "3RD FLR , AEON TAMAK MALURI SC",
+        "raw_value": null,
+        "confidence": 0.4624,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4624,
+        "review_required": true
+      },
+      "confidence": 0.4624,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JLM JEJAKA _",
+        "raw_value": null,
+        "confidence": 0.6128,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6128,
+        "review_required": true
+      },
+      "confidence": 0.6128,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TAKAK MaLUpI",
+        "raw_value": null,
+        "confidence": 0.234,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.234,
+        "review_required": true
+      },
+      "confidence": 0.234,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 100.0,
+    "raw_value": null,
+    "confidence": 0.7838,
+    "review_required": false
+  },
+  "overall_confidence": 0.7671,
+  "review_required": false
+}

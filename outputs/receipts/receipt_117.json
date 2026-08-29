@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_117",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 550.95,
+    "contrast_score": 46.3,
+    "brightness_score": 237.42,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "BLG",
+    "raw_value": null,
+    "confidence": 0.9032,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-08-03",
+    "raw_value": "08/03/18",
+    "confidence": 0.8482,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "BLG",
+        "raw_value": null,
+        "confidence": 0.6668,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6668,
+        "review_required": true
+      },
+      "confidence": 0.6668,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "s _Jndupeueteat Groret",
+        "raw_value": null,
+        "confidence": 0.1027,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1027,
+        "review_required": true
+      },
+      "confidence": 0.1027,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BENS INDEPENDENT GROCER SDN,",
+        "raw_value": null,
+        "confidence": 0.9349,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9349,
+        "review_required": false
+      },
+      "confidence": 0.9349,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "BHD",
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "confidence": 0.9999,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(913144-A)",
+        "raw_value": null,
+        "confidence": 0.9992,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9992,
+        "review_required": false
+      },
+      "confidence": 0.9992,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 81.0,
+    "raw_value": null,
+    "confidence": 0.9007,
+    "review_required": false
+  },
+  "overall_confidence": 0.884,
+  "review_required": false
+}

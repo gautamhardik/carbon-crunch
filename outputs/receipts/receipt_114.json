@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_114",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 525.4,
+    "contrast_score": 48.58,
+    "brightness_score": 235.97,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "BLC",
+    "raw_value": null,
+    "confidence": 0.9005,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-12-03",
+    "raw_value": "12/03/18",
+    "confidence": 0.8455,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "BLC",
+        "raw_value": null,
+        "confidence": 0.605,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.605,
+        "review_required": true
+      },
+      "confidence": 0.605,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Zwr; Jndepeuetant Grarr",
+        "raw_value": null,
+        "confidence": 0.1802,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1802,
+        "review_required": true
+      },
+      "confidence": 0.1802,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BENS INDFPENDENT GROCER SDN,",
+        "raw_value": null,
+        "confidence": 0.649,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.649,
+        "review_required": true
+      },
+      "confidence": 0.649,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BHD",
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9998,
+        "review_required": false
+      },
+      "confidence": 0.9998,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(913144-A)",
+        "raw_value": null,
+        "confidence": 0.6113,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6113,
+        "review_required": true
+      },
+      "confidence": 0.6113,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 77.2,
+    "raw_value": null,
+    "confidence": 0.898,
+    "review_required": false
+  },
+  "overall_confidence": 0.8813,
+  "review_required": false
+}

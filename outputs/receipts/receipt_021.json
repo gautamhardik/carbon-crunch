@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_021",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2611.24,
+    "contrast_score": 49.13,
+    "brightness_score": 180.0,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "cexce",
+    "raw_value": null,
+    "confidence": 0.8813,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.6263,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "cexce",
+        "raw_value": null,
+        "confidence": 0.1454,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1454,
+        "review_required": true
+      },
+      "confidence": 0.1454,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Thornton",
+        "raw_value": null,
+        "confidence": 0.9884,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9884,
+        "review_required": false
+      },
+      "confidence": 0.9884,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "#629",
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "confidence": 0.9999,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "16375 N. Washington St _",
+        "raw_value": null,
+        "confidence": 0.5226,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5226,
+        "review_required": true
+      },
+      "confidence": 0.5226,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Thornton, CO 80023",
+        "raw_value": null,
+        "confidence": 0.7354,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7354,
+        "review_required": false
+      },
+      "confidence": 0.7354,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 4.45,
+    "raw_value": null,
+    "confidence": 0.8788,
+    "review_required": false
+  },
+  "overall_confidence": 0.7955,
+  "review_required": true
+}

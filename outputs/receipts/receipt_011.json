@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_011",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1736.4,
+    "contrast_score": 65.92,
+    "brightness_score": 131.35,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "Walmart -",
+    "raw_value": null,
+    "confidence": 0.8095,
+    "review_required": false
+  },
+  "date": {
+    "value": "2021-10-31",
+    "raw_value": "10/31/21",
+    "confidence": 0.7545,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Ieeelbuk k",
+        "raw_value": null,
+        "confidence": 0.0562,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0562,
+        "review_required": true
+      },
+      "confidence": 0.0562,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Thark  vout",
+        "raw_value": null,
+        "confidence": 0.1891,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1891,
+        "review_required": true
+      },
+      "confidence": 0.1891,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "I #",
+        "raw_value": null,
+        "confidence": 0.4114,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4114,
+        "review_required": true
+      },
+      "confidence": 0.4114,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "walmar",
+        "raw_value": null,
+        "confidence": 0.4363,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4363,
+        "review_required": true
+      },
+      "confidence": 0.4363,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "corn",
+        "raw_value": null,
+        "confidence": 0.5638,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5638,
+        "review_required": true
+      },
+      "confidence": 0.5638,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 86.0,
+    "raw_value": null,
+    "confidence": 0.807,
+    "review_required": false
+  },
+  "overall_confidence": 0.7903,
+  "review_required": false
+}

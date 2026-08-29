@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_081",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2755.06,
+    "contrast_score": 20.53,
+    "brightness_score": 252.98,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "10205z",
+    "raw_value": null,
+    "confidence": 0.7462,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4912,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "10205z",
+        "raw_value": null,
+        "confidence": 0.3745,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3745,
+        "review_required": true
+      },
+      "confidence": 0.3745,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BUNIHAKKAINTERNATIONALISDNBHD",
+        "raw_value": null,
+        "confidence": 0.4099,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4099,
+        "review_required": true
+      },
+      "confidence": 0.4099,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "013Mar Zq18,",
+        "raw_value": null,
+        "confidence": 0.1521,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1521,
+        "review_required": true
+      },
+      "confidence": 0.1521,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(867388 @)",
+        "raw_value": null,
+        "confidence": 0.5931,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5931,
+        "review_required": true
+      },
+      "confidence": 0.5931,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "42 lalan Tampoi 7 4 Kawasan Perindusirian",
+        "raw_value": null,
+        "confidence": 0.1592,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1592,
+        "review_required": true
+      },
+      "confidence": 0.1592,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 58.2,
+    "raw_value": null,
+    "confidence": 0.7437,
+    "review_required": false
+  },
+  "overall_confidence": 0.6604,
+  "review_required": true
+}

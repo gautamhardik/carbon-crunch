@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_065",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 5078.27,
+    "contrast_score": 39.29,
+    "brightness_score": 247.83,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "(001451637-M}",
+    "raw_value": null,
+    "confidence": 0.8953,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-12-02",
+    "raw_value": "12/02/2018",
+    "confidence": 0.8403,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "TED HENG ST ATIQNERV E BQOKS",
+        "raw_value": null,
+        "confidence": 0.3988,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3988,
+        "review_required": true
+      },
+      "confidence": 0.3988,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(001451637-M}",
+        "raw_value": null,
+        "confidence": 0.8927,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8927,
+        "review_required": false
+      },
+      "confidence": 0.8927,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "No. 53, JALAN GESAR, 45s00 BATANG BERJUNTAI",
+        "raw_value": null,
+        "confidence": 0.3643,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3643,
+        "review_required": true
+      },
+      "confidence": 0.3643,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SELANGOR DARUL EHSAN",
+        "raw_value": null,
+        "confidence": 0.6751,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6751,
+        "review_required": true
+      },
+      "confidence": 0.6751,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TeL",
+        "raw_value": null,
+        "confidence": 0.3271,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3271,
+        "review_required": true
+      },
+      "confidence": 0.3271,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 144.68,
+    "raw_value": null,
+    "confidence": 0.8928,
+    "review_required": false
+  },
+  "overall_confidence": 0.8761,
+  "review_required": false
+}

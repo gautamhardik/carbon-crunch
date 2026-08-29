@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_153",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 479.17,
+    "contrast_score": 39.26,
+    "brightness_score": 241.66,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+    "raw_value": null,
+    "confidence": 0.9207,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-01-17",
+    "raw_value": "17/01/2017",
+    "confidence": 0.8657,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+        "raw_value": null,
+        "confidence": 0.7719,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7719,
+        "review_required": false
+      },
+      "confidence": 0.7719,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+        "raw_value": null,
+        "confidence": 0.8901,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8901,
+        "review_required": false
+      },
+      "confidence": 0.8901,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TEL: 03-91334364",
+        "raw_value": null,
+        "confidence": 0.6843,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6843,
+        "review_required": true
+      },
+      "confidence": 0.6843,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "FAX; 03-91310522",
+        "raw_value": null,
+        "confidence": 0.984,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.984,
+        "review_required": false
+      },
+      "confidence": 0.984,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "WWWvivopac com",
+        "raw_value": null,
+        "confidence": 0.6073,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6073,
+        "review_required": true
+      },
+      "confidence": 0.6073,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 46.65,
+    "raw_value": null,
+    "confidence": 0.9182,
+    "review_required": false
+  },
+  "overall_confidence": 0.9015,
+  "review_required": false
+}

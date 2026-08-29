@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_092",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2960.01,
+    "contrast_score": 21.54,
+    "brightness_score": 252.77,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "Hpzc",
+    "raw_value": null,
+    "confidence": 0.7595,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-08",
+    "raw_value": "8 Mar 2018",
+    "confidence": 0.7045,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Hpzc",
+        "raw_value": null,
+        "confidence": 0.4815,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4815,
+        "review_required": true
+      },
+      "confidence": 0.4815,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "UNIHAKKA INTERNATIONAL;SDN BHP}",
+        "raw_value": null,
+        "confidence": 0.4042,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4042,
+        "review_required": true
+      },
+      "confidence": 0.4042,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "267388-[",
+        "raw_value": null,
+        "confidence": 0.4707,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4707,
+        "review_required": true
+      },
+      "confidence": 0.4707,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "812 Jalan ampol",
+        "raw_value": null,
+        "confidence": 0.321,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.321,
+        "review_required": true
+      },
+      "confidence": 0.321,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Kawasan Parindustrian",
+        "raw_value": null,
+        "confidence": 0.8747,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8747,
+        "review_required": false
+      },
+      "confidence": 0.8747,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 53.7,
+    "raw_value": null,
+    "confidence": 0.757,
+    "review_required": false
+  },
+  "overall_confidence": 0.7403,
+  "review_required": false
+}

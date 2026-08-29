@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_019",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 416.13,
+    "contrast_score": 47.35,
+    "brightness_score": 169.52,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "MOMI",
+    "raw_value": null,
+    "confidence": 0.8796,
+    "review_required": false
+  },
+  "date": {
+    "value": "2015-01-26",
+    "raw_value": "26/01/2015",
+    "confidence": 0.8246,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "MOMI",
+        "raw_value": null,
+        "confidence": 0.983,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.983,
+        "review_required": false
+      },
+      "confidence": 0.983,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "& Toy's",
+        "raw_value": null,
+        "confidence": 0.5515,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5515,
+        "review_required": true
+      },
+      "confidence": 0.5515,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "CREPERTE",
+        "raw_value": null,
+        "confidence": 0.7323,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7323,
+        "review_required": false
+      },
+      "confidence": 0.7323,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "LipRema3g",
+        "raw_value": null,
+        "confidence": 0.2599,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2599,
+        "review_required": true
+      },
+      "confidence": 0.2599,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Mal 1",
+        "raw_value": null,
+        "confidence": 0.4007,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4007,
+        "review_required": true
+      },
+      "confidence": 0.4007,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 175.0,
+    "raw_value": null,
+    "confidence": 0.8771,
+    "review_required": false
+  },
+  "overall_confidence": 0.8604,
+  "review_required": false
+}

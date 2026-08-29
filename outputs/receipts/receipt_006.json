@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_006",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 830.85,
+    "contrast_score": 36.98,
+    "brightness_score": 108.05,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "Walmart",
+    "raw_value": null,
+    "confidence": 0.7455,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4905,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "I0 #:",
+        "raw_value": null,
+        "confidence": 0.3675,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3675,
+        "review_required": true
+      },
+      "confidence": 0.3675,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "n [Swuybkch",
+        "raw_value": null,
+        "confidence": 0.179,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.179,
+        "review_required": true
+      },
+      "confidence": 0.179,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Walmart",
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "confidence": 1.0,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Save money. Live better.",
+        "raw_value": null,
+        "confidence": 0.7371,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7371,
+        "review_required": false
+      },
+      "confidence": 0.7371,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "MANACLR",
+        "raw_value": null,
+        "confidence": 0.5118,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5118,
+        "review_required": true
+      },
+      "confidence": 0.5118,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 1932.0,
+    "raw_value": null,
+    "confidence": 0.743,
+    "review_required": false
+  },
+  "overall_confidence": 0.6597,
+  "review_required": true
+}

@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_125",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 311.95,
+    "contrast_score": 44.07,
+    "brightness_score": 232.9,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "raw_value": null,
+    "confidence": 0.9158,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-09-03",
+    "raw_value": "09/03/2018",
+    "confidence": 0.8608,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "PASARAYA BORONG PINTAR",
+        "raw_value": null,
+        "confidence": 0.8903,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8903,
+        "review_required": false
+      },
+      "confidence": 0.8903,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "SDN BHD",
+        "raw_value": null,
+        "confidence": 0.9996,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9996,
+        "review_required": false
+      },
+      "confidence": 0.9996,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "BR No",
+        "raw_value": null,
+        "confidence": 0.9085,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9085,
+        "review_required": false
+      },
+      "confidence": 0.9085,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "(124525-H)",
+        "raw_value": null,
+        "confidence": 0.9161,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9161,
+        "review_required": false
+      },
+      "confidence": 0.9161,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO 19-G8 19-1819-2 JALAN TASIK UJTAMA 4,",
+        "raw_value": null,
+        "confidence": 0.7394,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7394,
+        "review_required": false
+      },
+      "confidence": 0.7394,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 4.0,
+    "raw_value": null,
+    "confidence": 0.9133,
+    "review_required": false
+  },
+  "overall_confidence": 0.8966,
+  "review_required": false
+}

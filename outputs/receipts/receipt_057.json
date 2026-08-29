@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_057",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 956.43,
+    "contrast_score": 29.91,
+    "brightness_score": 246.8,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "Rsk -",
+    "raw_value": null,
+    "confidence": 0.8929,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-08-03",
+    "raw_value": "08/03/2018",
+    "confidence": 0.8379,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Rsk -",
+        "raw_value": null,
+        "confidence": 0.6475,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6475,
+        "review_required": true
+      },
+      "confidence": 0.6475,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SYL ROASTED DELIGHTS SDN: BHD.",
+        "raw_value": null,
+        "confidence": 0.8238,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8238,
+        "review_required": false
+      },
+      "confidence": 0.8238,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "1227038",
+        "raw_value": null,
+        "confidence": 0.6403,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6403,
+        "review_required": true
+      },
+      "confidence": 0.6403,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "75, JALAN SS 22/19, DAMANSARA JAYA, 47400 PJ",
+        "raw_value": null,
+        "confidence": 0.5414,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5414,
+        "review_required": true
+      },
+      "confidence": 0.5414,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "raw_value": null,
+        "confidence": 0.9975,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9975,
+        "review_required": false
+      },
+      "confidence": 0.9975,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 51.42,
+    "raw_value": null,
+    "confidence": 0.8904,
+    "review_required": false
+  },
+  "overall_confidence": 0.8737,
+  "review_required": false
+}

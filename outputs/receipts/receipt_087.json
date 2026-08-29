@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_087",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 780.56,
+    "contrast_score": 24.84,
+    "brightness_score": 248.75,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "THREB",
+    "raw_value": null,
+    "confidence": 0.7751,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-12-03",
+    "raw_value": "12/03/2018",
+    "confidence": 0.7201,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "THREB",
+        "raw_value": null,
+        "confidence": 0.8884,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8884,
+        "review_required": false
+      },
+      "confidence": 0.8884,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "STOOGESI",
+        "raw_value": null,
+        "confidence": 0.6919,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6919,
+        "review_required": true
+      },
+      "confidence": 0.6919,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "BISTRO ' &  CAFE",
+        "raw_value": null,
+        "confidence": 0.5806,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5806,
+        "review_required": true
+      },
+      "confidence": 0.5806,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "J109 _",
+        "raw_value": null,
+        "confidence": 0.1798,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1798,
+        "review_required": true
+      },
+      "confidence": 0.1798,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SS21/14,",
+        "raw_value": null,
+        "confidence": 0.4357,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4357,
+        "review_required": true
+      },
+      "confidence": 0.4357,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 3.0,
+    "raw_value": null,
+    "confidence": 0.7726,
+    "review_required": false
+  },
+  "overall_confidence": 0.7559,
+  "review_required": false
+}

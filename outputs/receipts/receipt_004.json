@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_004",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 1428.39,
+    "contrast_score": 78.38,
+    "brightness_score": 172.76,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "FOODS",
+    "raw_value": null,
+    "confidence": 0.8667,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.6117,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "WHZLE",
+        "raw_value": null,
+        "confidence": 0.5938,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5938,
+        "review_required": true
+      },
+      "confidence": 0.5938,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "FOODS",
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9999,
+        "review_required": false
+      },
+      "confidence": 0.9999,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "SHARON",
+        "raw_value": null,
+        "confidence": 0.9991,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9991,
+        "review_required": false
+      },
+      "confidence": 0.9991,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "RD _",
+        "raw_value": null,
+        "confidence": 0.6506,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6506,
+        "review_required": true
+      },
+      "confidence": 0.6506,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "TORTILLA\" $",
+        "raw_value": null,
+        "confidence": 0.9166,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9166,
+        "review_required": false
+      },
+      "confidence": 0.9166,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 160.0,
+    "raw_value": null,
+    "confidence": 0.8642,
+    "review_required": false
+  },
+  "overall_confidence": 0.7809,
+  "review_required": true
+}

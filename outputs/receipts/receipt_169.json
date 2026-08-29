@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_169",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 7507.43,
+    "contrast_score": 61.96,
+    "brightness_score": 234.62,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "AEON CO ,",
+    "raw_value": null,
+    "confidence": 0.8605,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-09-02",
+    "raw_value": "09/02/2018",
+    "confidence": 0.8055,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "AEON CO ,",
+        "raw_value": null,
+        "confidence": 0.5555,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5555,
+        "review_required": true
+      },
+      "confidence": 0.5555,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(M) BHD (126926-H)",
+        "raw_value": null,
+        "confidence": 0.5279,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5279,
+        "review_required": true
+      },
+      "confidence": 0.5279,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "3RD  FLR, AEON TAMAN MALURI SC",
+        "raw_value": null,
+        "confidence": 0.4482,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4482,
+        "review_required": true
+      },
+      "confidence": 0.4482,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JLN JEJAKA,",
+        "raw_value": null,
+        "confidence": 0.7958,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7958,
+        "review_required": false
+      },
+      "confidence": 0.7958,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TAMAN MALURI",
+        "raw_value": null,
+        "confidence": 0.3885,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3885,
+        "review_required": true
+      },
+      "confidence": 0.3885,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 0.33,
+    "raw_value": null,
+    "confidence": 0.858,
+    "review_required": false
+  },
+  "overall_confidence": 0.8413,
+  "review_required": false
+}

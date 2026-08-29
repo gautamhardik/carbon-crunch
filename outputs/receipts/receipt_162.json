@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_162",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 4998.57,
+    "contrast_score": 42.0,
+    "brightness_score": 241.59,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "ENTERPRISE",
+    "raw_value": null,
+    "confidence": 0.8405,
+    "review_required": false
+  },
+  "date": {
+    "value": "2017-04-12",
+    "raw_value": "04/12/2017",
+    "confidence": 0.7855,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "EAGLE",
+        "raw_value": null,
+        "confidence": 0.6425,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6425,
+        "review_required": true
+      },
+      "confidence": 0.6425,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "ENTERPRISE",
+        "raw_value": null,
+        "confidence": 0.9991,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9991,
+        "review_required": false
+      },
+      "confidence": 0.9991,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "002065464-X",
+        "raw_value": null,
+        "confidence": 0.6952,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6952,
+        "review_required": true
+      },
+      "confidence": 0.6952,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "No. 42",
+        "raw_value": null,
+        "confidence": 0.2795,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2795,
+        "review_required": true
+      },
+      "confidence": 0.2795,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JaLAN PPS 14/11=",
+        "raw_value": null,
+        "confidence": 0.435,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.435,
+        "review_required": true
+      },
+      "confidence": 0.435,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 0.4,
+    "raw_value": null,
+    "confidence": 0.838,
+    "review_required": false
+  },
+  "overall_confidence": 0.8213,
+  "review_required": false
+}

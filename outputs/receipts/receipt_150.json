@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_150",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 906.18,
+    "contrast_score": 55.6,
+    "brightness_score": 228.31,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "HON KWA HARDWARE TRADING",
+    "raw_value": null,
+    "confidence": 0.8387,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.5837,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "HON KWA HARDWARE TRADING",
+        "raw_value": null,
+        "confidence": 0.8252,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8252,
+        "review_required": false
+      },
+      "confidence": 0.8252,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Company",
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 1.0,
+        "review_required": false
+      },
+      "confidence": 1.0,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "001055194X",
+        "raw_value": null,
+        "confidence": 0.9029,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9029,
+        "review_required": false
+      },
+      "confidence": 0.9029,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO 37, JALAN MANIS 7, TAMAN SEGAR,",
+        "raw_value": null,
+        "confidence": 0.7565,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7565,
+        "review_required": false
+      },
+      "confidence": 0.7565,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "56100 CHERAS; KUALA LUMPUR,",
+        "raw_value": null,
+        "confidence": 0.5104,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5104,
+        "review_required": true
+      },
+      "confidence": 0.5104,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "raw_value": null,
+    "confidence": 0.8362,
+    "review_required": false
+  },
+  "overall_confidence": 0.7529,
+  "review_required": true
+}

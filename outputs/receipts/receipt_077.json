@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_077",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2789.72,
+    "contrast_score": 21.3,
+    "brightness_score": 252.79,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "fozozo.",
+    "raw_value": null,
+    "confidence": 0.7346,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4796,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "UNIHAKKA",
+        "raw_value": null,
+        "confidence": 0.9228,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9228,
+        "review_required": false
+      },
+      "confidence": 0.9228,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "INTERjON",
+        "raw_value": null,
+        "confidence": 0.1966,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1966,
+        "review_required": true
+      },
+      "confidence": 0.1966,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "IONALSDN BHD",
+        "raw_value": null,
+        "confidence": 0.6437,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6437,
+        "review_required": true
+      },
+      "confidence": 0.6437,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "{8673822)",
+        "raw_value": null,
+        "confidence": 0.1306,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1306,
+        "review_required": true
+      },
+      "confidence": 0.1306,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "{23jelan Tampoi7 4 Kewasan Perindistlar",
+        "raw_value": null,
+        "confidence": 0.161,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.161,
+        "review_required": true
+      },
+      "confidence": 0.161,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 8.0,
+    "raw_value": null,
+    "confidence": 0.7321,
+    "review_required": false
+  },
+  "overall_confidence": 0.6488,
+  "review_required": true
+}

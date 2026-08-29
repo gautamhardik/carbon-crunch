@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_122",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 372.71,
+    "contrast_score": 38.11,
+    "brightness_score": 240.76,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "te:",
+    "raw_value": null,
+    "confidence": 0.8587,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-02-21",
+    "raw_value": "21/02/18",
+    "confidence": 0.8037,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Sun Wong Kut Sdn BHD",
+        "raw_value": null,
+        "confidence": 0.5228,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.5228,
+        "review_required": true
+      },
+      "confidence": 0.5228,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "20965-W",
+        "raw_value": null,
+        "confidence": 0.6552,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6552,
+        "review_required": true
+      },
+      "confidence": 0.6552,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Soneanyoke",
+        "raw_value": null,
+        "confidence": 0.1862,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1862,
+        "review_required": true
+      },
+      "confidence": 0.1862,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JLN SUNGET BESI",
+        "raw_value": null,
+        "confidence": 0.6284,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6284,
+        "review_required": true
+      },
+      "confidence": 0.6284,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "57100 KUALA umpur",
+        "raw_value": null,
+        "confidence": 0.4835,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4835,
+        "review_required": true
+      },
+      "confidence": 0.4835,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 17.0,
+    "raw_value": null,
+    "confidence": 0.8562,
+    "review_required": false
+  },
+  "overall_confidence": 0.8395,
+  "review_required": false
+}

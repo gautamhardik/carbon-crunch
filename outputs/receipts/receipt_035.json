@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_035",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 1060.22,
+    "contrast_score": 38.37,
+    "brightness_score": 228.69,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "ALSERKAM ENTERPRISE",
+    "raw_value": null,
+    "confidence": 0.8835,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-01-02",
+    "raw_value": "01/02/2018",
+    "confidence": 0.8285,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "PETROH BKT LANJAN SB",
+        "raw_value": null,
+        "confidence": 0.6038,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6038,
+        "review_required": true
+      },
+      "confidence": 0.6038,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "ALSERKAM ENTERPRISE",
+        "raw_value": null,
+        "confidence": 0.9986,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9986,
+        "review_required": false
+      },
+      "confidence": 0.9986,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Te] : 03-6156 8757",
+        "raw_value": null,
+        "confidence": 0.726,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.726,
+        "review_required": false
+      },
+      "confidence": 0.726,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Co No:",
+        "raw_value": null,
+        "confidence": 0.8118,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8118,
+        "review_required": false
+      },
+      "confidence": 0.8118,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "001083069-M",
+        "raw_value": null,
+        "confidence": 0.8547,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8547,
+        "review_required": false
+      },
+      "confidence": 0.8547,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 0.28,
+    "raw_value": null,
+    "confidence": 0.881,
+    "review_required": false
+  },
+  "overall_confidence": 0.8643,
+  "review_required": false
+}

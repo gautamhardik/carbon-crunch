@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_106",
+  "status": "PARTIAL",
+  "image_quality": {
+    "blur_score": 2172.09,
+    "contrast_score": 20.32,
+    "brightness_score": 252.88,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "'Aoztiq:",
+    "raw_value": null,
+    "confidence": 0.7236,
+    "review_required": false
+  },
+  "date": {
+    "value": null,
+    "raw_value": null,
+    "confidence": 0.4686,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "'Aoztiq:",
+        "raw_value": null,
+        "confidence": 0.1999,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1999,
+        "review_required": true
+      },
+      "confidence": 0.1999,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "UNHAKKA INTERNATIONAL SDN BHD",
+        "raw_value": null,
+        "confidence": 0.6583,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6583,
+        "review_required": true
+      },
+      "confidence": 0.6583,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "ZiRd",
+        "raw_value": null,
+        "confidence": 0.0206,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.0206,
+        "review_required": true
+      },
+      "confidence": 0.0206,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "j867382-4)}",
+        "raw_value": null,
+        "confidence": 0.3084,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3084,
+        "review_required": true
+      },
+      "confidence": 0.3084,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "CizrJalar",
+        "raw_value": null,
+        "confidence": 0.1089,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1089,
+        "review_required": true
+      },
+      "confidence": 0.1089,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 80.0,
+    "raw_value": null,
+    "confidence": 0.7211,
+    "review_required": false
+  },
+  "overall_confidence": 0.6378,
+  "review_required": true
+}

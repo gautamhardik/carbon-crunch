@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_113",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2451.7,
+    "contrast_score": 17.3,
+    "brightness_score": 253.5,
+    "quality_class": "POOR"
+  },
+  "store_name": {
+    "value": "Aozizgy",
+    "raw_value": null,
+    "confidence": 0.7431,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-03-25",
+    "raw_value": "25-03-2018",
+    "confidence": 0.6882,
+    "review_required": true
+  },
+  "items": [
+    {
+      "name": {
+        "value": "Aozizgy",
+        "raw_value": null,
+        "confidence": 0.6589,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6589,
+        "review_required": true
+      },
+      "confidence": 0.6589,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Jriple SixPoint Epterprise 666",
+        "raw_value": null,
+        "confidence": 0.2562,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2562,
+        "review_required": true
+      },
+      "confidence": 0.2562,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "No;142 76.Jalan",
+        "raw_value": null,
+        "confidence": 0.2602,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2602,
+        "review_required": true
+      },
+      "confidence": 0.2602,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "'413 Bandar Baru Pemias _",
+        "raw_value": null,
+        "confidence": 0.2747,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2747,
+        "review_required": true
+      },
+      "confidence": 0.2747,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "ie.7574686",
+        "raw_value": null,
+        "confidence": 0.3646,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.3646,
+        "review_required": true
+      },
+      "confidence": 0.3646,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 87.0,
+    "raw_value": null,
+    "confidence": 0.7407,
+    "review_required": false
+  },
+  "overall_confidence": 0.724,
+  "review_required": false
+}

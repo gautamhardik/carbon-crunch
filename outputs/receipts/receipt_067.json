@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_067",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2477.08,
+    "contrast_score": 52.79,
+    "brightness_score": 237.03,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "(001451637-M)",
+    "raw_value": null,
+    "confidence": 0.9135,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-01-29",
+    "raw_value": "29/01/2018",
+    "confidence": 0.8585,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "TEQ HENG STATIONERY & BQOKS",
+        "raw_value": null,
+        "confidence": 0.4129,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4129,
+        "review_required": true
+      },
+      "confidence": 0.4129,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(001451637-M)",
+        "raw_value": null,
+        "confidence": 0.9778,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9778,
+        "review_required": false
+      },
+      "confidence": 0.9778,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "NO. 59, JALAN BESAR, 45600 BATANG BERJUNTAI",
+        "raw_value": null,
+        "confidence": 0.6965,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6965,
+        "review_required": true
+      },
+      "confidence": 0.6965,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "SELANGOR DARUL EHSAN",
+        "raw_value": null,
+        "confidence": 0.9745,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9745,
+        "review_required": false
+      },
+      "confidence": 0.9745,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "TEL",
+        "raw_value": null,
+        "confidence": 0.9818,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9818,
+        "review_required": false
+      },
+      "confidence": 0.9818,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 0.06,
+    "raw_value": null,
+    "confidence": 0.911,
+    "review_required": false
+  },
+  "overall_confidence": 0.8943,
+  "review_required": false
+}

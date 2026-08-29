@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_059",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 2490.96,
+    "contrast_score": 50.44,
+    "brightness_score": 236.51,
+    "quality_class": "GOOD"
+  },
+  "store_name": {
+    "value": "TEQ HENG STATIONERY",
+    "raw_value": null,
+    "confidence": 0.9108,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-01-18",
+    "raw_value": "18/01/2018",
+    "confidence": 0.8558,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "TEQ HENG STATIONERY",
+        "raw_value": null,
+        "confidence": 0.8986,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8986,
+        "review_required": false
+      },
+      "confidence": 0.8986,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "v # euoks",
+        "raw_value": null,
+        "confidence": 0.1854,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.1854,
+        "review_required": true
+      },
+      "confidence": 0.1854,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "(001451",
+        "raw_value": null,
+        "confidence": 0.9932,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9932,
+        "review_required": false
+      },
+      "confidence": 0.9932,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "No. 53, JALAN BESAR, 45600",
+        "raw_value": null,
+        "confidence": 0.6404,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.6404,
+        "review_required": true
+      },
+      "confidence": 0.6404,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "5600 MATANG",
+        "raw_value": null,
+        "confidence": 0.2517,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.2517,
+        "review_required": true
+      },
+      "confidence": 0.2517,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 4.6,
+    "raw_value": null,
+    "confidence": 0.9083,
+    "review_required": false
+  },
+  "overall_confidence": 0.8916,
+  "review_required": false
+}

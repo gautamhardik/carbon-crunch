@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_123",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 329.51,
+    "contrast_score": 39.3,
+    "brightness_score": 241.43,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "JIAWE |",
+    "raw_value": null,
+    "confidence": 0.899,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-09-03",
+    "raw_value": "9/3/2018",
+    "confidence": 0.844,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "RES { AURANT",
+        "raw_value": null,
+        "confidence": 0.4653,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4653,
+        "review_required": true
+      },
+      "confidence": 0.4653,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "JIAWE |",
+        "raw_value": null,
+        "confidence": 0.9439,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9439,
+        "review_required": false
+      },
+      "confidence": 0.9439,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "JIAWE |",
+        "raw_value": null,
+        "confidence": 0.8526,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8526,
+        "review_required": false
+      },
+      "confidence": 0.8526,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "HOUSE",
+        "raw_value": null,
+        "confidence": 0.9994,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9994,
+        "review_required": false
+      },
+      "confidence": 0.9994,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "002693074-K",
+        "raw_value": null,
+        "confidence": 0.8989,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.8989,
+        "review_required": false
+      },
+      "confidence": 0.8989,
+      "review_required": false
+    }
+  ],
+  "total_amount": {
+    "value": 65.0,
+    "raw_value": null,
+    "confidence": 0.8965,
+    "review_required": false
+  },
+  "overall_confidence": 0.8798,
+  "review_required": false
+}

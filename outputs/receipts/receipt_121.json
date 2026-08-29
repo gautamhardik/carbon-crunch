@@ -1,0 +1,112 @@
+{
+  "receipt_id": "receipt_121",
+  "status": "SUCCESS",
+  "image_quality": {
+    "blur_score": 327.42,
+    "contrast_score": 35.09,
+    "brightness_score": 242.69,
+    "quality_class": "DEGRADED"
+  },
+  "store_name": {
+    "value": "PETRODELI ENTERPRISE",
+    "raw_value": null,
+    "confidence": 0.8846,
+    "review_required": false
+  },
+  "date": {
+    "value": "2018-02-26",
+    "raw_value": "26/02/18",
+    "confidence": 0.8296,
+    "review_required": false
+  },
+  "items": [
+    {
+      "name": {
+        "value": "PETRODELI ENTERPRISE",
+        "raw_value": null,
+        "confidence": 0.7561,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.7561,
+        "review_required": false
+      },
+      "confidence": 0.7561,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Sonpan2395",
+        "raw_value": null,
+        "confidence": 0.4118,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4118,
+        "review_required": true
+      },
+      "confidence": 0.4118,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "No:   S40127959-0",
+        "raw_value": null,
+        "confidence": 0.4081,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4081,
+        "review_required": true
+      },
+      "confidence": 0.4081,
+      "review_required": true
+    },
+    {
+      "name": {
+        "value": "Site",
+        "raw_value": null,
+        "confidence": 0.9147,
+        "review_required": false
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.9147,
+        "review_required": false
+      },
+      "confidence": 0.9147,
+      "review_required": false
+    },
+    {
+      "name": {
+        "value": "Lot 485 , TMN LEMBAH KERAMAT",
+        "raw_value": null,
+        "confidence": 0.4926,
+        "review_required": true
+      },
+      "price": {
+        "value": 1.99,
+        "raw_value": null,
+        "confidence": 0.4926,
+        "review_required": true
+      },
+      "confidence": 0.4926,
+      "review_required": true
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "raw_value": null,
+    "confidence": 0.8821,
+    "review_required": false
+  },
+  "overall_confidence": 0.8654,
+  "review_required": false
+}
