@@ -1,0 +1,47 @@
+{
+  "dev": {
+    "store": 23,
+    "date": 24,
+    "total": 24,
+    "currency": 20,
+    "items_f1": 0.94,
+    "accepted": 17,
+    "accepted_but_wrong": 0
+  },
+  "holdout_v1": {
+    "store": 9,
+    "date": 9,
+    "total": 9,
+    "currency": 7,
+    "items_f1": 0.99,
+    "accepted": 7,
+    "accepted_but_wrong": 0
+  },
+  "test": {
+    "store": 37,
+    "date": 38,
+    "total": 39,
+    "currency": 39,
+    "items_f1": 0.77,
+    "accepted": 26,
+    "accepted_but_wrong": 1
+  },
+  "test_b": {
+    "store": 29,
+    "date": 29,
+    "total": 29,
+    "currency": 30,
+    "items_f1": 0.62,
+    "accepted": 19,
+    "accepted_but_wrong": 0
+  },
+  "test_c": {
+    "store": 25,
+    "date": 29,
+    "total": 29,
+    "currency": 30,
+    "items_f1": 0.91,
+    "accepted": 18,
+    "accepted_but_wrong": 0
+  }
+}

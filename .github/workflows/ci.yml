@@ -1,0 +1,74 @@
+name: CI
+on:
+  push:
+    branches: [master]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.13"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest --cov=receipt_reader --cov-fail-under=90
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync --locked
+      # CVE-2026-137940 needs ImageMath division, which this project never calls. There was no fixed
+      # Pillow release on 2026-12-24. Remove the exception once there is one.
+      - run: uv run pip-audit --skip-editable --ignore-vuln CVE-2026-137940
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+      - name: The committed build must match the source
+        run: git add -A src/receipt_reader/static && git diff --cached --exit-code --stat
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: docker build -t receipt-reader .
+      - name: Read one receipt with the built image
+        run: |
+          docker run -d --name app -p 8000:8000 -e RECEIPT_READER_API_KEY=ci-only receipt-reader
+          for i in $(seq 30); do curl -fs localhost:8000/readyz && break; sleep 2; done
+          curl -fsS -H 'X-API-Key: ci-only' -F file=@data/raw/receipts/X00016469612.jpg \
+            localhost:8000/v1/receipts | python3 -c "import json,sys; assert json.load(sys.stdin)['total_amount']['value'] == 9.0"
+          docker logs app

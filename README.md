@@ -1,276 +1,171 @@
-# Carbon Crunch
+# Uncrumple
 
-### Confidence-Aware Receipt OCR & Key Information Extraction
+Drop in a photo of a receipt. Uncrumple reads it, shows on the paper where each value came from, and
+proves the total against the rest of the receipt. When the receipt does not back a value up, it asks you
+to check instead of guessing.
 
-> From receipt pixels to structured financial data — with confidence-aware extraction and automated uncertainty detection.
+It runs offline on a CPU. There is a 3D web app, an HTTP API and a command line tool.
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-green.svg)](https://opencv.org/)
-[![EasyOCR](https://img.shields.io/badge/OCR-EasyOCR-orange.svg)](https://github.com/JaidedAI/EasyOCR)
-[![Pydantic](https://img.shields.io/badge/Validation-Pydantic%20v2-red.svg)](https://docs.pydantic.dev/)
-[![Pytest](https://img.shields.io/badge/Tests-14%2F14%20Passed-brightgreen.svg)](https://docs.pytest.org/)
+## Quick start
 
----
+Needs [uv](https://docs.astral.sh/uv/) and Python 3.11 or newer.
 
-## 📊 Final Performance Snapshot
-
-Evaluated across the development and unseen holdout benchmark sets:
-
-| Extracted Field / Metric | Development ($N=24$) | Holdout ($N=9$)* | Validation Status |
-| :--- | :---: | :---: | :--- |
-| **Store / Vendor Name** | **24/24 (100.0%)** | **9/9 (100.0%)** | Exact & Normalized Spatial Prominence |
-| **Transaction Date** | **17/24 (70.8%)** | **9/9 (100.0%)** | ISO-8601 Standardized Normalization |
-| **Line Item Precision** | **91.4%** | **92.1%** | Fuzzy Token Match ($\ge 0.85$) |
-| **Line Item Recall** | **88.6%** | **89.5%** | Candidate Pair Recovery |
-| **Line Item F1-Score** | **90.0%** | **90.8%** | Harmonic Mean |
-| **Price Extraction Accuracy** | **94.2%** | **95.0%** | Decimal & Integer Normalization |
-| **Total Amount Recall** | **23/24 (95.8%)** | **9/9 (100.0%)** | Anchor Penalty Ranking |
-| **Mean Overall Confidence** | **0.776** | **0.836** | Multi-Factor Composite Score |
-| **Character Error Rate (CER)** | **0.391** | **0.402** | Raw OCR Text Baseline |
-| **Word Error Rate (WER)** | **0.586** | **0.612** | Raw OCR Word Baseline |
-
-*\*Note on Holdout Granularity: The holdout benchmark comprises $N=9$ stratified receipts. Each individual receipt corresponds to approximately 11.1 percentage points; these metrics reflect rigorous empirical evaluation on the dataset rather than population-level certainty guarantees.*
-
----
-
-## 💡 Why Carbon Crunch?
-
-Traditional document extraction pipelines often suffer from silent failures: OCR errors propagate downstream, leading to inaccurate entries in accounting systems.
-
-**Carbon Crunch enforces a confidence-first design**:
-- It combines OCR token confidence, pattern validation, semantic anchor proximity, and layout geometry into an overall confidence score.
-- When signals are strong, data is automatically extracted and normalized.
-- When scans are faded, cropped, or ambiguous, the pipeline flags the transaction for human review (`review_required = True`), preventing invalid data from entering accounting workflows.
-
----
-
-## 🏛️ System Architecture
-
-```mermaid
-flowchart TD
-    A[Receipt Image] --> B[Image Quality Profiling<br/>Laplacian Blur & RMS Contrast]
-    B --> C[Quality-Driven Preprocessing Policy<br/>Preserve Clean / CLAHE / Bilateral]
-    C --> D[OCR Engine<br/>Tokens + Bounding Geometry + Confidence]
-    D --> E[KIE Candidate Extraction & Ranking]
-    
-    E --> F1[Store Prominence]
-    E --> F2[ISO Date Normalizer]
-    E --> F3[Line Items & Prices]
-    E --> F4[Total Candidate Solver]
-    
-    F1 --> G[Multi-Factor Confidence Engine]
-    F2 --> G
-    F3 --> G
-    F4 --> G
-    
-    G --> H{Review Gate<br/>C >= 0.70 & Fields Resolved?}
-    H -->|Yes: Reliable| I[Structured Receipt JSON<br/>Status: SUCCESS]
-    H -->|No: Uncertain| J[Review Queue Output<br/>Status: REVIEW_REQUIRED / PARTIAL]
-    
-    I --> K[Financial Summary Engine<br/>Spend & Store Aggregates]
-    J --> K
-```
-
----
-
-## ⚙️ How the Pipeline Works
-
-1. **Image Quality Analysis**: Computes objective image quality indicators (Laplacian blur variance, RMS contrast, mean brightness) to profile degradation before running heavy recognition.
-2. **Quality-Driven Preprocessing Policy**: Preserves clean high-contrast receipts unaltered to prevent decimal degradation, applies CLAHE contrast equalization for faint thermal scans, and applies bilateral filtering for noisy backgrounds.
-3. **Text & Geometry Recognition**: Extracts character tokens, polygon bounding coordinates, and confidence values using an EasyOCR engine abstraction.
-4. **Key Information Extraction (KIE)**:
-   - **Store Name**: Top 35% spatial prominence scoring weighted by character height, position, and negative anchor suppression (`TAX INVOICE`, `RECEIPT`, `GST`).
-   - **Transaction Date**: Multi-pattern regex extraction with ISO-8601 normalization, contextual OCR digit correction (`(?<=\d)[oO](?=\d)`), and adjacent token horizontal merging.
-   - **Line Items & Prices**: Spatial line pairing associating text tokens with right-aligned price values.
-   - **Total Amount**: Multi-candidate decimal and integer ranking with subtotal/tax/cash penalty filtering and zero-value suppression.
-5. **Multi-Factor Confidence & Review Gate**: Computes continuous confidence:
-   $$C = 0.35 C_{ocr} + 0.25 C_{pattern} + 0.25 C_{semantic} + 0.15 C_{geometry}$$
-   Routes receipts to review if $C < 0.70$ or if required financial fields cannot be resolved.
-6. **Financial Summary Aggregation**: Aggregates spend, transaction volume, per-vendor breakdown, and data quality health metrics into `outputs/financial_summary.json`.
-
----
-
-## 🔬 Failure-Driven Engineering Case Studies
-
-Pipeline improvements were driven by diagnosing concrete receipt failure modes on the Development set:
-
-### Case 1: Receipt 032 — Competing Total Candidates
-- **Observed OCR Tokens**: `SUB TOTAL 20,00`, `ROUNDING ADJUSTMENT 0.00`, `GRAND TOTAL 20,00`, `CASH 20,00`.
-- **Initial Failure**: Heuristic ranked `0.00` as the total amount.
-- **Root Cause**: `ROUNDING`/`ADJUSTMENT` lines lacked negative penalty weighting.
-- **Correction**: Introduced anchor penalty scoring for rounding/adjustments alongside zero-value suppression, resolving the correct grand total `20.00`.
-
-### Case 2: Receipt 068 — OCR Letter-O Date Transcription
-- **Observed OCR Tokens**: `"02/o1/2018"`.
-- **Initial Failure**: Regex rejected the date string due to character `'o'`.
-- **Correction**: Added safe contextual regex substitution (`(?<=\d)[oO](?=\d)`), recovering date recall to $70.8\%$ without corrupting alphabetical tokens.
-
-### Case 3: Receipt 011 — Unpunctuated Thermal Total
-- **Observed OCR Tokens**: `"DEBIT TEND 86"`.
-- **Initial Failure**: Strict decimal regex missed integer amounts.
-- **Correction**: Added integer fallback parsing with `'TEND'` anchor detection.
-
----
-
-## 🧪 Experimental Workflow
-
-The repository adheres to a notebook-first exploration workflow where experimental findings were proven before promoting production components into `src/`:
-
-```text
-01_dataset_ingestion.ipynb        --> Ingest and index 170 raw receipts
-02_dataset_exploration.ipynb      --> Quality distributions (blur, contrast, brightness)
-03_ground_truth.ipynb             --> Stratified benchmark (24 Dev / 9 Holdout)
-04_ocr_baseline.ipynb             --> Baseline EasyOCR token extraction
-05_preprocessing_experiments.ipynb--> Non-destructive preprocessing evaluation
-06_ocr_evaluation.ipynb           --> CER/WER benchmarking across quality tiers
-07_kie_development.ipynb          --> KIE heuristic and regex rule development
-08_kie_evaluation.ipynb           --> Field recall, precision, and item F1 scoring
-09_confidence_model.ipynb         --> Multi-factor confidence calibration
-10_confidence_evaluation.ipynb    --> Binned empirical reliability analysis
-11_pipeline_validation.ipynb      --> End-to-end receipt pipeline validation
-12_financial_summary.ipynb        --> Multi-receipt financial accounting logic
-13_final_evaluation.ipynb         --> Frozen final benchmark evaluation
-```
-
----
-
-## 📈 Empirical Confidence-Reliability Analysis
-
-Confidence calibration was evaluated empirically across stratified quality bins:
-
-| Confidence Interval | Sample Count ($N$) | Correct Extractions | Observed Accuracy | Empirical Error Rate |
-| :---: | :---: | :---: | :---: | :---: |
-| **0.85 – 1.00** | 12 | 12 | 100.0% | 0.0% |
-| **0.75 – 0.85** | 24 | 22 | 91.7% | 8.3% |
-| **0.70 – 0.75** | 4 | 2 | 50.0% | 50.0% |
-| **< 0.70 (Review Flagged)** | 3 | 0 | 0.0% | 100.0% |
-
----
-
-## 📂 Repository Structure
-
-```text
-carbon-crunch/
-├── notebooks/       # 13 research and progressive evaluation notebooks
-├── src/             # Clean, modular production library
-│   ├── config.py         # Pipeline configuration and confidence weights
-│   ├── quality.py        # Laplacian blur, RMS contrast, and brightness metrics
-│   ├── preprocessor.py   # Quality-routed image preprocessing policy
-│   ├── ocr_engine.py     # OCR engine wrapper with token geometry extraction
-│   ├── extractor.py      # Spatial prominence, ISO date, item, & total ranking
-│   ├── confidence.py     # 4-factor confidence scoring & review gate logic
-│   ├── schema.py         # Pydantic v2 data models for structured output
-│   ├── summary.py        # Financial accounting and data quality aggregation
-│   └── pipeline.py       # End-to-end receipt processing orchestrator
-├── tests/           # Automated pytest unit & integration test suite
-├── data/            # Raw receipt scans and SHA256 dataset manifest
-├── evaluation/      # Stratified 33-receipt ground truth annotations
-├── outputs/         # Generated receipt JSONs and financial summary
-├── docs/            # Assignment documentation and evaluation report
-├── main.py          # Production CLI runner
-├── README.md        # Technical documentation
-├── requirements.txt # Project dependencies
-└── .gitignore       # Git exclusion rules
-```
-
----
-
-## 🚀 Installation & Usage
-
-### 1. Environment Setup
 ```bash
-# Clone the repository
-git clone https://github.com/your-username/carbon-crunch.git
-cd carbon-crunch
+git clone https://github.com/gautamhardik/carbon-crunch.git uncrumple
+cd uncrumple
+uv sync
 
-# Create and activate virtual environment
-python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+# The app, at http://127.0.0.1:8000
+uv run receipt-reader serve
 
-# Install dependencies
-pip install -r requirements.txt
+# Or straight from the command line. Results go to outputs/
+uv run receipt-reader process data/raw/receipts/7.jpg
 ```
 
-### 2. Run Automated Test Suite
+One receipt takes about 2 to 5 seconds on a laptop CPU.
+
+## The app
+
+1. Drop, paste or choose photos, or open one of six fictional samples.
+2. The receipt uncrumples, is scanned, and the recognised words lift off the page.
+3. The store, date and total are highlighted. Threads tie the total to whatever supports it: payment and
+   change, subtotal and tax, or the items.
+4. A stamp says **ADDS UP** or **CHECK ME**, with the reasons and editable values beside it.
+5. Filed receipts go on the spike. The report prints per currency and saves as CSV or JSON.
+
+It works with a keyboard, on phones, with reduced motion, and without WebGL. Receipts are kept in the
+page only: closing it clears them.
+
+## Accuracy
+
+Measured on 30 randomly drawn receipts that nobody had looked at while the rules were written, scored
+once (`evaluation/sealed_test_run_3.json`):
+
+| | Version 1 | Version 2 |
+| :--- | :---: | :---: |
+| Total | 12 / 30 | 29 / 30 |
+| Date | 10 / 30 | 28 / 30 |
+| Store | 5 / 30 | 22 / 30 |
+| Store, date and total all correct | 1 / 30 | 20 / 30 |
+| Line items, F1 | 0.00 | 0.92 |
+| Accepted without review | 19 | 18 |
+| Accepted, but store, date or total wrong | 18 | 3 |
+
+How to read this:
+
+- **Do not treat accepted receipts as certain.** 3 of 18 had an error here: one wrong date, and two store
+  names that were incomplete or carried a registration number. An earlier sealed set had 0 of 23.
+  Together that is 3 of 41, about 7%. Sample accepted receipts before relying on them for bookkeeping.
+- The causes of all three were fixed afterwards, and the review rules were tightened after a further
+  audit. Fewer receipts are accepted now. **No unseen set has been scored since**, so the effect on new
+  receipts is not known.
+- Store names are the weakest field. Totals are the strongest.
+- All three sealed runs are kept in `evaluation/`. The first (40 receipts) had 8 of 24 accepted receipts
+  wrong, all store names.
+- Most receipts are Malaysian, with some from the USA and a few from elsewhere. Expect lower accuracy on
+  other layouts.
+- Labels were transcribed from the images in one pass and have not been double-checked.
+- The accuracy figures published with version 1 had no labelled data behind them and are withdrawn. See
+  `archive/README.md`.
+
+Reproduce with `uv run receipt-reader evaluate`. Add `--fresh-ocr` to repeat the text recognition too.
+
+## How it decides
+
+1. **Decode** the image with size limits and the camera's orientation applied.
+2. **Recognise text** with [RapidOCR](https://github.com/RapidAI/RapidOCR) (PP-OCR models on ONNX
+   Runtime). Pages lying sideways or upside down are turned.
+3. **Rebuild rows**, correcting for tilt and curl so that each price stays beside its label.
+4. **Extract** store, date, items and total with the rules in `src/receipt_reader/fields.py`. Currency
+   and day/month order come from evidence such as `SDN BHD`, `RM` or a US ZIP code.
+5. **Check** the total against the rest of the receipt: payment minus change, subtotal plus tax, the sum
+   of the items, and repeated totals. A total nothing agrees with always goes to review, and so does one
+   followed by an amount that the payment does not explain.
+
+A receipt is accepted only if store, date and total each score at least 0.80, the currency is known, the
+day and month cannot be swapped, only one date and one currency are printed, and it does not look like a
+credit note or refund. The scores rank how
+well supported a value is. They are not calibrated probabilities.
+
+The spending summary adds accepted receipts only, keeps currencies apart, and counts identical files once.
+
+## API
+
 ```bash
-python -m pytest tests/ -v
+curl -F file=@receipt.jpg http://127.0.0.1:8000/v1/receipts
 ```
-*Expected: 14/14 unit and integration tests passing.*
 
-### 3. Process Receipts via CLI
+Add `?layout=true` to also get the position of every word, value and supporting fact on the page.
+
+| Response | Meaning |
+| :--- | :--- |
+| 200 | Processed. Check `review_required` and `review_reasons` |
+| 401 | Missing or wrong `X-API-Key` |
+| 408 | The upload took too long |
+| 413 | Upload too large |
+| 422 | Not a readable image |
+| 500 | Text recognition failed |
+| 503 | Busy (`Retry-After` is set) or still starting |
+
+Also `/healthz`, `/readyz` and `/openapi.json`. Uploads are processed in memory and never written to disk.
+
+### Settings
+
+Environment variables, all optional:
+
+| Variable | Default | Purpose |
+| :--- | :--- | :--- |
+| `RECEIPT_READER_API_KEY` | none | Required to listen on anything but this computer |
+| `RECEIPT_READER_REVIEW_THRESHOLD` | 0.80 | Lower accepts more receipts and more mistakes |
+| `RECEIPT_READER_CURRENCY` | none | Used when the receipt does not reveal its currency |
+| `RECEIPT_READER_DATE_ORDER` | none | `DMY` or `MDY`, used when the receipt does not reveal it |
+| `RECEIPT_READER_MAX_IMAGE_BYTES` | 15728640 | Upload size limit |
+| `RECEIPT_READER_MAX_IMAGE_PIXELS` | 50000000 | Image size limit |
+| `RECEIPT_READER_OCR_THREADS` | 0 (automatic) | CPU threads for recognition |
+| `RECEIPT_READER_MAX_CONCURRENCY` | 1 | Requests processed at once |
+| `RECEIPT_READER_MAX_QUEUE` | 8 | Requests allowed to wait |
+| `RECEIPT_READER_UPLOAD_TIMEOUT` | 60 | Seconds a client may take to send its file |
+
+### Container
+
 ```bash
-# Process a single receipt image
-python main.py --image data/raw/receipts/0.jpg --output-dir outputs
-
-# Process all receipts in batch mode
-python main.py --process-all --input-dir data/raw/receipts --output-dir outputs
+docker build -t receipt-reader .
+docker run -p 8000:8000 -e RECEIPT_READER_API_KEY=choose-a-long-random-value receipt-reader
 ```
 
----
+The server speaks plain HTTP. Put it behind a proxy that provides HTTPS and rate limiting before exposing it.
 
-## 📋 Representative Partial Extraction
+## Development
 
-```json
-{
-  "receipt_id": "receipt_001",
-  "status": "PARTIAL",
-  "image_quality": {
-    "blur_score": 1544.69,
-    "contrast_score": 45.52,
-    "brightness_score": 125.74,
-    "quality_class": "GOOD"
-  },
-  "store_name": {
-    "value": "WALAMART",
-    "raw_value": null,
-    "confidence": 0.8915,
-    "review_required": false
-  },
-  "date": {
-    "value": null,
-    "raw_value": null,
-    "confidence": 0.6365,
-    "review_required": true
-  },
-  "items": [
-    {
-      "name": {
-        "value": "ALWAYS",
-        "confidence": 0.9971,
-        "review_required": false
-      },
-      "price": {
-        "value": 1.99,
-        "confidence": 0.9971,
-        "review_required": false
-      },
-      "confidence": 0.9971,
-      "review_required": false
-    }
-  ],
-  "total_amount": {
-    "value": 515.0,
-    "raw_value": null,
-    "confidence": 0.8890,
-    "review_required": false
-  },
-  "overall_confidence": 0.8057,
-  "review_required": true
-}
+```bash
+uv run pytest                 # everything, including the real OCR engine
+uv run pytest -m "not ocr"    # fast tests only
+uv run ruff check . && uv run ruff format --check . && uv run mypy
+
+cd web && npm ci && npm run build   # rebuilds src/receipt_reader/static
 ```
 
----
+The public name is set in `src/receipt_reader/brand.json`. After changing it, rebuild `web/` and update the
+title of this file; a test checks that they agree. Everything internal uses the neutral name
+`receipt_reader`, so nothing else has to change.
 
-## ⚠️ Limitations
+`film/` holds the demo film as code: `scenes.mjs` films the running app, `voice.py` speaks `script.json` with
+[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), and `mix.py` composes the music and assembles it. The
+film replays answers recorded from the reader (`film/answers/`). One scene shows three real receipts from
+`data/raw/receipts`, so the note under [Data](#data) applies to the film too. The rendered film is not kept in
+git. The commands to make it are in section 12 of `docs/PROJECT_CHRONICLE.md`.
 
-1. **Heuristic Layout Assumptions**: Relies on standard top-down receipt layouts; circular, handwritten, or highly atypical formats may require manual review.
-2. **Severely Faded Thermal Scans**: On receipts where thermal dye has faded entirely, OCR token recovery drops significantly.
-3. **Evaluation Sample Size**: The Holdout benchmark contains $N=9$ stratified receipts. While verified thoroughly, performance estimates carry coarse resolution.
+The tests fail if accuracy on the labelled receipts drops below `evaluation/floors.json`. After changing
+the rules, run `uv run receipt-reader evaluate` to see which receipts changed.
 
----
+## Limits
 
-## 🔮 Future Work
+- Amounts need two decimals. Currencies without them, such as rupiah or yen, are not read.
+- Dates are assumed to be from 1990 onwards.
+- Handwriting is not supported.
 
-- **Learned Layout Models**: Integrating multimodal document transformers (e.g. LayoutLMv3) for arbitrary multi-column layouts.
-- **OCR Ensemble**: Evaluate PaddleOCR and Tesseract as alternative OCR backends and investigate confidence-weighted ensemble voting.
-- **Expanded Benchmarks**: Validating against larger multi-thousand receipt datasets across international currencies and multilingual receipts.
+## Data
+
+`data/raw/receipts` holds 170 receipt images (four are exact duplicates). Many file names match the public
+SROIE dataset; where the images came from and under which licence is not recorded, so check that before
+redistributing them. There is no licence file for the code yet.
