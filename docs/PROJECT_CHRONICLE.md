@@ -1,13 +1,13 @@
 # Project Chronicle — Uncrumple (started as "Carbon Crunch")
 
-> **Last updated:** 2026-12-24 · **Status:** IN-PROGRESS (work is on branch `production-hardening`, pushed to GitHub, not merged into `master`) · **Headline result:** last sealed run (30 unseen receipts): total 29/30, date 28/30, store 22/30; 18 accepted without review, 3 of them with an error
+> **Last updated:** 2026-12-24 · **Status:** LIVE (merged into `master` through pull request 1) · **Headline result:** last sealed run (30 unseen receipts): total 29/30, date 28/30, store 22/30; 18 accepted without review, 3 of them with an error
 > **Deadline:** TBD · **Full history:** [`docs/chronicle_archive/`](chronicle_archive/) (none yet)
 
 ---
 
 ## 0. Briefing (read this first)
 - **Task:** read a photo or scan of a receipt and return store, date, currency, line items and total as JSON, with a flag when a person should check it.
-- **Where we are:** version 2 rebuilt, tested and measured, with a new 3D app and a finished demo film. It is on branch `production-hardening`, not merged. Version 1 is in `archive/` for reference.
+- **Where we are:** version 2 rebuilt, tested and measured, with a new 3D app and a finished demo film. It is live on Vercel and merged into `master`. Version 1 is in `archive/` for reference.
 - **What the system is:** our rules for layout, field extraction, evidence checks and review gate. Borrowed: RapidOCR with PP-OCR models for text detection and recognition.
 - **Main strategic fact:** version 1's published accuracy had no labels behind it. On real labels it got 12/30 totals on the last unseen set (E11).
 - **Weak spot:** store names (22/30 unseen). Across the last two sealed runs, 3 of 41 accepted receipts had an error.
@@ -23,7 +23,6 @@
 | Constraints | CPU only, offline, about 4-5 s per receipt |
 
 ## 2. Current State & Next Steps
-1. **[P0]** User reviews and merges the branch — *done when:* CI passes on GitHub.
 2. **[P1]** Second person checks `evaluation/labels.json` — *done when:* disagreements are resolved and noted.
 3. **[P1]** Improve line items: wrapped names, names printed below prices without a table heading — *done when:* F1 improves on a newly drawn unseen set.
 4. **[P2]** Currencies without decimals (rupiah, yen).
@@ -153,7 +152,7 @@ python film/mix.py film/out film/out/uncrumple.mp4
 - **Results (command output):** bundle 400 MB of 500 MB allowed. Preview: about 5 s per receipt, 11.9 s for a 12-megapixel photo. Public site: page, three uploads and the report correct in a browser with no errors; a 6.6 MB photo was shrunk and read correctly; receipt images and source files return 404. 257 fast tests pass.
 - **Problem & cause:** Vercel refuses request bodies above 4.5 MB, so large photos are now reduced in the browser before upload.
 - **Decisions:** open access chosen by the user. The app refuses to start unless access is set on purpose.
-- **State at the end:** branch pushed, `master` unchanged, no pull request yet. CI runs only on `master` and pull requests, so it has not run. The temporary preview bypass token was revoked and the local server stopped.
+- **State at the end:** merged through https://github.com/gautamhardik/carbon-crunch/pull/1 at the user's request. First CI run (51548290907): 7 jobs passed (tests on Windows and Linux with Python 3.11 and 3.13, audit, web, container). The temporary preview bypass token was revoked and the local server stopped.
 - **Known limits:** no rate limiting in front of the public app. The container image predates `shrink.ts`; rebuild before using it. Vercel is not connected to GitHub, so a push does not redeploy.
 
 ### S-2026-12-24b — Real receipts in the film
