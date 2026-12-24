@@ -1,0 +1,10 @@
+# Only the app is deployed. The receipt images, labels and version 1 stay out.
+/*
+!/app.py
+!/src
+!/pyproject.toml
+!/uv.lock
+!/README.md
+!/vercel.json
+!/.python-version
+__pycache__

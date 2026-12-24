@@ -44,3 +44,16 @@ Thumbs.db
 # Scratch and debug files
 scratch_*.py
 scratch/
+
+# Generated results and local settings
+/outputs/
+.env
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+/film/out/
+
+.vercel
+.env*

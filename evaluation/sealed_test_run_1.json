@@ -1,0 +1,123 @@
+{
+  "version": "2.0.0",
+  "splits": {
+    "test": {
+      "receipts": 40,
+      "store": {
+        "correct": 23,
+        "of": 40,
+        "rate": 0.575
+      },
+      "date": {
+        "correct": 37,
+        "of": 40,
+        "rate": 0.925
+      },
+      "total": {
+        "correct": 37,
+        "of": 40,
+        "rate": 0.925
+      },
+      "currency": {
+        "correct": 39,
+        "of": 40,
+        "rate": 0.975
+      },
+      "store_date_total_all_correct": {
+        "correct": 19,
+        "of": 40,
+        "rate": 0.475
+      },
+      "items": {
+        "matched": 79,
+        "predicted": 105,
+        "labelled": 133,
+        "precision": 0.7524,
+        "recall": 0.594,
+        "f1": 0.6639
+      },
+      "review_gate": {
+        "accepted_without_review": 24,
+        "accepted_but_wrong": 8,
+        "accepted_but_wrong_ids": [
+          "receipt_043",
+          "receipt_044",
+          "receipt_088",
+          "receipt_124",
+          "receipt_125",
+          "receipt_135",
+          "receipt_155",
+          "receipt_164"
+        ]
+      },
+      "field_errors": {
+        "receipt_019": [
+          "store",
+          "total",
+          "currency"
+        ],
+        "receipt_043": [
+          "store"
+        ],
+        "receipt_044": [
+          "store"
+        ],
+        "receipt_065": [
+          "total"
+        ],
+        "receipt_070": [
+          "store"
+        ],
+        "receipt_088": [
+          "store"
+        ],
+        "receipt_095": [
+          "total"
+        ],
+        "receipt_107": [
+          "date"
+        ],
+        "receipt_110": [
+          "store"
+        ],
+        "receipt_118": [
+          "store"
+        ],
+        "receipt_119": [
+          "store"
+        ],
+        "receipt_124": [
+          "store"
+        ],
+        "receipt_125": [
+          "store"
+        ],
+        "receipt_132": [
+          "store",
+          "date"
+        ],
+        "receipt_135": [
+          "store"
+        ],
+        "receipt_136": [
+          "date"
+        ],
+        "receipt_140": [
+          "store"
+        ],
+        "receipt_142": [
+          "store"
+        ],
+        "receipt_155": [
+          "store"
+        ],
+        "receipt_164": [
+          "store"
+        ],
+        "receipt_168": [
+          "store"
+        ]
+      }
+    }
+  }
+}

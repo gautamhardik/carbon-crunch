@@ -1,0 +1,3618 @@
+{
+ "about": {
+  "labels": "Transcribed from the images in one pass, without sight of any extraction output. Not independently double-checked by a second annotator.",
+  "fields": "store_name: printed merchant name. date: ISO 8601. total_amount: final amount payable after tax, discount and rounding. items: printed line totals. null: not visible.",
+  "splits": {
+   "dev": "Used while building the extraction rules.",
+   "holdout_v1": "The original 9-receipt holdout. Shares receipt templates with dev. Used for development after its first scoring.",
+   "test": "40 receipts drawn at random (seed 20261224) outside the splits above, excluding visual near-duplicates. Scored once unseen (sealed_test_run_1.json), then used for development.",
+   "test_b": "30 receipts drawn at random (seed 20261225) outside all the above, same exclusion. Scored once unseen (sealed_test_run_2.json).",
+   "test_c": "30 receipts drawn at random (seed 20261226) from the 39 never labelled or viewed. Includes several receipts from vendors that also appear in other splits. Scored once unseen (sealed_test_run_3.json)."
+  }
+ },
+ "receipts": {
+  "receipt_001": {
+   "file": "0.jpg",
+   "sha256": "f0223ea9bc8fae2d89e54e9587a8f00d22eea75cc2e59137a26ac3dba210615e",
+   "split": "dev",
+   "store_name": "WAL-MART",
+   "date": "2010-08-20",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 5.11,
+   "items": [
+    {
+     "name": "BANANAS",
+     "price": 0.2
+    },
+    {
+     "name": "FRAP",
+     "price": 5.48
+    }
+   ],
+   "note": "Discount given 0.57 applies to subtotal."
+  },
+  "receipt_002": {
+   "file": "1.jpg",
+   "sha256": "ccfa2d70de2e66514fe63e20f939ed7379557d42bfbdb31e3b58336743cb3839",
+   "split": "dev",
+   "store_name": "TRADER JOE'S",
+   "date": "2014-06-28",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 38.68,
+   "items": [
+    {
+     "name": "R-CARROTS SHREDDED 10 OZ",
+     "price": 1.29
+    },
+    {
+     "name": "R-CUCUMBERS PERSIAN 1 LB",
+     "price": 1.99
+    },
+    {
+     "name": "TOMATOES CRUSHED NO SALT",
+     "price": 1.59
+    },
+    {
+     "name": "TOMATOES WHOLE NO SALT W/BASIL",
+     "price": 1.59
+    },
+    {
+     "name": "ORGANIC OLD FASHIONED OATMEAL",
+     "price": 2.69
+    },
+    {
+     "name": "MINI-PEARL TOMATOES..",
+     "price": 2.49
+    },
+    {
+     "name": "PKG SHREDDED MOZZARELLA LITE T",
+     "price": 3.99
+    },
+    {
+     "name": "EGGS 1 DOZ ORGANIC BROWN.",
+     "price": 3.79
+    },
+    {
+     "name": "BEANS GARBANZO",
+     "price": 0.89
+    },
+    {
+     "name": "SPROUTED CA STYLE",
+     "price": 2.99
+    },
+    {
+     "name": "A-AVOCADOS HASS BAG 4CT",
+     "price": 3.99
+    },
+    {
+     "name": "A-APPLE BAG JAZZ 2 LB",
+     "price": 2.99
+    },
+    {
+     "name": "A-PEPPER BELL EACH XL RED",
+     "price": 0.99
+    },
+    {
+     "name": "GROCERY NON TAXABLE",
+     "price": 0.98
+    },
+    {
+     "name": "BANANAS ORGANIC",
+     "price": 0.87
+    },
+    {
+     "name": "CREAMY SALTED PEANUT BUTTER",
+     "price": 2.49
+    },
+    {
+     "name": "WHL WHT PITA BREAD",
+     "price": 1.69
+    },
+    {
+     "name": "GROCERY NON TAXABLE",
+     "price": 1.38
+    }
+   ],
+   "note": ""
+  },
+  "receipt_003": {
+   "file": "10.jpg",
+   "sha256": "fd80c99fe61d125d8e58a7d7d27af5a64e4061d1de7ba4674d74c9eaa4065b4a",
+   "split": "dev",
+   "store_name": "SPAR",
+   "date": "2021-02-23",
+   "date_ambiguous": false,
+   "currency": "ZAR",
+   "total_amount": 338.16,
+   "items": [
+    {
+     "name": "LAZENBY WORCESTER SAUCE 125ML",
+     "price": 17.99
+    },
+    {
+     "name": "MILKY BAR CHOC 80GR",
+     "price": 16.99
+    },
+    {
+     "name": "SMOKED VIENNAS 500GR",
+     "price": 33.99
+    },
+    {
+     "name": "PEALED PEACHES 400G",
+     "price": 82.99
+    },
+    {
+     "name": "MEDITERRANEAN MIX 1KG",
+     "price": 44.99
+    },
+    {
+     "name": "SPAR COOKING OIL 375ML",
+     "price": 14.99
+    },
+    {
+     "name": "F/L ENGLISH CUCUMB 1'S",
+     "price": 12.99
+    },
+    {
+     "name": "NESTLE AERO 85GR",
+     "price": 20.99
+    },
+    {
+     "name": "CADBURY DAIRY MI 80GR",
+     "price": 16.99
+    },
+    {
+     "name": "GRAPES MIXED TUB",
+     "price": 24.99
+    },
+    {
+     "name": "TASTIC RICE 500GR",
+     "price": 11.99
+    },
+    {
+     "name": "BLACK CAT SMOOTH 270GR",
+     "price": 27.99
+    },
+    {
+     "name": "CARRIER BAG 24L",
+     "price": 0.75
+    },
+    {
+     "name": "BANANAS LOOSE",
+     "price": 9.53
+    }
+   ],
+   "note": "South African receipt (amounts in R)."
+  },
+  "receipt_004": {
+   "file": "11.jpg",
+   "sha256": "3ec3e424557b87c5cfa335382b7e05400fe02894f535b8e7c67c79a03b0602e1",
+   "split": "dev",
+   "store_name": "WHOLE FOODS MARKET",
+   "date": null,
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 45.44,
+   "items": [
+    {
+     "name": "PL TORTILLA'S",
+     "price": 6.99
+    },
+    {
+     "name": "CAGE FREE ALL WHIT",
+     "price": 3.69
+    },
+    {
+     "name": "BLACK BEANS",
+     "price": 1.29
+    },
+    {
+     "name": "Frozen Mangoes 16o",
+     "price": 2.99
+    },
+    {
+     "name": "Whole Strawberries",
+     "price": 2.99
+    },
+    {
+     "name": "OG LF COTTAGE CHEE",
+     "price": 3.49
+    },
+    {
+     "name": "MAHI MAHI FILLETS",
+     "price": 8.99
+    },
+    {
+     "name": "California Harvest",
+     "price": 2.69
+    },
+    {
+     "name": "PLUMS BLACK CV",
+     "price": 2.15
+    },
+    {
+     "name": "NHP SLICED OVEN RO",
+     "price": 3.99
+    },
+    {
+     "name": "NHP SLICED HICKORY",
+     "price": 3.99
+    },
+    {
+     "name": "GALA APPLES OG",
+     "price": 3.26
+    }
+   ],
+   "note": "No date visible (bottom cropped). Coupon '$2 off (1) WC Fill' -2.00 not listed as item; items - 2.00 + tax 0.93 = 45.44."
+  },
+  "receipt_005": {
+   "file": "12.jpg",
+   "sha256": "cd7ea7f598dadb200559c81882ba2ae871da1e8363db8a0560c64c25b5117786",
+   "split": "dev",
+   "store_name": "WAL-MART",
+   "date": "2007-10-20",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 18.75,
+   "items": [
+    {
+     "name": "SW FIGURES",
+     "price": 6.63
+    },
+    {
+     "name": "TOOTHBRUSH",
+     "price": 0.96
+    },
+    {
+     "name": "WOMEN SLIPPE",
+     "price": 9.86
+    }
+   ],
+   "note": ""
+  },
+  "receipt_006": {
+   "file": "13.jpg",
+   "sha256": "6d7afadf88969f42576e210c2cdc71e1e2560d8a1da5b25cb652e0f1f8ca1e66",
+   "split": "dev",
+   "store_name": "Walmart",
+   "date": "2017-08-11",
+   "date_ambiguous": true,
+   "currency": "USD",
+   "total_amount": 50.0,
+   "items": [
+    {
+     "name": "GIFT CARD",
+     "price": 50.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_007": {
+   "file": "14.jpg",
+   "sha256": "45670922010139525a455f30ab523d22fc9bd59270546965f05f12d049bbb455",
+   "split": "dev",
+   "store_name": "Walmart",
+   "date": "2017-05-04",
+   "date_ambiguous": true,
+   "currency": "USD",
+   "total_amount": 26.6,
+   "items": [
+    {
+     "name": "EQUATE LINER",
+     "price": 3.88
+    },
+    {
+     "name": "VFUS ENG POM",
+     "price": 7.48
+    },
+    {
+     "name": "DAWN ORIG",
+     "price": 5.97
+    },
+    {
+     "name": "50YD PKGTAPE",
+     "price": 1.12
+    },
+    {
+     "name": "50YD PKGTAPE",
+     "price": 1.12
+    },
+    {
+     "name": "LINT ROLLER2",
+     "price": 5.78
+    }
+   ],
+   "note": ""
+  },
+  "receipt_008": {
+   "file": "15.jpg",
+   "sha256": "bdce92c0d73198f6f53f77edc0f288af724155d672690b75f0a2ab0762ec7fc8",
+   "split": "dev",
+   "store_name": "Walmart",
+   "date": "2016-07-22",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 12.58,
+   "items": [
+    {
+     "name": "DIABETES",
+     "price": 12.58
+    }
+   ],
+   "note": ""
+  },
+  "receipt_009": {
+   "file": "16.jpg",
+   "sha256": "ed765e9755ba515db62b98270508e960056fecd15b8b0ea4082be5cb7d8c4057",
+   "split": "dev",
+   "store_name": "Walmart",
+   "date": "2017-11-13",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 23.19,
+   "items": [
+    {
+     "name": "6 WING PLATE",
+     "price": 3.98
+    },
+    {
+     "name": "ASST 27",
+     "price": 4.88
+    },
+    {
+     "name": "CUTIE CAR",
+     "price": 12.88
+    }
+   ],
+   "note": ""
+  },
+  "receipt_010": {
+   "file": "17.jpg",
+   "sha256": "eb5b5771b1631bf00fde0b1f494c49b61c4bd0174a2abc2aa7fd640007330676",
+   "split": "dev",
+   "store_name": "Walmart",
+   "date": "2017-01-15",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 38.68,
+   "items": [
+    {
+     "name": "BANANAS",
+     "price": 0.95
+    },
+    {
+     "name": "BEVERAGE",
+     "price": 2.0
+    },
+    {
+     "name": "OS CRAN POM",
+     "price": 2.0
+    },
+    {
+     "name": "STRWBRY CC",
+     "price": 0.96
+    },
+    {
+     "name": "CAMPARI TOM",
+     "price": 2.98
+    },
+    {
+     "name": "KFT SINGLES",
+     "price": 3.78
+    },
+    {
+     "name": "44500982114",
+     "price": 3.98
+    },
+    {
+     "name": "HARD SALAMI",
+     "price": 3.43
+    },
+    {
+     "name": "AVOCADO",
+     "price": 1.76
+    },
+    {
+     "name": "PILLS WHITE",
+     "price": 1.0
+    },
+    {
+     "name": "SH NYLON COL",
+     "price": 2.97
+    },
+    {
+     "name": "HAND CLEANER",
+     "price": 1.67
+    },
+    {
+     "name": "INJECTR CLNR",
+     "price": 8.87
+    }
+   ],
+   "note": ""
+  },
+  "receipt_011": {
+   "file": "18.jpg",
+   "sha256": "4ab92341f2377309a9d4948b5d80541631fcbaa44269cc7a9169f5402921bdd8",
+   "split": "dev",
+   "store_name": "Walmart",
+   "date": "2021-10-31",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 86.35,
+   "items": [
+    {
+     "name": "GV WATER",
+     "price": 0.98
+    },
+    {
+     "name": "GV WATER",
+     "price": 0.98
+    },
+    {
+     "name": "GREAT VALUE",
+     "price": 2.84
+    },
+    {
+     "name": "GREAT VALUE",
+     "price": 2.84
+    },
+    {
+     "name": "GAIN LFE",
+     "price": 6.97
+    },
+    {
+     "name": "GAIN",
+     "price": 4.94
+    },
+    {
+     "name": "GV VEG OIL",
+     "price": 7.82
+    },
+    {
+     "name": "SNICKER FS",
+     "price": 3.78
+    },
+    {
+     "name": "GDBR FS 6PK",
+     "price": 4.76
+    },
+    {
+     "name": "MIXED CHOC",
+     "price": 13.24
+    },
+    {
+     "name": "CHERRIES",
+     "price": 1.78
+    },
+    {
+     "name": "GAIN",
+     "price": 1.97
+    },
+    {
+     "name": "HY RSTLEG PM",
+     "price": 9.97
+    },
+    {
+     "name": "BATTERIES",
+     "price": 10.97
+    },
+    {
+     "name": "GV 20Z MINI",
+     "price": 2.97
+    },
+    {
+     "name": "CRNBRY SAUCE",
+     "price": 1.58
+    },
+    {
+     "name": "SPREADS",
+     "price": 3.46
+    },
+    {
+     "name": "EGGS 6CT",
+     "price": 0.9
+    }
+   ],
+   "note": ""
+  },
+  "receipt_012": {
+   "file": "19.jpg",
+   "sha256": "e2e086940a61ea9b1d766e5ca960fda180d7f19fb303b6c76c94fed197f21c89",
+   "split": "dev",
+   "store_name": "Walmart",
+   "date": "2021-10-16",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 35.05,
+   "items": [
+    {
+     "name": "GRILL COVER",
+     "price": 14.97
+    },
+    {
+     "name": "FIBER CHOICE",
+     "price": 12.94
+    },
+    {
+     "name": "CELERY HEART",
+     "price": 2.48
+    },
+    {
+     "name": "RED GRAPE",
+     "price": 3.61
+    }
+   ],
+   "note": ""
+  },
+  "receipt_013": {
+   "file": "2.jpg",
+   "sha256": "d243307bdce5a03b43e2c9baead1cd6b100587477ac7ae566f7bd73a218a07ca",
+   "split": "holdout_v1",
+   "store_name": "Walmart",
+   "date": "2020-10-18",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 49.9,
+   "items": [
+    {
+     "name": "GV OATMEAL",
+     "price": 1.76
+    },
+    {
+     "name": "OT 20OZ TUM",
+     "price": 6.74
+    },
+    {
+     "name": "M ATHLETICS",
+     "price": 24.97
+    },
+    {
+     "name": "DEXAS 15X20",
+     "price": 12.97
+    }
+   ],
+   "note": ""
+  },
+  "receipt_014": {
+   "file": "20.png",
+   "sha256": "bb048ceecf446a13da5f52c202d186122d5ce441d4640d3907ae927a2b9accca",
+   "split": "holdout_v1",
+   "store_name": "Dollar Tree",
+   "date": "2022-09-17",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 25.44,
+   "items": [
+    {
+     "name": "BAMBOO CHARCOAL TOOTHBRUSH",
+     "price": 1.0
+    },
+    {
+     "name": "COLGATE TOTAL WHTNING TPST 1.4",
+     "price": 1.0
+    },
+    {
+     "name": "COLGATE TOTAL WHTNING TPST 1.4",
+     "price": 1.0
+    },
+    {
+     "name": "COLGATE TOTAL WHTNING TPST 1.4",
+     "price": 1.0
+    },
+    {
+     "name": "COLGATE TOTAL WHTNING TPST 1.4",
+     "price": 1.0
+    },
+    {
+     "name": "COLGATE TOTAL WHTNING TPST 1.4",
+     "price": 1.0
+    },
+    {
+     "name": "COLGATE TOTAL WHTNING TPST 1.4",
+     "price": 1.0
+    },
+    {
+     "name": "COLGATE TOTAL WHTNING TPST 1.4",
+     "price": 1.0
+    },
+    {
+     "name": "SP STICK ACTIVE DEO 1.8Z",
+     "price": 1.0
+    },
+    {
+     "name": "SP STICK ACTIVE DEO 1.8Z",
+     "price": 1.0
+    },
+    {
+     "name": "SP STICK ACTIVE DEO 1.8Z",
+     "price": 1.0
+    },
+    {
+     "name": "SP STICK ACTIVE DEO 1.8Z",
+     "price": 1.0
+    },
+    {
+     "name": "SP STICK ACTIVE DEO 1.8Z",
+     "price": 1.0
+    },
+    {
+     "name": "SPEED STCK A/P ULT SPRT 1.82",
+     "price": 1.0
+    },
+    {
+     "name": "SPEED STCK A/P ULT SPRT 1.82",
+     "price": 1.0
+    },
+    {
+     "name": "SPEED STCK A/P ULT SPRT 1.82",
+     "price": 1.0
+    },
+    {
+     "name": "BAMBOO CHARCOAL TOOTHBRUSH",
+     "price": 1.0
+    },
+    {
+     "name": "BAMBOO CHARCOAL TOOTHBRUSH",
+     "price": 1.0
+    },
+    {
+     "name": "BAMBOO CHARCOAL TOOTHBRUSH",
+     "price": 1.0
+    },
+    {
+     "name": "BAMBOO CHARCOAL TOOTHBRUSH",
+     "price": 1.0
+    },
+    {
+     "name": "BAMBOO CHARCOAL TOOTHBRUSH",
+     "price": 1.0
+    },
+    {
+     "name": "BAMBOO CHARCOAL TOOTHBRUSH",
+     "price": 1.0
+    },
+    {
+     "name": "BAMBOO CHARCOAL TOOTHBRUSH",
+     "price": 1.0
+    }
+   ],
+   "note": "23 item lines are visible (parts checked for overlap) but printed Sub Total is $24.00; transcribed as visible."
+  },
+  "receipt_015": {
+   "file": "21.jpg",
+   "sha256": "aaaccfd9c62efc3bc26bce4f9cbf4b3d9ae42e9c3ef219eed5ef8e6721acec42",
+   "split": "holdout_v1",
+   "store_name": "Dollar Tree Stores, Inc.",
+   "date": "2014-02-20",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 10.21,
+   "items": [
+    {
+     "name": "CLIF BAR PB",
+     "price": 1.0
+    },
+    {
+     "name": "CLIF BAR PB",
+     "price": 1.0
+    },
+    {
+     "name": "SLICED PEPPERONI3Z",
+     "price": 1.0
+    },
+    {
+     "name": "SLICED PEPPERONI3Z",
+     "price": 1.0
+    },
+    {
+     "name": "ASSURED CAPLETS",
+     "price": 1.0
+    },
+    {
+     "name": "SUPER GLUE GEL",
+     "price": 1.0
+    },
+    {
+     "name": "CONDITIONER",
+     "price": 1.0
+    },
+    {
+     "name": "GINSENG TAB 500MG",
+     "price": 1.0
+    },
+    {
+     "name": "GINSENG TAB 500MG",
+     "price": 1.0
+    },
+    {
+     "name": "SCRUB SPONGE",
+     "price": 1.0
+    }
+   ],
+   "note": "Printed cash 20.21 and change -10.00."
+  },
+  "receipt_016": {
+   "file": "3.jpg",
+   "sha256": "c993dbad9663409e40905977bb249127e23aa9e0e234e1a5e65189299b587b4e",
+   "split": "test",
+   "store_name": "Walmart",
+   "date": "2019-04-27",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 144.02,
+   "items": [
+    {
+     "name": "TATER TOTS",
+     "price": 2.96
+    },
+    {
+     "name": "HARD/PROV/DC",
+     "price": 2.68
+    },
+    {
+     "name": "SNACK BARS",
+     "price": 4.98
+    },
+    {
+     "name": "HRI CL CHS",
+     "price": 5.88
+    },
+    {
+     "name": "HRI 12 U SG",
+     "price": 5.88
+    },
+    {
+     "name": "HRI CL PEP",
+     "price": 5.88
+    },
+    {
+     "name": "EARBUDS",
+     "price": 4.88
+    },
+    {
+     "name": "SC BCN CHDDR",
+     "price": 6.98
+    },
+    {
+     "name": "ABF THINBRST",
+     "price": 9.72
+    },
+    {
+     "name": "HARD/PROV/DC",
+     "price": 2.68
+    },
+    {
+     "name": "DV RSE OIL M",
+     "price": 5.94
+    },
+    {
+     "name": "APPLE 3 BAG",
+     "price": 6.47
+    },
+    {
+     "name": "STOK LT SWT",
+     "price": 4.42
+    },
+    {
+     "name": "PEANUT BUTTR",
+     "price": 5.44
+    },
+    {
+     "name": "AVO VERDE",
+     "price": 2.98
+    },
+    {
+     "name": "ROLLS",
+     "price": 1.28
+    },
+    {
+     "name": "BTS DRY BLON",
+     "price": 6.58
+    },
+    {
+     "name": "GALE",
+     "price": 32.0
+    },
+    {
+     "name": "TR HS FRM 4",
+     "price": 2.74
+    },
+    {
+     "name": "BAGELS",
+     "price": 4.56
+    },
+    {
+     "name": "GV SLIDERS",
+     "price": 2.98
+    },
+    {
+     "name": "ACCESSORY",
+     "price": 0.97
+    },
+    {
+     "name": "CHEEZE IT",
+     "price": 4.0
+    },
+    {
+     "name": "RITZ",
+     "price": 2.78
+    },
+    {
+     "name": "RUFFLES",
+     "price": 2.5
+    },
+    {
+     "name": "GV HNY GRMS",
+     "price": 1.28
+    }
+   ],
+   "note": "One HRI CL CHS line was voided; the voided line and its cancelled entry are omitted (26 items sold matches)."
+  },
+  "receipt_017": {
+   "file": "4.jpg",
+   "sha256": "3e2e924fe0f8e5d57dbedd2beb73bea342e4cc951c7a62fe54c87e4b6e1bb6a2",
+   "split": "test_b",
+   "store_name": "Walmart",
+   "date": "2015-12-08",
+   "date_ambiguous": true,
+   "currency": "USD",
+   "total_amount": 7.43,
+   "items": [
+    {
+     "name": "SW HRO FGHTR",
+     "price": 6.94
+    }
+   ],
+   "note": "US month-first"
+  },
+  "receipt_018": {
+   "file": "5.jpg",
+   "sha256": "4c3ded66972e998f03e48e84ca9e7ffea444805420cc8f1ef6a2e2b030c71446",
+   "split": "test_c",
+   "store_name": "Whole Foods Market",
+   "date": "2021-02-10",
+   "date_ambiguous": true,
+   "currency": "USD",
+   "total_amount": 28.28,
+   "items": [
+    {
+     "name": "KTTL SEA SALT POT CHP",
+     "price": 1.29
+    },
+    {
+     "name": "BRAIDED BRIOCHE",
+     "price": 6.99
+    },
+    {
+     "name": "CHEF PLATE MEAL $10",
+     "price": 20.0
+    }
+   ],
+   "note": "Payment details blurred."
+  },
+  "receipt_019": {
+   "file": "6.JPG",
+   "sha256": "fc84a262ad6df562e66a4089122dbab94b296faa523eca3a43b45806ec63ac15",
+   "split": "test",
+   "store_name": "MOMI & TOY'S CREPERIE",
+   "date": "2015-01-26",
+   "date_ambiguous": false,
+   "currency": "IDR",
+   "total_amount": 175000,
+   "items": [
+    {
+     "name": "Ham Cheese",
+     "price": 74000
+    },
+    {
+     "name": "Ice Java Tea",
+     "price": 16000
+    },
+    {
+     "name": "Mineral Water",
+     "price": 13000
+    },
+    {
+     "name": "Black & White",
+     "price": 72000
+    }
+   ],
+   "note": "'1 Woman 0' line is a guest marker, omitted. Currency not printed; inferred Indonesian rupiah from location."
+  },
+  "receipt_021": {
+   "file": "8.jpg",
+   "sha256": "c9e27f5a9ad88e1c39f9a835ee8b1174edaea292413744b6d0211a3c6c39f2a1",
+   "split": "test_c",
+   "store_name": "Costco Wholesale",
+   "date": "2016-04-20",
+   "date_ambiguous": false,
+   "currency": "USD",
+   "total_amount": 89.13,
+   "items": [
+    {
+     "name": "FF BS BREAST",
+     "price": 23.99
+    },
+    {
+     "name": "KS DICED TOM",
+     "price": 6.49
+    },
+    {
+     "name": "JACKORGSALSA",
+     "price": 2.97
+    },
+    {
+     "name": "18CT EGGS",
+     "price": 12.87
+    },
+    {
+     "name": "GRAPE TOMATO",
+     "price": 6.29
+    },
+    {
+     "name": "ECO HALF PAN",
+     "price": 6.49
+    },
+    {
+     "name": "GRND TURKEY",
+     "price": 18.47
+    },
+    {
+     "name": "CHPD ONION",
+     "price": 3.59
+    },
+    {
+     "name": "MONT JACK 2#",
+     "price": 4.45
+    }
+   ],
+   "note": ""
+  },
+  "receipt_023": {
+   "file": "X00016469612.jpg",
+   "sha256": "8b85d2c325c68579b53446177602709a8f8faeeec710912f62b6ad369234887c",
+   "split": "dev",
+   "store_name": "BOOK TALK (TAMAN DAYA) SDN BHD",
+   "date": "2018-12-25",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 9.0,
+   "items": [
+    {
+     "name": "KF MODELLING CLAY KIDDY FISH",
+     "price": 9.0
+    }
+   ],
+   "note": "The 'L' in TALK is faded out in the print."
+  },
+  "receipt_024": {
+   "file": "X00016469619.jpg",
+   "sha256": "4e7bb7f427732e769eafc6f6eed5a92eedccf96bc0c711f46466462b98916c73",
+   "split": "dev",
+   "store_name": "INDAH GIFT & HOME DECO",
+   "date": "2018-10-19",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 60.3,
+   "items": [
+    {
+     "name": "ST-PRIVILEGE CARD/GD INDAH",
+     "price": 10.0
+    },
+    {
+     "name": "GF-TABLE LAMP/STITCH <i>",
+     "price": 55.9
+    }
+   ],
+   "note": "10% discount -5.59 on lamp printed separately; rounding -0.01."
+  },
+  "receipt_025": {
+   "file": "X00016469620.jpg",
+   "sha256": "c5995745cc13c8570fe0914567124d65e29df3ea4dd91713badb9e7217bc2db1",
+   "split": "dev",
+   "store_name": "MR D.I.Y. (JOHOR) SDN BHD",
+   "date": "2019-01-12",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 33.9,
+   "items": [
+    {
+     "name": "CHOPPING BOARD 35.5x25.5CM 803M#",
+     "price": 19.0
+    },
+    {
+     "name": "AIR PRESSURE SPRAYER SX-575-1 1.5L",
+     "price": 8.02
+    },
+    {
+     "name": "WAXCO WINDSHILED CLEANER 120ML",
+     "price": 3.02
+    },
+    {
+     "name": "BOPP TAPE 48MM*100M CLEAR",
+     "price": 3.88
+    }
+   ],
+   "note": "Date printed 12-01-19 (DD-MM-YY)."
+  },
+  "receipt_026": {
+   "file": "X00016469622.jpg",
+   "sha256": "8d8707fd37e0bd756ac858cd6c71a93b26cc407110ca87655b66584108b79bf6",
+   "split": "dev",
+   "store_name": "YONGFATT ENTERPRISE",
+   "date": "2018-12-25",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 80.9,
+   "items": [
+    {
+     "name": "ELEGANT SCH TR BAG 15",
+     "price": 80.91
+    }
+   ],
+   "note": ""
+  },
+  "receipt_027": {
+   "file": "X00016469623.jpg",
+   "sha256": "6214852fce616f6776900bf4a90b68ff267748ac61fa6f7290fac915684f7ac4",
+   "split": "dev",
+   "store_name": "MR D.I.Y. (M) SDN BHD",
+   "date": "2018-11-18",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 30.9,
+   "items": [
+    {
+     "name": "KILAT' AUTO ECO WASH & SHINE ES1000 1L",
+     "price": 3.11
+    },
+    {
+     "name": "KILAT' ECO AUTO WASH &WAX EW-1000-1L",
+     "price": 4.62
+    },
+    {
+     "name": "WD40 277ml MOQ 2572",
+     "price": 11.23
+    },
+    {
+     "name": "KLEENSO AJAIB 99 SERAI WANYI 900G",
+     "price": 7.45
+    },
+    {
+     "name": "HANDKERCHIEF 71386#2PCS",
+     "price": 4.5
+    }
+   ],
+   "note": "Faint print; prices sum to printed total 30.91."
+  },
+  "receipt_028": {
+   "file": "X00016469669.jpg",
+   "sha256": "44a286c3d1a2962115dd06bf7987924ddfdd7e7254f54c7e849f1140f14f7d63",
+   "split": "dev",
+   "store_name": "ABC HO TRADING",
+   "date": "2019-01-09",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 31.0,
+   "items": [
+    {
+     "name": "Plastic",
+     "price": 31.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_029": {
+   "file": "X00016469670.jpg",
+   "sha256": "f9c8699bb1adcfa3a49cd8425057c1818b5b4ec62d003a6f8bd5b0af8d7ccd53",
+   "split": "dev",
+   "store_name": "OJC MARKETING SDN BHD",
+   "date": "2019-01-15",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 193.0,
+   "items": [
+    {
+     "name": "KINGS SAFETY SHOES KWD 805",
+     "price": 193.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_030": {
+   "file": "X00016469671.jpg",
+   "sha256": "d5a69148459666ea0ea9f00831960886caa7f859c54e802c86d1500935ddbdb8",
+   "split": "holdout_v1",
+   "store_name": "OJC MARKETING SDN BHD",
+   "date": "2019-01-02",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 170.0,
+   "items": [
+    {
+     "name": "KINGS SAFETY SHOES KWD 805",
+     "price": 170.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_031": {
+   "file": "X00016469672.jpg",
+   "sha256": "37d946848416af4747cecc6563d0b91b2ed39a8d46222b1647d546c59ae43dad",
+   "split": "holdout_v1",
+   "store_name": "SOON HUAT MACHINERY ENTERPRISE",
+   "date": "2019-01-11",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 327.0,
+   "items": [
+    {
+     "name": "REPAIR ENGINE POWER SPRAYER (1UNIT) workmanship & service",
+     "price": 80.0
+    },
+    {
+     "name": "GIANT 606 OVERFLOW ASSY",
+     "price": 160.0
+    },
+    {
+     "name": "ENGINE OIL",
+     "price": 17.0
+    },
+    {
+     "name": "GREASE FOR TOOLS 40ML (AKODA)",
+     "price": 10.0
+    },
+    {
+     "name": "EY20 PLUG CHAMPION",
+     "price": 6.0
+    },
+    {
+     "name": "STARTER TALI",
+     "price": 8.0
+    },
+    {
+     "name": "EY20 STARTER HANDLE",
+     "price": 10.0
+    },
+    {
+     "name": "HD40 1L COTIN",
+     "price": 36.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_032": {
+   "file": "X00016469676.jpg",
+   "sha256": "092d0cdb4f16596f919bd2b8391fa3ad8f582822cd4b58a251498373f0b9dfb1",
+   "split": "holdout_v1",
+   "store_name": "S.H.H. MOTOR (SUNGAI RENGIT) SDN. BHD.",
+   "date": "2019-01-23",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 20.0,
+   "items": [
+    {
+     "name": "CROCS 300X17 TUBES",
+     "price": 20.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_034": {
+   "file": "X51005200938.jpg",
+   "sha256": "11be171f1a43305f9e0ae9e1548133a08900d250318ae7c4dcd357d831043445",
+   "split": "test_c",
+   "store_name": "PERNIAGAAN ZHENG HUI",
+   "date": "2018-02-12",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 112.45,
+   "items": [
+    {
+     "name": "11\" PROWESS H/DUTY SILICONE GUN G-D2",
+     "price": 15.0
+    },
+    {
+     "name": "X'TRASEAL RTV ACETIC SILICONE SA-107",
+     "price": 21.0
+    },
+    {
+     "name": "CENTRAL PUNCH SET 3PCS - 1/4\",5/32\",1/4\"",
+     "price": 18.0
+    },
+    {
+     "name": "24\" MARKSMAN PIPE WRENCH",
+     "price": 50.0
+    },
+    {
+     "name": "PVC WIRE TAPE 1PC X 7YD",
+     "price": 2.1
+    }
+   ],
+   "note": "Faint scan; total checked against subtotal + GST - rounding."
+  },
+  "receipt_035": {
+   "file": "X51005230605.jpg",
+   "sha256": "3d9e9d374035a6cd743493538531419f49a8d2a0fa971799f174d504b9ee491f",
+   "split": "test_c",
+   "store_name": "PETRON BKT LANJAN SB ALSERKAM ENTERPRISE",
+   "date": "2018-02-01",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 4.9,
+   "items": [
+    {
+     "name": "double ,mint te",
+     "price": 3.0
+    },
+    {
+     "name": "sandwich vanill",
+     "price": 1.9
+    }
+   ],
+   "note": ""
+  },
+  "receipt_037": {
+   "file": "X51005230617.jpg",
+   "sha256": "cf33124b17bc93ad5b5b5480a584a31928af05e38739c283c73a236c4b97b8b8",
+   "split": "test",
+   "store_name": "Gerbang Alaf Restaurants Sdn Bhd",
+   "date": "2018-01-18",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 26.6,
+   "items": [
+    {
+     "name": "ChicMcMuffin",
+     "price": 11.0
+    },
+    {
+     "name": "M Porridge",
+     "price": 5.6
+    },
+    {
+     "name": "BM 2HotCakes",
+     "price": 10.0
+    }
+   ],
+   "note": "Brand: McDonald's. Unpriced sub-line '1 L Coke' omitted."
+  },
+  "receipt_039": {
+   "file": "X51005230648.jpg",
+   "sha256": "7f2d2cd7cfd47948f12e3f711d8d6926724c78cb174dfbf48b9ed6b9fe4d62f0",
+   "split": "test_b",
+   "store_name": "CROSS CHANNEL NETWORK SDN. BHD.",
+   "date": "2018-01-29",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 6.35,
+   "items": [
+    {
+     "name": "SCHNEIDER E15R 13A SWITCH SOCKET OUTLET",
+     "price": 6.36
+    }
+   ],
+   "note": ""
+  },
+  "receipt_041": {
+   "file": "X51005230659.jpg",
+   "sha256": "e94179f6ff628a82ebe67ad7079e972ea4005ac921c94d5af2822313d18e27cc",
+   "split": "test",
+   "store_name": "SWC ENTERPRISE SDN BHD",
+   "date": "2018-01-08",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 8.0,
+   "items": [
+    {
+     "name": "20X30 BEG 1KG91X30) 20X30 1KG",
+     "price": 8.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_043": {
+   "file": "X51005268200.jpg",
+   "sha256": "2552af055d7749bc33fba7e2c8187d234bfafc9d1a345063839c4e6b805596bb",
+   "split": "test",
+   "store_name": "AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD",
+   "date": "2017-06-15",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 15.0,
+   "items": [
+    {
+     "name": "20\" 1.6KG X 500MM BIG STRETCH FILM",
+     "price": 15.0
+    }
+   ],
+   "note": "Item line ends with printed '???'."
+  },
+  "receipt_044": {
+   "file": "X51005268262.jpg",
+   "sha256": "c07bb1228ae7cc72d6510ae76dd1b6f542321d65ba38f99ad151ef64a68cafea",
+   "split": "test",
+   "store_name": "HOME MASTER HARDWARE & ELECTRICAL",
+   "date": "2017-12-22",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 15.9,
+   "items": [
+    {
+     "name": "24MMx7Y M.ONE TAPE",
+     "price": 15.9
+    }
+   ],
+   "note": ""
+  },
+  "receipt_046": {
+   "file": "X51005268400.jpg",
+   "sha256": "eb7a5def675b80ce9161af879f94b9bb161ec1d5d8dafc1c1c236bb6afe3c9f9",
+   "split": "test_c",
+   "store_name": "RESTORAN HASSANBISTRO",
+   "date": "2017-12-28",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 15.0,
+   "items": [
+    {
+     "name": "MAKANAN",
+     "price": 15.0
+    }
+   ],
+   "note": "Date printed month-first."
+  },
+  "receipt_047": {
+   "file": "X51005268408.jpg",
+   "sha256": "5865fb577ccc84b137e8041b302b5af1d1b041aeaf23b362bda1aa61d523b53b",
+   "split": "test_c",
+   "store_name": "99 SPEED MART S/B",
+   "date": "2017-11-20",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 169.8,
+   "items": [
+    {
+     "name": "PEDIASURE COMPLETE S3S",
+     "price": 117.9
+    },
+    {
+     "name": "MILO 2KG",
+     "price": 34.9
+    },
+    {
+     "name": "ZING HEING OAT & WHEAT",
+     "price": 4.1
+    },
+    {
+     "name": "DISNEY DS112 WIDE NECK",
+     "price": 5.89
+    },
+    {
+     "name": "JOHNSONS PH5.5 2IN1 BO",
+     "price": 6.99
+    }
+   ],
+   "note": ""
+  },
+  "receipt_048": {
+   "file": "X51005268472.jpg",
+   "sha256": "096a23d4824ba6f370defe01768be25a28a39d6fd273391b9e045191443e2956",
+   "split": "test",
+   "store_name": "ASIA MART",
+   "date": "2017-12-22",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 32.7,
+   "items": [
+    {
+     "name": "DELICIA CHOCOLATE [50G]",
+     "price": 15.25
+    },
+    {
+     "name": "GARDENIA ORIGINAL CLASSIC JUMBO [600G]",
+     "price": 3.55
+    },
+    {
+     "name": "HU..NS LIME 50G",
+     "price": 1.5
+    },
+    {
+     "name": "DOREMON CATCAT JOY 15G",
+     "price": 1.51
+    },
+    {
+     "name": "DOREMON CATCAT JOY 15G",
+     "price": 1.51
+    },
+    {
+     "name": "MINUTE MAID PULPY [OREN] [350ML]",
+     "price": 2.44
+    },
+    {
+     "name": "MINUTE MAID PULPY [OREN] [350ML]",
+     "price": 2.44
+    },
+    {
+     "name": "TINGE LEMON DRINK 500ML",
+     "price": 1.6
+    },
+    {
+     "name": "100 PLUS [1.5L]",
+     "price": 2.9
+    }
+   ],
+   "note": "Third item name partly hidden by a punch hole (left as '..'); last two names faint."
+  },
+  "receipt_055": {
+   "file": "X51005306399.jpg",
+   "sha256": "f7a0f48fad6c01d504c22a061418b50e4b7a177b7b7e0ddf97fdc757d9f86a31",
+   "split": "test_c",
+   "store_name": "Shell ISNI PETRO TRADING",
+   "date": "2018-03-18",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 86.0,
+   "items": [
+    {
+     "name": "V-Power 97",
+     "price": 86.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_056": {
+   "file": "X51005337867.jpg",
+   "sha256": "8f8fb1d4d775a8e850cf7cf59b3ec6374d125984649d46a0f98518084e34aea0",
+   "split": "test",
+   "store_name": "Old Town Kopitiam Sdn Bhd",
+   "date": "2018-03-22",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 30.25,
+   "items": [
+    {
+     "name": "ST30",
+     "price": 13.87
+    },
+    {
+     "name": "HS4",
+     "price": 12.07
+    }
+   ],
+   "note": "Header brand: OLDTOWN WHITE COFFEE. Unpriced set components omitted. Document is a guest check."
+  },
+  "receipt_057": {
+   "file": "X51005337872.jpg",
+   "sha256": "e0a0000905435b298437f1e46a7ca40ce895ad9209c5489b771c42b9785f9804",
+   "split": "test_b",
+   "store_name": "SYL ROASTED DELIGHTS SDN. BHD.",
+   "date": "2018-03-06",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 54.5,
+   "items": [
+    {
+     "name": "BRAISED PORK RICE WITH PEANUT",
+     "price": 14.0
+    },
+    {
+     "name": "ROAST PORK - SMALL",
+     "price": 12.0
+    },
+    {
+     "name": "SOUR & SPICY MUSTARD",
+     "price": 12.0
+    },
+    {
+     "name": "JASMINE GREEN TEA(HOT)",
+     "price": 4.6
+    },
+    {
+     "name": "ROAST PORK + ROAST CHICKEN RICE",
+     "price": 11.9
+    }
+   ],
+   "note": "Item codes omitted from names. Second item: the word ROAST is partly faded."
+  },
+  "receipt_058": {
+   "file": "X51005337877.jpg",
+   "sha256": "23ce403184c4a9b551c8f3a82e50b6b26437683ca76fda532370fc77ba47e1aa",
+   "split": "test_c",
+   "store_name": "UROKO JAPANESE CUISINE SDN BHD",
+   "date": "2018-03-20",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 53.0,
+   "items": [
+    {
+     "name": "KO NABE INANIWA UDON",
+     "price": 24.0
+    },
+    {
+     "name": "GREEN TEA",
+     "price": 1.0
+    },
+    {
+     "name": "GYOZA 5pcs",
+     "price": 15.0
+    },
+    {
+     "name": "GARLIC CHAHAN",
+     "price": 6.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_059": {
+   "file": "X51005361883.jpg",
+   "sha256": "92b12e2d5cd73a4e7024a53422f5c86ab01bcf0ad826fe15f302626fcc0396b4",
+   "split": "test",
+   "store_name": "TEO HENG STATIONERY & BOOKS",
+   "date": "2018-01-18",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 4.9,
+   "items": [
+    {
+     "name": "JIANYU STELL RULER 30CM THICK",
+     "price": 3.3
+    },
+    {
+     "name": "LAMINATE FILM",
+     "price": 1.3
+    }
+   ],
+   "note": ""
+  },
+  "receipt_061": {
+   "file": "X51005361897.jpg",
+   "sha256": "54c35f4e3b3fe7ef579d1bbc7854351106980986e5537ea267ff4cf640d044e3",
+   "split": "test_b",
+   "store_name": "TEO HENG STATIONERY & BOOKS",
+   "date": "2018-01-17",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 27.55,
+   "items": [
+    {
+     "name": "LION FILE 220*307 LAMINATING FILM",
+     "price": 26.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_063": {
+   "file": "X51005361900.jpg",
+   "sha256": "b83b374733bc1a68a3af659d61c31642145101dab0ca9cd965176d4c48bf8939",
+   "split": "test_c",
+   "store_name": "TEO HENG STATIONERY & BOOKS",
+   "date": "2018-01-23",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 18.0,
+   "items": [
+    {
+     "name": "DOUBLE SIDED TISSUE TAPE 18MM",
+     "price": 6.6
+    },
+    {
+     "name": "G SOFT 6ML QUICK DRY CORRECTION PEN",
+     "price": 10.38
+    }
+   ],
+   "note": ""
+  },
+  "receipt_064": {
+   "file": "X51005361906.jpg",
+   "sha256": "c2a1b967fbf696ad5a06f67a331d251833baac7c56edb5a2f9abe9dbd2703f66",
+   "split": "test_b",
+   "store_name": "TEO HENG STATIONERY & BOOKS",
+   "date": "2018-01-27",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 27.35,
+   "items": [
+    {
+     "name": "DOUBLE SIDE FOAM TAPE 18MM",
+     "price": 3.8
+    },
+    {
+     "name": "CAMIS SQ BOOK 200",
+     "price": 13.0
+    },
+    {
+     "name": "EAGLE F4 200 FOOLSCAP BOOK",
+     "price": 5.2
+    },
+    {
+     "name": "EAGLE F4 120 NUMBERING FOOLSCAP BOOK",
+     "price": 3.8
+    }
+   ],
+   "note": "Stamp overlaps header"
+  },
+  "receipt_065": {
+   "file": "X51005361907.jpg",
+   "sha256": "e3d20334284469788e24697591626605b50fa11c2722ca92e0e849c843fa23e0",
+   "split": "test",
+   "store_name": "TEO HENG STATIONERY & BOOKS",
+   "date": "2018-02-12",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 153.35,
+   "items": [
+    {
+     "name": "IK YELLOW 70GRAMS",
+     "price": 105.66
+    },
+    {
+     "name": "PAPYRUS DARK COLOUR PAPER",
+     "price": 17.45
+    },
+    {
+     "name": "ARTLINE 70",
+     "price": 2.7
+    },
+    {
+     "name": "FASTER CX5N BALL PEN",
+     "price": 0.85
+    },
+    {
+     "name": "CBE HANDYCUTTER",
+     "price": 1.7
+    },
+    {
+     "name": "CBE A4 SIZE 20 POCKETS REFILLABLE NEW CLEAR HOLDER",
+     "price": 8.4
+    },
+    {
+     "name": "EAGLE F4 120 NUMBERING FOOLSCAP BOOK",
+     "price": 7.92
+    }
+   ],
+   "note": ""
+  },
+  "receipt_068": {
+   "file": "X51005361923.jpg",
+   "sha256": "2c542281c56598c0210556d61c18c8df33e31f71bcc96a28d0a56a3a18121b4b",
+   "split": "dev",
+   "store_name": "SWC ENTERPRISE SDN BHD",
+   "date": "2018-01-02",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 4.2,
+   "items": [
+    {
+     "name": "5X8 500G (1X60)",
+     "price": 4.2
+    }
+   ],
+   "note": ""
+  },
+  "receipt_069": {
+   "file": "X51005361946.jpg",
+   "sha256": "c5d7271ea478624ed5b63b45b620799532637934dc72590d29b79ca78845f625",
+   "split": "test",
+   "store_name": "MR. D.I.Y. (M) SDN BHD",
+   "date": "2018-03-14",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 37.1,
+   "items": [
+    {
+     "name": "SOURING PAD 1018-4 4S",
+     "price": 11.2
+    },
+    {
+     "name": "SCISSOR G/FISH",
+     "price": 3.0
+    },
+    {
+     "name": "TRAILING SKT 5GN+SP 3X1.25MM CABLE 2",
+     "price": 22.9
+    }
+   ],
+   "note": ""
+  },
+  "receipt_070": {
+   "file": "X51005361950.jpg",
+   "sha256": "a6e05e63aa6ac39241c1c30078ee2fda338a9317de87dce17ade94364c3c2aa7",
+   "split": "test",
+   "store_name": "99 SPEED MART S/B",
+   "date": "2018-01-24",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 2.5,
+   "items": [
+    {
+     "name": "GARBAGE BAG (BLUE) 74C",
+     "price": 1.25
+    },
+    {
+     "name": "GARBAGE BAG (GREEN) 74",
+     "price": 1.25
+    }
+   ],
+   "note": ""
+  },
+  "receipt_071": {
+   "file": "X51005365179.jpg",
+   "sha256": "e6d34b6fc53e0f7e92a4dcea32ca7ebe071ab92b80c3c47bc847aff133e9b307",
+   "split": "test",
+   "store_name": "C W KHOO HARDWARE SDN BHD",
+   "date": "2018-03-01",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 21.2,
+   "items": [
+    {
+     "name": "AIR ADAPTOR @ 1",
+     "price": 20.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_072": {
+   "file": "X51005365187.jpg",
+   "sha256": "8aef3c14a8ea21ef16ed5b57c5126c808dd39b87811c2055c2e7e89a7c16d3e9",
+   "split": "test",
+   "store_name": "F&P PHARMACY",
+   "date": "2018-03-02",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 31.9,
+   "items": [
+    {
+     "name": "HOMECARE GASCOAL 50MG",
+     "price": 6.0
+    },
+    {
+     "name": "P.P NAPROXEN NA 275 MG",
+     "price": 6.0
+    },
+    {
+     "name": "YELLOW LOTION 30 ML",
+     "price": 4.3
+    },
+    {
+     "name": "PANADOL SOLUBLE TABLET",
+     "price": 3.8
+    },
+    {
+     "name": "PMS GAUZE BANDAGE 5CM X 4M",
+     "price": 6.5
+    },
+    {
+     "name": "DETTOL 50 ML",
+     "price": 5.3
+    }
+   ],
+   "note": ""
+  },
+  "receipt_073": {
+   "file": "X51005433492.jpg",
+   "sha256": "42b51a97846a2ab591d4739574a4c0721e24b52c070f42564ded1ddf4d86c8db",
+   "split": "dev",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-05",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "4 Vege",
+     "price": 5.5
+    },
+    {
+     "name": "Pork",
+     "price": 2.7
+    }
+   ],
+   "note": "Amounts printed with '$'; currency MYR inferred from Malaysian address/GST."
+  },
+  "receipt_074": {
+   "file": "X51005433494.jpg",
+   "sha256": "e921f4bca358d8085f5177b5e32ea3bd12b01b1f38a2cbd640f7850ed2abb879",
+   "split": "test_b",
+   "store_name": "AEON CO. (M) BHD",
+   "date": "2018-03-06",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 75.0,
+   "items": [
+    {
+     "name": "AMBROSIAL GREEK",
+     "price": 75.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_075": {
+   "file": "X51005433514.jpg",
+   "sha256": "913b015e5926d9b1dbce40c7650b26fcc35ed94687e083f6ee7f4460c83e56b3",
+   "split": "dev",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-03",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "1 Meat + 3 Vege",
+     "price": 7.1
+    },
+    {
+     "name": "Vegetable",
+     "price": 1.1
+    }
+   ],
+   "note": "Amounts printed with '$'; currency MYR inferred from Malaysian address/GST."
+  },
+  "receipt_076": {
+   "file": "X51005433518.jpg",
+   "sha256": "ba56e3ba4244daaa8296fa665fd7b4b69583523ec4e0fe5126219ff56ef5f42d",
+   "split": "dev",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-07",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "1 Meat + 3 Vege",
+     "price": 7.1
+    },
+    {
+     "name": "Vegetable",
+     "price": 1.1
+    }
+   ],
+   "note": "Amounts printed with '$'; currency MYR inferred from Malaysian address/GST."
+  },
+  "receipt_077": {
+   "file": "X51005433522.jpg",
+   "sha256": "ec76b30742546f62b1596b42f9959c99d343c43e41415de94081e56f13ab9374",
+   "split": "dev",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-10",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "1 Meat + 3 Vege",
+     "price": 7.1
+    },
+    {
+     "name": "Vegetable",
+     "price": 1.1
+    }
+   ],
+   "note": "Amounts printed with '$'; currency MYR inferred from Malaysian address/GST."
+  },
+  "receipt_078": {
+   "file": "X51005433533.jpg",
+   "sha256": "81a3090b7910f2ea43ed884f733675f83a82e8b2e6cb9b83b13f1edcaf960ad0",
+   "split": "test_b",
+   "store_name": "PERNIAGAAN ZHENG HUI",
+   "date": "2018-03-09",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 332.3,
+   "items": [
+    {
+     "name": "14\" TRU-CUT CUTTING DISC (1 PC)",
+     "price": 170.0
+    },
+    {
+     "name": "KOBELCO G-12#(2.6MM) WELDING",
+     "price": 35.0
+    },
+    {
+     "name": "CS 3\" (750) PAINT BRUSH",
+     "price": 15.0
+    },
+    {
+     "name": "CS 2\" (750) PAINT BRUSH",
+     "price": 11.0
+    },
+    {
+     "name": "CS 1-1/2\" (750) PAINT BRUSH",
+     "price": 3.5
+    },
+    {
+     "name": "2\" LAMBWOOL YANDA ROLLER REFIL - 20 PCS",
+     "price": 25.0
+    },
+    {
+     "name": "DIAMOND COTTON GLOVE B104",
+     "price": 6.0
+    },
+    {
+     "name": "10# WELDING GLASS (BLACK) 1PCS",
+     "price": 5.0
+    },
+    {
+     "name": "WELDING GLASS (CLEAR) 1 PC",
+     "price": 3.0
+    },
+    {
+     "name": "AEC BROOM NO.5110# C/W IRON HANDLE",
+     "price": 16.0
+    },
+    {
+     "name": "S/STEEL DUST PAN L C/W HANDLE 23 X 28 X",
+     "price": 24.0
+    }
+   ],
+   "note": "SR: prefixes omitted. Second line of the welding item name is cut off."
+  },
+  "receipt_079": {
+   "file": "X51005433538.jpg",
+   "sha256": "ba8af002bcc35b4250531ba50454e104eb7cb3b285d041a51486438a30d64fbe",
+   "split": "holdout_v1",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-12",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "1 Meat + 3 Vege",
+     "price": 7.1
+    },
+    {
+     "name": "Vegetable",
+     "price": 1.1
+    }
+   ],
+   "note": "Receipt prints '$' though Malaysian."
+  },
+  "receipt_080": {
+   "file": "X51005433541.jpg",
+   "sha256": "ef07a026ffda2e4a25886e1d2deac70def9bd605a6f31d3839c79e6d232d3c28",
+   "split": "holdout_v1",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-14",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "4 Vege",
+     "price": 5.5
+    },
+    {
+     "name": "Pork",
+     "price": 2.7
+    }
+   ],
+   "note": "Receipt prints '$' though Malaysian."
+  },
+  "receipt_081": {
+   "file": "X51005433543.jpg",
+   "sha256": "323ba9805df1655f5742cd49d3db09342270e07ceded5f1730d5ad64683e5acf",
+   "split": "holdout_v1",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-13",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "1 Meat + 3 Vege",
+     "price": 7.1
+    },
+    {
+     "name": "Vegetable",
+     "price": 1.1
+    }
+   ],
+   "note": "Receipt prints '$' though Malaysian."
+  },
+  "receipt_082": {
+   "file": "X51005433548.jpg",
+   "sha256": "04d2d455b33fff097d2ea4ec595616ad622ebaab414a9a7b18a4c244cffb8616",
+   "split": "test_c",
+   "store_name": "PASAR MINI JIN SENG",
+   "date": "2018-03-03",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 33.8,
+   "items": [
+    {
+     "name": "VEGETABLES",
+     "price": 16.0
+    },
+    {
+     "name": "TELUR / TELUR MASIN",
+     "price": 2.4
+    },
+    {
+     "name": "VEGETABLES",
+     "price": 1.8
+    },
+    {
+     "name": "GL STEWED PORK 256G",
+     "price": 6.8
+    },
+    {
+     "name": "BOTAN IKAN SARDIN 425G",
+     "price": 6.8
+    }
+   ],
+   "note": ""
+  },
+  "receipt_083": {
+   "file": "X51005433552.jpg",
+   "sha256": "1c740bd37d2a9463ad8de91803c9499e09ea2008898135ca4333e5b09bddf5e5",
+   "split": "test_b",
+   "store_name": "WARAKUYA PERMAS CITY SDN BHD",
+   "date": "2018-03-10",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 57.8,
+   "items": [
+    {
+     "name": "SABA SHIO YAKI SET",
+     "price": 53.7
+    },
+    {
+     "name": "SALMON SHIO SET",
+     "price": 21.9
+    },
+    {
+     "name": "ICED GREEN TEA",
+     "price": 4.0
+    }
+   ],
+   "note": "Discount 30.00, service charge and GST applied after items"
+  },
+  "receipt_085": {
+   "file": "X51005433556.jpg",
+   "sha256": "4dcd77e390ff90bf9992f5ca4fce6c9a40172b2ddcdef1e61bb1bd5f4eb18a44",
+   "split": "test_c",
+   "store_name": "YHM Aeon Tebrau City",
+   "date": "2018-03-11",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 49.7,
+   "items": [
+    {
+     "name": "Green Tea",
+     "price": 1.5
+    },
+    {
+     "name": "Yakiniku Bowl R",
+     "price": 12.8
+    },
+    {
+     "name": "Negi Tama Beef Bowl R",
+     "price": 31.6
+    },
+    {
+     "name": "Miso/Wakame+Green Tea",
+     "price": 3.8
+    },
+    {
+     "name": "Miso Soup",
+     "price": 0.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_086": {
+   "file": "X51005441398.jpg",
+   "sha256": "3fd90b4bccd4be82fca82137106a3d0c42604d939d5b5bd351776024b5194202",
+   "split": "test_c",
+   "store_name": "BREWERY TAP",
+   "date": "2018-03-30",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 189.75,
+   "items": [
+    {
+     "name": "Tiger 2 Bucket - HH",
+     "price": 95.0
+    },
+    {
+     "name": "Chicken wings",
+     "price": 22.0
+    },
+    {
+     "name": "French Fries",
+     "price": 12.0
+    },
+    {
+     "name": "Tiger Bucket- HH",
+     "price": 50.0
+    }
+   ],
+   "note": "Guest check, not a payment receipt."
+  },
+  "receipt_087": {
+   "file": "X51005441401.jpg",
+   "sha256": "dba91fc818954c3340c2ed83a22708854ed386d6ebd927be082ff3c730aee8f1",
+   "split": "test_b",
+   "store_name": "THREE STOOGES BISTRO & CAFE",
+   "date": "2018-03-12",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 343.95,
+   "items": [
+    {
+     "name": "HH GUINESS 12 GLASSES",
+     "price": 150.0
+    },
+    {
+     "name": "HH TIGER 12 GLASSES",
+     "price": 145.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_088": {
+   "file": "X51005441402.jpg",
+   "sha256": "7b2c7c65a8f8fd07f07d42123390c4e872d9b9807a527e0a2706e85b3cf7ecf5",
+   "split": "test",
+   "store_name": "THREE STOOGES BISTRO & CAFE",
+   "date": "2018-03-03",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 174.9,
+   "items": [
+    {
+     "name": "HH GUINESS 12 GLASSES",
+     "price": 150.0
+    }
+   ],
+   "note": "Item price partly faded; confirmed by subtotal."
+  },
+  "receipt_089": {
+   "file": "X51005441407.jpg",
+   "sha256": "39edcda02069bde170f8b72072a91accc41749e5793b10ef422ffa64d49981f4",
+   "split": "test_c",
+   "store_name": "Geoventure Taste Of The World Sdn Bhd",
+   "date": "2018-03-05",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 64.15,
+   "items": [
+    {
+     "name": "Tiger Bucket",
+     "price": 58.3
+    }
+   ],
+   "note": "Item amount includes GST; service charge not listed as item."
+  },
+  "receipt_091": {
+   "file": "X51005442322.jpg",
+   "sha256": "40b523d3eccdbbb3ffb804d6546a9ddeabca68cad115432dc1bef3d3bf6a8ff4",
+   "split": "test_b",
+   "store_name": "GRAND COMPANIONS SDN BHD",
+   "date": "2018-03-03",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 269.4,
+   "items": [
+    {
+     "name": "NY STRIP",
+     "price": 67.67
+    },
+    {
+     "name": "NY STRIP",
+     "price": 67.67
+    },
+    {
+     "name": "NY STRIP",
+     "price": 67.67
+    },
+    {
+     "name": "ICE LATTE",
+     "price": 9.35
+    },
+    {
+     "name": "7UP",
+     "price": 9.35
+    },
+    {
+     "name": "PEPSI",
+     "price": 9.35
+    }
+   ],
+   "note": "Header also shows brand TONY ROMA'S (AEON TEBRAU CITY). Modifier lines omitted."
+  },
+  "receipt_093": {
+   "file": "X51005442333.jpg",
+   "sha256": "b252729e20f480186d6c0a1e1a7bc2ee69df523ffedb19efb444b341c52a3f31",
+   "split": "test_b",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-27",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 6.9,
+   "items": [
+    {
+     "name": "Fried Noodle (S)",
+     "price": 2.0
+    },
+    {
+     "name": "Pork",
+     "price": 2.7
+    },
+    {
+     "name": "Vegetable",
+     "price": 2.2
+    }
+   ],
+   "note": "Printed with $ sign; Malaysian receipt. Footer shows outlet BAR WANG RICE."
+  },
+  "receipt_094": {
+   "file": "X51005442334.jpg",
+   "sha256": "e326cad8dac761751e10b6b596cb308213a5f5b3571f447c771e44c2cb47c341",
+   "split": "test_c",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-26",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "1 Meat + 3 Vege",
+     "price": 7.1
+    },
+    {
+     "name": "Vegetable",
+     "price": 1.1
+    }
+   ],
+   "note": "Currency printed with $ sign; Malaysian merchant, so MYR."
+  },
+  "receipt_095": {
+   "file": "X51005442338.jpg",
+   "sha256": "df5059e40d0915f244e5264f2caf9e5106f75814b9fd1394645f98bc4b1ae379",
+   "split": "test",
+   "store_name": "PASAR MINI JIN SENG",
+   "date": "2018-03-18",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 28.6,
+   "items": [
+    {
+     "name": "VEGETABLES",
+     "price": 2.2
+    },
+    {
+     "name": "LTK OMEGA PLUS 10S",
+     "price": 5.7
+    },
+    {
+     "name": "VEGETABLES",
+     "price": 1.0
+    },
+    {
+     "name": "VEGETABLES",
+     "price": 2.0
+    },
+    {
+     "name": "VEGETABLES",
+     "price": 8.0
+    },
+    {
+     "name": "SEAFOOD",
+     "price": 8.5
+    },
+    {
+     "name": "FISH BALL / CAKE",
+     "price": 1.2
+    }
+   ],
+   "note": ""
+  },
+  "receipt_097": {
+   "file": "X51005442343.jpg",
+   "sha256": "404e8c9609a1bff4b13c6a4b836d14d638025aa5c2b9dcd1f4d063e86487358e",
+   "split": "test_b",
+   "store_name": "YONG TAT HARDWARE TRADING",
+   "date": "2018-03-13",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 72.0,
+   "items": [
+    {
+     "name": "0.8MM X 50\" X 50\" AR RED GASKET",
+     "price": 72.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_098": {
+   "file": "X51005442344.jpg",
+   "sha256": "6dccc6acd2697a85f14d9ef06c24b7b30faee2ccf5250bff313dc833bbb467e5",
+   "split": "test",
+   "store_name": "YONG TAT HARDWARE TRADING",
+   "date": "2018-03-13",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 100.9,
+   "items": [
+    {
+     "name": "10\" WING COMPASS",
+     "price": 50.88
+    },
+    {
+     "name": "1/8\"-3/4\" 12PCS HOLLOW PUNCH SET",
+     "price": 50.0
+    }
+   ],
+   "note": "handwritten annotations ignored"
+  },
+  "receipt_099": {
+   "file": "X51005442346.jpg",
+   "sha256": "85389cfd2e453271245b9902216f94a0cc9b076890822ab6808645684b283186",
+   "split": "test_c",
+   "store_name": "PERNIAGAAN ZHENG HUI",
+   "date": "2018-03-15",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.0,
+   "items": [
+    {
+     "name": "CAR PARKING COUPON",
+     "price": 7.55
+    }
+   ],
+   "note": "Faint print: 5 and 6 look similar; day read as 15; price consistent with 8.00 minus GST 0.45."
+  },
+  "receipt_100": {
+   "file": "X51005442361.jpg",
+   "sha256": "7f29fb7b6198058a304c9e1699775de42ce6cee2ac3e63cf4a25d972cd240e28",
+   "split": "test_c",
+   "store_name": "Morganfield's",
+   "date": "2018-03-23",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 593.1,
+   "items": [
+    {
+     "name": "Ribs Platter",
+     "price": 259.9
+    },
+    {
+     "name": "Naughty Spare Rib - Full Slab",
+     "price": 106.9
+    },
+    {
+     "name": "Apple - 350ml",
+     "price": 13.9
+    },
+    {
+     "name": "Sour Apple Mojito",
+     "price": 18.9
+    },
+    {
+     "name": "Berry Easy",
+     "price": 18.9
+    },
+    {
+     "name": "Aust Rib-eye Steak",
+     "price": 74.9
+    },
+    {
+     "name": "Fruity Garden Salad",
+     "price": 21.9
+    },
+    {
+     "name": "HH Asahi 1+1/2",
+     "price": 77.8
+    }
+   ],
+   "note": "Guest check. Legal entity printed: Timeless Kitchenette Sdn Bhd."
+  },
+  "receipt_104": {
+   "file": "X51005442378.jpg",
+   "sha256": "e27348fdc86de0480e29c7cd7bc764ef64c6f1cea34375b9de9659a6e21186f1",
+   "split": "test_c",
+   "store_name": "MYNEWS RETAIL SB",
+   "date": "2018-03-23",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 10.0,
+   "items": [
+    {
+     "name": "JALAN JALAN",
+     "price": 10.0
+    }
+   ],
+   "note": "Header also shows myNEWS.com and 'FKA BISON STORES SB'. Handwritten word next to item ignored."
+  },
+  "receipt_105": {
+   "file": "X51005442379.jpg",
+   "sha256": "3362e4cea79e2878ce0d64d1df689fb074784a2b8326907b202933d402090848",
+   "split": "test_c",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-24",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 9.2,
+   "items": [
+    {
+     "name": "2 Meat + 2 Vege",
+     "price": 8.7
+    },
+    {
+     "name": "Add Vegetable",
+     "price": 0.5
+    }
+   ],
+   "note": "Currency printed with $ sign; Malaysian merchant, so MYR."
+  },
+  "receipt_107": {
+   "file": "X51005442383.jpg",
+   "sha256": "45b449b649173843dc35ab3dfc6edfb87f8c1d28c45a31c80a10628ec5794cf0",
+   "split": "test",
+   "store_name": "CARREFOUR RESTAURANT",
+   "date": "2018-03-20",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 13.8,
+   "items": [
+    {
+     "name": "干炒海鲜河粉",
+     "price": 10.0
+    },
+    {
+     "name": "豆奶仙草",
+     "price": 3.0
+    }
+   ],
+   "note": "last digit of year partly clipped at right edge"
+  },
+  "receipt_108": {
+   "file": "X51005442384.jpg",
+   "sha256": "57c8515cf773f0816ae34cccd3a83ab8f7bc78183c1baccf91b521444013a7f1",
+   "split": "test_c",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-19",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "Chicken",
+     "price": 2.7
+    },
+    {
+     "name": "4 Vege",
+     "price": 5.5
+    }
+   ],
+   "note": "Currency printed with $ sign; Malaysian merchant, so MYR."
+  },
+  "receipt_109": {
+   "file": "X51005442386.jpg",
+   "sha256": "e79e090bcb8f3e627f46150fdf016e66582c39989c5cfb16252f15b1c26ebcf8",
+   "split": "test_c",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-21",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.7,
+   "items": [
+    {
+     "name": "Yong Tau Foo (S)",
+     "price": 1.6
+    },
+    {
+     "name": "1 Meat + 3 Vege",
+     "price": 7.1
+    }
+   ],
+   "note": "Currency printed with $ sign; Malaysian merchant, so MYR."
+  },
+  "receipt_110": {
+   "file": "X51005442388.jpg",
+   "sha256": "7a5c1bb2c33885d7aa9a4b3bea6481270705602459e65f12e63d432fa9ff40be",
+   "split": "test",
+   "store_name": "CONTENTO",
+   "date": "2018-03-20",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 21.6,
+   "items": [
+    {
+     "name": "Bubble M T",
+     "price": 11.8
+    },
+    {
+     "name": "Yam M T",
+     "price": 4.9
+    },
+    {
+     "name": "ADD ON",
+     "price": 1.0
+    },
+    {
+     "name": "W.Cho",
+     "price": 3.9
+    }
+   ],
+   "note": "item names printed below their price line; handwritten annotations ignored"
+  },
+  "receipt_111": {
+   "file": "X51005442392.jpg",
+   "sha256": "9151a50b0b899941b4eda1c204cce615edd0f231c97b23734d03827d8034ff66",
+   "split": "test_c",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-29",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 7.1,
+   "items": [
+    {
+     "name": "1 Meat + 3 Vege",
+     "price": 7.1
+    }
+   ],
+   "note": "Currency printed with $ sign; Malaysian merchant, so MYR."
+  },
+  "receipt_112": {
+   "file": "X51005442394.jpg",
+   "sha256": "95f76603cd46f7c549d78af0e1b923343f26f97e317c4d1a9a82f10adcc47a2c",
+   "split": "test_c",
+   "store_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+   "date": "2018-03-30",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "1 Meat + 3 Vege",
+     "price": 7.1
+    },
+    {
+     "name": "Vegetable",
+     "price": 1.1
+    }
+   ],
+   "note": "Currency printed with $ sign; Malaysian merchant, so MYR."
+  },
+  "receipt_113": {
+   "file": "X51005442397.jpg",
+   "sha256": "7fdb0a4d941f4a761cb9832313fa728395433606d15381a8f89c6629a9e31bbf",
+   "split": "test_c",
+   "store_name": "Triple Six Point Enterprise 666",
+   "date": "2018-03-25",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 7.6,
+   "items": [
+    {
+     "name": "Hey Song Camellia green tea 580ml",
+     "price": 7.6
+    }
+   ],
+   "note": "Line total is after the 1.00 discount."
+  },
+  "receipt_114": {
+   "file": "X51005444033.jpg",
+   "sha256": "c0e961e8a14c71f602b6dce79a287250f5ccc896eccd403eadb7bd6214f6578a",
+   "split": "test",
+   "store_name": "BENS INDEPENDENT GROCER SDN. BHD",
+   "date": "2018-03-12",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 77.2,
+   "items": [
+    {
+     "name": "Dole Pineapple Pcs",
+     "price": 23.7
+    },
+    {
+     "name": "Evian Mineral Water 6x1.25L",
+     "price": 53.5
+    }
+   ],
+   "note": ""
+  },
+  "receipt_117": {
+   "file": "X51005444041.jpg",
+   "sha256": "2a2f7d3a5ffb47cf2c04edbcc39f37529442e5086fe61eace984d2d0eb9d1f12",
+   "split": "test_c",
+   "store_name": "BENS INDEPENDENT GROCER SDN. BHD",
+   "date": "2018-03-08",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 81.0,
+   "items": [
+    {
+     "name": "Dole Pineapple Pcs",
+     "price": 23.7
+    },
+    {
+     "name": "Farmhouse Fresh Milk Twin Pack 2x1L",
+     "price": 19.9
+    },
+    {
+     "name": "Fresh Cut Honey kfruit Peeled 400g",
+     "price": 26.7
+    },
+    {
+     "name": "Nestle Bliss Yog Drink Strawberry 700g",
+     "price": 5.8
+    },
+    {
+     "name": "Vitagen Assorted 5x125ml",
+     "price": 4.9
+    }
+   ],
+   "note": "Part of third item name is erased."
+  },
+  "receipt_118": {
+   "file": "X51005444044.jpg",
+   "sha256": "7f3ac2fc812e33fb1baeeddace02601613321364a168515f2bb8cf768796dc96",
+   "split": "test",
+   "store_name": "99 SPEED MART S/B",
+   "date": "2018-03-10",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 5.35,
+   "items": [
+    {
+     "name": "SUNQUICK OREN 330ML",
+     "price": 5.35
+    }
+   ],
+   "note": ""
+  },
+  "receipt_119": {
+   "file": "X51005444045.jpg",
+   "sha256": "d38e2ec5bc8c2a1bc0df0ab5b7e6e1698aa10f28835a97610945b33e276c8d82",
+   "split": "test",
+   "store_name": "99 SPEED MART S/B",
+   "date": "2018-03-19",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 11.4,
+   "items": [
+    {
+     "name": "SUNQUICK OREN 840ML",
+     "price": 11.4
+    }
+   ],
+   "note": ""
+  },
+  "receipt_121": {
+   "file": "X51005447832.jpg",
+   "sha256": "feec3cd6dd08f5e7c377a622593988a61e671e6e09064dae9e3f7e079c217a07",
+   "split": "test_c",
+   "store_name": "PETRODELI ENTERPRISE",
+   "date": "2018-02-26",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 85.54,
+   "items": [
+    {
+     "name": "FuelSave 95",
+     "price": 85.54
+    }
+   ],
+   "note": ""
+  },
+  "receipt_124": {
+   "file": "X51005447840.jpg",
+   "sha256": "a6911192e8055231f5140ecd92741a47c71088c002ddcc1f1389996a2e37124c",
+   "split": "test",
+   "store_name": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "2018-03-14",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 8.2,
+   "items": [
+    {
+     "name": "WALL'S TOPTEN CHOCOLATE 73ML",
+     "price": 1.6
+    },
+    {
+     "name": "WALL'S TOPTEN CHOCOLATE 73ML",
+     "price": 1.6
+    },
+    {
+     "name": "MAGNUM ALMOND 90ML",
+     "price": 4.5
+    },
+    {
+     "name": "Cloud 9 plus 22g",
+     "price": 0.5
+    }
+   ],
+   "note": ""
+  },
+  "receipt_125": {
+   "file": "X51005447841.jpg",
+   "sha256": "6781925a504c8690c12267adf2ccba49c53bf5395aa6fef5546a578962e367af",
+   "split": "test",
+   "store_name": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "2018-03-09",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 10.4,
+   "items": [
+    {
+     "name": "A&M SARSAP 330ML",
+     "price": 1.2
+    },
+    {
+     "name": "100PLUS REGULAR 500ML",
+     "price": 1.9
+    },
+    {
+     "name": "Loacker wafer milk 45g",
+     "price": 2.7
+    },
+    {
+     "name": "fishermans.f s/free lemon 25g",
+     "price": 4.6
+    }
+   ],
+   "note": ""
+  },
+  "receipt_126": {
+   "file": "X51005447842.jpg",
+   "sha256": "5599437a296b736c203c9b44f0739ffd5fffdf1fdedccd0f2fbd54ac9c134b4f",
+   "split": "test_b",
+   "store_name": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "2018-03-14",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 0.9,
+   "items": [
+    {
+     "name": "GB CR-CORN",
+     "price": 0.9
+    }
+   ],
+   "note": ""
+  },
+  "receipt_127": {
+   "file": "X51005447844.jpg",
+   "sha256": "19a416dbbd94cec7d322e27bc939e2bb72b49497c6cab1e3b047983f9a5faa4e",
+   "split": "test",
+   "store_name": "RESTAURANT JIAWEI",
+   "date": "2018-02-23",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 110.0,
+   "items": null,
+   "note": "right edge cropped: several line amounts cut off or invisible, so items left null; header also prints JIAWEI HOUSE"
+  },
+  "receipt_128": {
+   "file": "X51005447848.jpg",
+   "sha256": "641053b399f7ef09b0dedf9f0458a64c360849d64a4875e0c07d5b18f80a52b5",
+   "split": "test_b",
+   "store_name": "LIAN CHI PU TIAN VEGETARIAN RESTAURANT SDN BHD",
+   "date": "2018-01-06",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 53.55,
+   "items": null,
+   "note": "Items null: the name of one item (code 517) is blank/faded. Line prices are otherwise legible."
+  },
+  "receipt_129": {
+   "file": "X51005447850.jpg",
+   "sha256": "402c29c5a71c853f4f337bc39c06f6fce10a7e08af5a7d668e7f3dbc50118aca",
+   "split": "test",
+   "store_name": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "2018-03-04",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 3.2,
+   "items": [
+    {
+     "name": "POKKA COFFEE VANILLA MILK COFFEE",
+     "price": 3.2
+    }
+   ],
+   "note": "item name may be clipped at right edge"
+  },
+  "receipt_130": {
+   "file": "X51005447851.jpg",
+   "sha256": "65d5dcc508776cfc0e389c6536fffe67d1da3ff0cd8c0f577921038548aec346",
+   "split": "test_b",
+   "store_name": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "2018-01-30",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 1.7,
+   "items": [
+    {
+     "name": "REVIVE 500ML",
+     "price": 1.7
+    }
+   ],
+   "note": ""
+  },
+  "receipt_132": {
+   "file": "X51005447853.jpg",
+   "sha256": "0c9d2cdf3e7f500e418d84b4bbeaa04069d76766faa1e60c236a5aaa2410f237",
+   "split": "test",
+   "store_name": "99 SPEED MART S/B",
+   "date": "2018-02-05",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 141.5,
+   "items": [
+    {
+     "name": "YONGCHUN LOKAM MNDRN S",
+     "price": 62.5
+    },
+    {
+     "name": "YONGCHUN LOKAM MNDRN M",
+     "price": 79.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_133": {
+   "file": "X51005447859.jpg",
+   "sha256": "c882b99c97ff1ec47b555618177251c680f957d9e7c2d87214b26bf0453b3d83",
+   "split": "test_b",
+   "store_name": "PASARAYA BORONG PINTAR SDN BHD",
+   "date": "2018-02-14",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 1.45,
+   "items": [
+    {
+     "name": "100PLUS LIME 325ML",
+     "price": 1.45
+    }
+   ],
+   "note": ""
+  },
+  "receipt_134": {
+   "file": "X51005447860.jpg",
+   "sha256": "21dfd16bfc3c7dd1da5c1432fe23dfd6bb07d56db092c913d8963b38b3295b76",
+   "split": "test_c",
+   "store_name": "AEON CO. (M) BHD",
+   "date": "2018-02-19",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 17.7,
+   "items": [
+    {
+     "name": "SAKUMASHIKIDROP",
+     "price": 5.9
+    },
+    {
+     "name": "BINDER CLIP -BL",
+     "price": 5.9
+    },
+    {
+     "name": "150YEN CAR NECK",
+     "price": 5.9
+    }
+   ],
+   "note": "Footer shows DAISO SUNWAY VELOCITY."
+  },
+  "receipt_135": {
+   "file": "X51005447861.jpg",
+   "sha256": "f9b9d54f0983bbc45b12a2cf494b8b93580c83c6b702731783f828305847379a",
+   "split": "test",
+   "store_name": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "2018-03-01",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 49.4,
+   "items": [
+    {
+     "name": "TOMBOW C/Tape CX5N",
+     "price": 19.78
+    },
+    {
+     "name": "L11 X-VENTURE UNEXPLA[BK]",
+     "price": 12.0
+    },
+    {
+     "name": "PU EXPANDING FILE-TS",
+     "price": 20.9
+    }
+   ],
+   "note": "prices are before member discounts, which are on separate lines"
+  },
+  "receipt_136": {
+   "file": "X51005453729.jpg",
+   "sha256": "472f3f2e8be49ce33edee8a09d44932426fc2cfcd2fa4b50d2dd078b40a0454f",
+   "split": "test",
+   "store_name": "LIAN HING STATIONERY SDN BHD",
+   "date": "2018-03-27",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 79.5,
+   "items": [
+    {
+     "name": "Durafile H399 (110 x 95mm) Name Badge (H)",
+     "price": 58.3
+    },
+    {
+     "name": "809 Metal Name Badge Clip - 100's",
+     "price": 21.2
+    }
+   ],
+   "note": "typed number at top is an annotation"
+  },
+  "receipt_137": {
+   "file": "X51005453801.jpg",
+   "sha256": "1613ee46467b109043805e79d821d9a7ecdbc6a3d53ffa954d308018ed43faec",
+   "split": "test",
+   "store_name": "GL HANDICRAFT & TAILORING",
+   "date": "2018-03-20",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 102.0,
+   "items": [
+    {
+     "name": "SAFETY PINS BUTTERFLY - S",
+     "price": 102.0
+    }
+   ],
+   "note": "faint print; typed number at top is an annotation"
+  },
+  "receipt_138": {
+   "file": "X51005453802.jpg",
+   "sha256": "25da7080734abf41cb17d4cf97ac3966b9f7c5591e54e9e344726547a7545f54",
+   "split": "test_b",
+   "store_name": "LIAN HING STATIONERY SDN BHD",
+   "date": "2018-03-30",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 159.0,
+   "items": [
+    {
+     "name": "Durafile H399 (110 x 95mm) Name Badge (H)",
+     "price": 116.6
+    },
+    {
+     "name": "809 Metal Name Badge Clip - 100's",
+     "price": 42.4
+    }
+   ],
+   "note": ""
+  },
+  "receipt_139": {
+   "file": "X51005453804.jpg",
+   "sha256": "9758674ab336ba9a8d18c098c1d209fd857004883943f75381a4af12cec7a7a7",
+   "split": "test_b",
+   "store_name": "LIAN HING STATIONERY SDN BHD",
+   "date": "2018-03-27",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 12.0,
+   "items": [
+    {
+     "name": "F/Castell 187057-75 Tack-It 75g- White (new)",
+     "price": 12.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_140": {
+   "file": "X51005568827.jpg",
+   "sha256": "bc0f5b49ae3fbfbbd2c5530d66eb5ee55ee0c16814271633e409a48d1d5e9c40",
+   "split": "test",
+   "store_name": "Banh Mi Cafe Sdn Bhd",
+   "date": "2017-10-29",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 23.25,
+   "items": [
+    {
+     "name": "SUONG NON RAM CHUA",
+     "price": 9.9
+    },
+    {
+     "name": "Tau Hu Don Thit Chi",
+     "price": 9.9
+    },
+    {
+     "name": "TRA DA",
+     "price": 1.5
+    }
+   ],
+   "note": "each item also has an English translation line"
+  },
+  "receipt_142": {
+   "file": "X51005568855.jpg",
+   "sha256": "e27a195b3620ab787c9c959e99fc72fbd6f328e10e92fe06c2bfb37a12522bbd",
+   "split": "test",
+   "store_name": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "2017-12-23",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 140.65,
+   "items": [
+    {
+     "name": "Shoe White SW1101*2S",
+     "price": 4.29
+    },
+    {
+     "name": "MR C.TAPE REF WH624R-",
+     "price": 31.99
+    },
+    {
+     "name": "KIT KAT 2F (PM) 17G",
+     "price": 1.35
+    },
+    {
+     "name": "FC GRIP BP0.5 BLK PK",
+     "price": 4.2
+    },
+    {
+     "name": "FC GRIP BP0.5 BLU PK",
+     "price": 4.2
+    },
+    {
+     "name": "3M GlueStick 7gm 4's",
+     "price": 10.59
+    },
+    {
+     "name": "PU F/C B/L A4 450's",
+     "price": 16.99
+    },
+    {
+     "name": "PLUS stapler set 010E",
+     "price": 8.89
+    },
+    {
+     "name": "FC EXM.ERS 4S 187016",
+     "price": 3.9
+    },
+    {
+     "name": "S4 SUPER S M AKT SPM [BK]",
+     "price": 9.9
+    },
+    {
+     "name": "SUCCESS SPM ADD MATHS[BK]",
+     "price": 37.0
+    },
+    {
+     "name": "SUCCESS SPM SCI [BK]",
+     "price": 35.7
+    }
+   ],
+   "note": "prices are before discounts; Oxford-Coin Box line has no price and is omitted"
+  },
+  "receipt_143": {
+   "file": "X51005568866.jpg",
+   "sha256": "54453ac23ff461d4c2f57e5aee4e4aca5c68febf7779f42d587c7290f08d6af9",
+   "split": "test_c",
+   "store_name": "POPULAR BOOK CO. (M) SDN BHD",
+   "date": "2017-08-20",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 5.05,
+   "items": [
+    {
+     "name": "H'MAN GLASS PAPER",
+     "price": 5.6
+    }
+   ],
+   "note": "Member discount -0.56 applied after item line."
+  },
+  "receipt_144": {
+   "file": "X51005568880.jpg",
+   "sha256": "08f9358fd75ead9877c4f704024ed1eb162e6ece578803b784074eca8c03dbfb",
+   "split": "test_c",
+   "store_name": "MR.D.I.Y(M)SDN BHD",
+   "date": "2017-09-19",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 15.9,
+   "items": [
+    {
+     "name": "TOILET BRUSH 47-2311",
+     "price": 2.7
+    },
+    {
+     "name": "CEMENT KN BLK-2",
+     "price": 1.6
+    },
+    {
+     "name": "HSS TWIST DRILL 5.5*",
+     "price": 3.3
+    },
+    {
+     "name": "HSS TWIST DRILL 6*1",
+     "price": 3.3
+    },
+    {
+     "name": "CURTAIN STRAPS",
+     "price": 5.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_145": {
+   "file": "X51005568881.jpg",
+   "sha256": "d7bfcb8d418724f9680b528186d249c98860fa60a1d452e2b7956b6c4685768d",
+   "split": "test",
+   "store_name": "HON HWA HARDWARE TRADING",
+   "date": "2017-09-21",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 10.4,
+   "items": [
+    {
+     "name": "3/4\" ALUMINIUM ROD",
+     "price": 5.4
+    },
+    {
+     "name": "PVC WALLPLUG (50PCS)",
+     "price": 5.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_146": {
+   "file": "X51005568884.jpg",
+   "sha256": "86d87b54d62426eaf14765ea4ab932b3ef90f98d27b3ad0235eae9786c3d2acf",
+   "split": "test_c",
+   "store_name": "MR. D.I.Y. SDN BHD",
+   "date": "2017-11-24",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 3.9,
+   "items": [
+    {
+     "name": "BATTERY LR03-4B AAA 4 PCS",
+     "price": 3.9
+    }
+   ],
+   "note": ""
+  },
+  "receipt_147": {
+   "file": "X51005568885.jpg",
+   "sha256": "cface2e4689b72239379584bc66249cb996baecccd5b966da43532c417c4c589",
+   "split": "test_b",
+   "store_name": "EVERGREEN LIGHT SDN BHD",
+   "date": "2017-07-10",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 56.0,
+   "items": [
+    {
+     "name": "PROSMK 10W LED STICK",
+     "price": 52.84
+    }
+   ],
+   "note": "Dot-matrix font: S resembles 8. Item price is before GST."
+  },
+  "receipt_149": {
+   "file": "X51005568889.jpg",
+   "sha256": "89840195ece552a6c8b3007ad20eb2e992d530aff324e653288726427a56484b",
+   "split": "test_b",
+   "store_name": "HON HWA HARDWARE TRADING",
+   "date": "2017-02-11",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 19.6,
+   "items": [
+    {
+     "name": "3/4\" ALUMINIUM ROD",
+     "price": 19.6
+    }
+   ],
+   "note": "Left edge of quantity slightly cropped"
+  },
+  "receipt_150": {
+   "file": "X51005568890.jpg",
+   "sha256": "c5e620f8e345e90e3435cf3c250574848847f8e35d28919bf0a8c1b515d6c80a",
+   "split": "test",
+   "store_name": "HON HWA HARDWARE TRADING",
+   "date": "2017-01-05",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 5.0,
+   "items": [
+    {
+     "name": "PVC WALLPLUG (50PCS)",
+     "price": 5.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_151": {
+   "file": "X51005568891.jpg",
+   "sha256": "039e25ae40cf9ea069037dd48acef238e8cbe1f19f23cbb9ed3ccbb417e21bbc",
+   "split": "test_b",
+   "store_name": "HON HWA HARDWARE TRADING",
+   "date": "2017-02-08",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 277.0,
+   "items": [
+    {
+     "name": "1\" TOWEL ROD BRACKET(END)",
+     "price": 12.0
+    },
+    {
+     "name": "3/4\" TOWEL ROD BRACKET",
+     "price": 8.0
+    },
+    {
+     "name": "3/4\"TOWEL ROD BRACKET(END)",
+     "price": 20.0
+    },
+    {
+     "name": "3/4\"TOWEL ROD BRACKET(ROUND)",
+     "price": 22.0
+    },
+    {
+     "name": "25MM X 10 WALL PLUG",
+     "price": 3.5
+    },
+    {
+     "name": "SANDFLEX SAW BLADE 18T",
+     "price": 4.5
+    },
+    {
+     "name": "SCREW",
+     "price": 7.0
+    },
+    {
+     "name": "3/4\" V BRACKET",
+     "price": 7.5
+    },
+    {
+     "name": "1\" S/STEEL ROD",
+     "price": 94.8
+    },
+    {
+     "name": "3/4\" ALUMINIUM ROD",
+     "price": 98.6
+    }
+   ],
+   "note": "Items sum 277.90 less 0.90 discount"
+  },
+  "receipt_152": {
+   "file": "X51005568892.jpg",
+   "sha256": "1fd8ba278f29651d3d6af7e35da5f529594525ac182ded4b658b1c34f2284384",
+   "split": "test",
+   "store_name": "EVERGREEN LIGHT SDN BHD",
+   "date": "2017-09-18",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 26.0,
+   "items": [
+    {
+     "name": "PROSMK 10W LED STICK",
+     "price": 24.52
+    }
+   ],
+   "note": "dot-matrix print; item price is before GST"
+  },
+  "receipt_153": {
+   "file": "X51005568894.jpg",
+   "sha256": "161d345ede5d2866f0a0b17e0eff8a3d1e158e783671f5aaa542927ed7f8e56c",
+   "split": "test_b",
+   "store_name": "VIVOPAC MARKETING SDN BHD",
+   "date": "2017-01-17",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 46.65,
+   "items": [
+    {
+     "name": "PP - 14x20 0.04mm",
+     "price": 14.6
+    },
+    {
+     "name": "PP - 16x26 0.04mm",
+     "price": 14.6
+    },
+    {
+     "name": "24 x 28 (75HT) Red",
+     "price": 6.0
+    },
+    {
+     "name": "26 x 33 (85HT) Red",
+     "price": 8.0
+    },
+    {
+     "name": "1 OPP Tapes",
+     "price": 0.8
+    }
+   ],
+   "note": "Item prices are before GST"
+  },
+  "receipt_154": {
+   "file": "X51005568895.jpg",
+   "sha256": "d12f3bd1eb062b78c4451badfdc888cca90a13197f5dec9f365c00feadf3023c",
+   "split": "test_c",
+   "store_name": "VIVOPAC MARKETING SDN BHD",
+   "date": "2017-09-13",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 52.45,
+   "items": [
+    {
+     "name": "Stretch Film (100mmx120m)",
+     "price": 4.5
+    },
+    {
+     "name": "PP - 16x26 0.04mm",
+     "price": 15.0
+    },
+    {
+     "name": "PP - 14x20 0.04mm",
+     "price": 30.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_155": {
+   "file": "X51005568898.jpg",
+   "sha256": "8ffcb308f9473134977aadb079238c91365b42ae5a6bf39686f2284a6775f62a",
+   "split": "test",
+   "store_name": "VIVOPAC MARKETING SDN BHD",
+   "date": "2017-05-30",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 18.8,
+   "items": [
+    {
+     "name": "9 x 13 (10A)",
+     "price": 0.75
+    },
+    {
+     "name": "26 x 33 (85HT) Red",
+     "price": 8.0
+    },
+    {
+     "name": "24 x 28 (75HT) Red",
+     "price": 6.0
+    },
+    {
+     "name": "Price Label (PLAIN)",
+     "price": 3.0
+    }
+   ],
+   "note": "item prices exclude GST"
+  },
+  "receipt_157": {
+   "file": "X51005568900.jpg",
+   "sha256": "a34ed1d668aaa0632c806356dfa2cdbd1f19a7202c91fcae8a6a2a131a81df22",
+   "split": "test",
+   "store_name": "MR. D.I.Y. SDN BHD",
+   "date": "2017-12-28",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 9.9,
+   "items": [
+    {
+     "name": "PADLOCK ST-P6150 50MM",
+     "price": 9.9
+    }
+   ],
+   "note": ""
+  },
+  "receipt_159": {
+   "file": "X51005568913.jpg",
+   "sha256": "8459db26c02627043fcfea06a879e91b58445ee065984c687bfd256d68a12c18",
+   "split": "test_b",
+   "store_name": "IKANO HANDEL SDN BHD",
+   "date": "2017-07-27",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 538.0,
+   "items": [
+    {
+     "name": "BOSTRAK WRD 80X50X18",
+     "price": 538.0
+    }
+   ],
+   "note": "Header also shows IKEA Cheras"
+  },
+  "receipt_160": {
+   "file": "X51005568914.jpg",
+   "sha256": "e7523630041e39c1a182e14f495ee5b52f2461e095f46c4d97f7ca289b77065d",
+   "split": "test",
+   "store_name": "IKANO HANDEL SDN BHD",
+   "date": "2017-08-09",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 99.8,
+   "items": [
+    {
+     "name": "BAGIS COAT-HANGER CH",
+     "price": 9.8
+    },
+    {
+     "name": "TEODORES CH",
+     "price": 90.0
+    }
+   ],
+   "note": "header also prints IKEA Cheras"
+  },
+  "receipt_162": {
+   "file": "X51005577192.jpg",
+   "sha256": "2b281bdbeb00ce5e5dac4c7a306eb201d4d57b47791db71e18ddab86ceebfa27",
+   "split": "test_b",
+   "store_name": "FY EAGLE ENTERPRISE",
+   "date": "2017-12-04",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 7.0,
+   "items": [
+    {
+     "name": "TAPE OPP 48MMX80Y CLEAR(B.FY)-ECS",
+     "price": 7.0
+    }
+   ],
+   "note": ""
+  },
+  "receipt_163": {
+   "file": "X51005582745.jpg",
+   "sha256": "8e6c88ca513537d221cd2125c8cdd0661c3ec3ba1297abc99ab57738f4296cb7",
+   "split": "test_b",
+   "store_name": "MODERN DEPOT SDN BHD",
+   "date": "2016-12-04",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 150.0,
+   "items": [
+    {
+     "name": "STEL670 HEATGUN 2000W \"STANLEY\"",
+     "price": 141.51
+    }
+   ],
+   "note": "Item price is before GST"
+  },
+  "receipt_164": {
+   "file": "X51005587254.jpg",
+   "sha256": "9c1ec2a22a99cacf60a2a997f8b11fd2a118a8749fb2d447de59a9074d3441bd",
+   "split": "test",
+   "store_name": "TRI SHAAS SDN BHD",
+   "date": "2017-03-13",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 5.0,
+   "items": [
+    {
+     "name": "EVEREADY BAT H/D 1015 SW4 AA",
+     "price": 5.0
+    }
+   ],
+   "note": "header also prints MYDIN MART SRI MUDA"
+  },
+  "receipt_165": {
+   "file": "X51005587261.jpg",
+   "sha256": "3dc8622554fae18daeef4aedb288a37539cb9720f22f2d4823c5cc3927ceb903",
+   "split": "test_b",
+   "store_name": "CHOP YEW LIAN",
+   "date": "2017-03-23",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 30.0,
+   "items": [
+    {
+     "name": "V-Power 97",
+     "price": 30.0
+    }
+   ],
+   "note": "Shell station pre-authorisation slip, marked not the final fiscal receipt"
+  },
+  "receipt_166": {
+   "file": "X51005587267.jpg",
+   "sha256": "7940289838d7480ec532ca0ab3b594995a476588008703d6609e9c3950bb5920",
+   "split": "test_b",
+   "store_name": "TRI SHAAS SDN BHD",
+   "date": "2017-02-04",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 85.1,
+   "items": [
+    {
+     "name": "MYCLIP BINDER CLIP 12S 25MM 12S",
+     "price": 2.0
+    },
+    {
+     "name": "MYCLIP BINDER CLIP 15MM 12S",
+     "price": 24.0
+    },
+    {
+     "name": "MYCLIP BINDER CLIP 15MM 12S",
+     "price": 10.0
+    },
+    {
+     "name": "PARTNER E/LOPE 4.5INX9.5IN W4292",
+     "price": 4.4
+    },
+    {
+     "name": "QUALITY LETTER TRAY LT-1196-MIX",
+     "price": 44.7
+    }
+   ],
+   "note": "Header logo MYDIN (MYDIN MART SRI MUDA). Unit codes EA/CS omitted from names."
+  },
+  "receipt_167": {
+   "file": "X51005605284.jpg",
+   "sha256": "98aef8c42ada418a5c8aa1976e2e5c9df07805541081f7ac31bf9368cf65c523",
+   "split": "test_b",
+   "store_name": "ADVANCO COMPANY",
+   "date": "2018-03-23",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 83.0,
+   "items": [
+    {
+     "name": "FUJI XEROX EVERYDAY A4 70GSM",
+     "price": 55.0
+    },
+    {
+     "name": "CANON PG-47BK E400 BLACK FINE",
+     "price": 29.0
+    }
+   ],
+   "note": "Item names truncated on the receipt. Separate 1.00 discount line."
+  },
+  "receipt_168": {
+   "file": "X51005605285.jpg",
+   "sha256": "0da4db4f9b6675bf3a3374f2524a49705acee8a7f894ab4879e64c4dd0e2df84",
+   "split": "test",
+   "store_name": "AEON CO. (M) BHD",
+   "date": "2018-03-22",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 5.9,
+   "items": [
+    {
+     "name": "WET TISSUE 150S",
+     "price": 5.9
+    }
+   ],
+   "note": "handwritten mark ignored"
+  },
+  "receipt_169": {
+   "file": "X51005605286.jpg",
+   "sha256": "8d5637cf21c56104f33effd6efa1e464321a38e576b91016d78322561ea79914",
+   "split": "test_b",
+   "store_name": "AEON CO. (M) BHD",
+   "date": "2018-02-09",
+   "date_ambiguous": true,
+   "currency": "MYR",
+   "total_amount": 5.9,
+   "items": [
+    {
+     "name": "STERILE FILTRAT",
+     "price": 5.9
+    }
+   ],
+   "note": "Punch hole covers the quantity"
+  },
+  "receipt_170": {
+   "file": "X51005605287.jpg",
+   "sha256": "e6349887bb90548cbb91656230944b061e0d7435cce037de1826fbff09aa09d3",
+   "split": "test_b",
+   "store_name": "AEON CO. (M) BHD",
+   "date": "2018-03-14",
+   "date_ambiguous": false,
+   "currency": "MYR",
+   "total_amount": 12.25,
+   "items": [
+    {
+     "name": "TOPVALU FLOOR C",
+     "price": 6.65
+    },
+    {
+     "name": "CIF REGULAR 50",
+     "price": 5.6
+    }
+   ],
+   "note": ""
+  }
+ }
+}

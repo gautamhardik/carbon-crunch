@@ -1,0 +1,35 @@
+/* Graphics are laid out for 1920 by 1080 and shown over a page that is 1440 wide. */
+#film { position: fixed; left: 0; top: 0; width: 1920px; height: 1080px; transform: scale(0.75); transform-origin: 0 0; z-index: 50; pointer-events: none; overflow: hidden; font-family: "Bricolage Grotesque Variable", sans-serif; color: #fff; }
+#film .cursor { position: absolute; left: 0; top: 0; width: 46px; height: 46px; margin: -6px 0 0 -8px; z-index: 9; filter: drop-shadow(0 5px 6px rgb(6 12 80 / 0.4)); }
+#film .ripple { position: absolute; width: 90px; height: 90px; margin: -45px; border: 5px solid #f3ff3d; border-radius: 50%; }
+#film .wipe { position: absolute; inset: -8% -6%; display: grid; place-items: center; z-index: 8; }
+#film .wipe b { font-weight: 800; font-size: 21rem; letter-spacing: -0.055em; line-height: 0.85; white-space: nowrap; }
+#film .cap { position: absolute; font-weight: 800; letter-spacing: -0.04em; line-height: 0.95; z-index: 4; }
+#film .cap span.w { display: inline-block; white-space: pre; }
+#film .hl span.w { background: #f3ff3d; color: #12143a; padding: 0.02em 0.16em 0.12em; margin-right: -0.02em; }
+#film .eq { font: 700 45px/1 "Martian Mono Variable", monospace; letter-spacing: -0.07em; }
+#film .form { font: 700 74px/1 "Martian Mono Variable", monospace; letter-spacing: -0.06em; padding: 52px 56px 60px; }
+#film .slipcard { position: absolute; background: #fbfbf8; color: #12143a; z-index: 5; padding: 46px 44px 52px;
+  mask: linear-gradient(#000 0 0) 0 50% / 100% calc(100% - 22px) no-repeat, conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) 50% 0 / 26px 13px repeat-x, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 100% / 26px 13px repeat-x; }
+#film .term { font: 500 23px/1.62 "Martian Mono Variable", monospace; white-space: pre; letter-spacing: -0.03em; }
+#film .term i { font-style: normal; color: #1f35d1; font-weight: 700; }
+#film .term u { text-decoration: none; background: #f3ff3d; box-shadow: 0 0 0 5px #f3ff3d; }
+#film .phone { position: absolute; width: 430px; height: 884px; padding: 20px; border-radius: 66px; background: #0b1240; box-shadow: 0 50px 90px rgb(5 10 80 / 0.55), inset 0 0 0 3px #3346d8; z-index: 5; }
+#film .phone iframe { width: 390px; height: 844px; border: 0; border-radius: 48px; background: #1f35d1; }
+#film .grid { position: absolute; display: grid; grid-template-columns: repeat(10, 104px); gap: 18px; z-index: 4; }
+#film .grid div { height: 128px; background: #fbfbf8; border-radius: 4px; display: grid; place-items: center; font-size: 74px; font-weight: 800; color: #0b7d4c; }
+#film .note { position: absolute; font-weight: 600; font-size: 34px; line-height: 1.3; z-index: 4; }
+body.bare #stage { visibility: hidden; }
+.stagehand { visibility: hidden !important; }
+#film .held { position: absolute; left: 0; top: 0; width: 230px; height: 340px; overflow: hidden; background: #fbfbf8; border-radius: 6px; box-shadow: 0 18px 40px rgb(10 14 60 / 0.35); display: grid; place-items: center; }
+#film .held img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+#film .held b { font: 700 30px/1 "Martian Mono Variable", monospace; letter-spacing: -0.06em; color: #12143a; }
+#film .picker { position: absolute; left: 300px; top: 150px; width: 1320px; padding: 34px 40px 36px; border-radius: 28px; background: #fbfbf8; color: #12143a; box-shadow: 0 60px 120px rgb(5 10 80 / 0.55); z-index: 5; }
+#film .picker header { position: static; display: block; padding: 0; font: 800 46px/1 "Bricolage Grotesque Variable", sans-serif; letter-spacing: -0.03em; }
+#film .picker > div { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin: 30px 0; }
+#film .picker figure { position: relative; margin: 0; padding: 12px; border-radius: 16px; background: #e6e8f4; }
+#film .picker img { display: block; width: 100%; height: 480px; object-fit: cover; object-position: top; border-radius: 8px; }
+#film .picker figcaption { margin-top: 12px; font: 600 21px/1.2 "Martian Mono Variable", monospace; letter-spacing: -0.06em; text-align: center; }
+#film .picker figure.on { background: #f3ff3d; }
+#film .picker figure.on::after { content: attr(data-n); position: absolute; right: -14px; top: -14px; width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center; background: #1f35d1; color: #fff; font: 800 34px/1 "Bricolage Grotesque Variable", sans-serif; }
+#film .picker button { display: block; margin-left: auto; padding: 18px 54px 20px; border: 0; border-radius: 99px; background: #1f35d1; color: #fff; font: 700 32px/1 "Bricolage Grotesque Variable", sans-serif; }
