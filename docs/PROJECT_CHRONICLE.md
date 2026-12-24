@@ -58,6 +58,7 @@
 | Cached OCR text for the benchmark | `evaluation/ocr/` | regenerate with `--fresh-ocr` |
 | Accuracy floors used by the tests | `evaluation/floors.json` | live |
 | Version 1 code, outputs, notebooks | `archive/` | superseded |
+| README graphics | `docs/media/` (`make.mjs` and `cards.html` draw the stills; clips are cut from `film/` scenes) | live |
 | Public app | https://uncrumple-ashy.vercel.app (Vercel project `uncrumple`, open to anyone, user's decision) | live, checked in a browser |
 | Container image `receipt-reader:local` | local Docker only | tested; predates the photo-shrinking change, rebuild before use |
 | Demo film and captions | `film/out/uncrumple.mp4`, `uncrumple.vtt` | final; 194.8 s, 1920x1080, 60 fps, 88.4 MB; not in git (`film/out/` is ignored) |
@@ -146,6 +147,11 @@ python film/mix.py film/out film/out/uncrumple.mp4
 ```
 
 ## 13. Session Log (newest first; keep ~10, older → archive)
+### S-2026-12-24d — README redesign
+- **Intent:** the user asked for an impressive, visual README.
+- **Changes:** `~` `README.md` rewritten around animated clips, screenshots, an accuracy chart and a steps strip; `+` `docs/media/` (5.5 MB).
+- **Decisions:** only fictional sample receipts appear in the graphics, because the licence of the real ones is unknown. The chart reads the current figures from `evaluation/sealed_test_run_3.json`; the version 1 figures are from E11. The accepted-with-errors figure (3 of 18) stays visible, not folded away.
+
 ### S-2026-12-24c — GitHub and Vercel
 - **Intent:** the user asked to commit and push everything and to deploy the app on Vercel.
 - **Changes:** `+` `app.py`, `vercel.json`, `.vercelignore`, `.python-version`, `web/src/shrink.ts`, `tests/test_hosted_entry.py`; `~` `web/src/main.ts`, `pyproject.toml`, `.gitignore`, `README.md`. Commits on the branch: `4579d08` (rebuild), `9ed6190` (Vercel).
