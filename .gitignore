@@ -54,3 +54,6 @@ htmlcov/
 .ruff_cache/
 node_modules/
 /film/out/
+
+.vercel
+.env*

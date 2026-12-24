@@ -4,6 +4,8 @@ Drop in a photo of a receipt. Uncrumple reads it, shows on the paper where each 
 proves the total against the rest of the receipt. When the receipt does not back a value up, it asks you
 to check instead of guessing.
 
+**Try it: https://uncrumple-ashy.vercel.app**
+
 It runs offline on a CPU. There is a 3D web app, an HTTP API and a command line tool.
 
 ## Quick start
@@ -134,6 +136,15 @@ docker run -p 8000:8000 -e RECEIPT_READER_API_KEY=choose-a-long-random-value rec
 ```
 
 The server speaks plain HTTP. Put it behind a proxy that provides HTTPS and rate limiting before exposing it.
+
+### Vercel
+
+`app.py`, `vercel.json` and `.vercelignore` deploy the app to Vercel with `vercel deploy --prod`. Only the app
+is uploaded; the receipt images are not. Set `RECEIPT_READER_API_KEY`, or `RECEIPT_READER_ALLOW_ANONYMOUS=1` to
+let anyone with the address use it, otherwise it refuses to start. The public link above allows anyone.
+
+Vercel refuses uploads above 4.5 MB. The web app shrinks larger photos in the browser first; direct API calls
+have to stay below that size. The first visit after a quiet period takes several seconds longer.
 
 ## Development
 

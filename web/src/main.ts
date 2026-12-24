@@ -9,6 +9,7 @@ import * as ledger from "./ledger";
 import { intro, Kick, letters, mark } from "./logo";
 import { HIGHLIGHT, Paper, RED, STAMP_AT } from "./paper";
 import { Confetti, painted, ribbon, Spike, Stamp, Till } from "./props";
+import { shrink } from "./shrink";
 import { play, toggleSound } from "./sound";
 import { animate, calm, ease, mix, wait } from "./tween";
 import { FLOOR, World, type Place } from "./world";
@@ -212,7 +213,7 @@ async function next(): Promise<void> {
 }
 
 async function read({ blob, name, from }: { blob: Blob; name: string; from?: THREE.Vector3 }): Promise<void> {
-  const reading = readReceipt(blob, name);
+  const reading = shrink(blob).then((small) => readReceipt(small, name));
   reading.catch(() => {}); // handled below, after the opening animation
   let picture: ImageBitmap | undefined;
   try {

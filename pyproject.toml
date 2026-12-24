@@ -32,6 +32,9 @@ path = "src/receipt_reader/__init__.py"
 [tool.hatch.build.targets.sdist]
 include = ["src", "README.md", "pyproject.toml"]
 
+[tool.vercel]
+entrypoint = "app:app"
+
 [tool.ruff]
 line-length = 110
 extend-exclude = ["archive"]
@@ -44,6 +47,7 @@ ignore = [
 ]
 
 [tool.ruff.lint.per-file-ignores]
+"app.py" = ["E402"]  # the package is found only after the path is set
 "tests/*" = ["S"]
 "scripts/*" = ["S311"]  # seeded randomness for drawing
 "film/*" = ["S603", "S607"]  # runs the local ffmpeg on files it made itself
