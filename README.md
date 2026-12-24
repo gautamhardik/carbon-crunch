@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gautamhardik/carbon-crunch/actions/workflows/ci.yml"><img src="https://github.com/gautamhardik/carbon-crunch/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI status" /></a>
+  <a href="https://github.com/gautamhardik/uncrumple/actions/workflows/ci.yml"><img src="https://github.com/gautamhardik/uncrumple/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI status" /></a>
   <img src="https://img.shields.io/badge/python-3.11+-1f35d1" alt="Python 3.11 or newer" />
   <img src="https://img.shields.io/badge/runs-offline%20on%20a%20CPU-1f35d1" alt="Runs offline on a CPU" />
   <img src="https://img.shields.io/badge/three.js-3D%20app-1f35d1" alt="3D app made with Three.js" />
@@ -61,7 +61,7 @@ closing it clears them.
 You need [uv](https://docs.astral.sh/uv/) and Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/gautamhardik/carbon-crunch.git uncrumple
+git clone https://github.com/gautamhardik/uncrumple.git
 cd uncrumple
 uv sync
 uv run receipt-reader serve      # the app, at http://127.0.0.1:8000

@@ -18,7 +18,7 @@
 | Item | Value |
 | :--- | :--- |
 | Goal | Receipt data extraction with a trustworthy review gate |
-| Repository | https://github.com/gautamhardik/carbon-crunch |
+| Repository | https://github.com/gautamhardik/uncrumple |
 | Success metric | (1) wrong receipts among those accepted without review, target 0; (2) share accepted; (3) field accuracy. Definitions in `src/receipt_reader/evaluation.py` |
 | Constraints | CPU only, offline, about 4-5 s per receipt |
 
@@ -104,7 +104,7 @@
 - Internal agreement on the receipt (payment minus change, subtotal plus tax) separates right totals from wrong ones better than OCR scores do.
 
 ## 11. Known Issues & Uncertainties
-- The name Uncrumple was checked for existing products and npm/PyPI packages only, not for trademarks. The GitHub repository still has the old name.
+- The name Uncrumple was checked for existing products and npm/PyPI packages only, not for trademarks. The GitHub repository was renamed from `carbon-crunch` to `uncrumple`; the local folder keeps the old name.
 - `archive/` still contains the old company name.
 - Labels have had one pass only [UNVERIFIED by a second person].
 - CVE-2026-137940 (Pillow 13.0.0) has no fixed release. It needs `ImageMath` division, which this project does not use. CI ignores that one id.
@@ -150,7 +150,8 @@ python film/mix.py film/out film/out/uncrumple.mp4
 ### S-2026-12-24d — README redesign
 - **Intent:** the user asked for an impressive, visual README.
 - **Changes:** `~` `README.md` rewritten around animated clips, screenshots, an accuracy chart and a steps strip; `+` `docs/media/` (5.5 MB).
-- **Results:** viewed on GitHub in light mode, dark mode and at phone width, no broken images; 257 fast tests and all 7 CI jobs pass. Merged through https://github.com/gautamhardik/carbon-crunch/pull/2.
+- **Results:** viewed on GitHub in light mode, dark mode and at phone width, no broken images; 257 fast tests and all 7 CI jobs pass. Merged through https://github.com/gautamhardik/uncrumple/pull/2.
+- **Repository renamed** from `carbon-crunch` to `uncrumple` at the user's request; README and chronicle links updated, old address redirects.
 - **GitHub About box:** description, website (the live app) and 10 topics set at the user's request.
 - **Decisions:** only fictional sample receipts appear in the graphics, because the licence of the real ones is unknown. The chart reads the current figures from `evaluation/sealed_test_run_3.json`; the version 1 figures are from E11. The accepted-with-errors figure (3 of 18) stays visible, not folded away.
 
@@ -160,7 +161,7 @@ python film/mix.py film/out film/out/uncrumple.mp4
 - **Results (command output):** bundle 400 MB of 500 MB allowed. Preview: about 5 s per receipt, 11.9 s for a 12-megapixel photo. Public site: page, three uploads and the report correct in a browser with no errors; a 6.6 MB photo was shrunk and read correctly; receipt images and source files return 404. 257 fast tests pass.
 - **Problem & cause:** Vercel refuses request bodies above 4.5 MB, so large photos are now reduced in the browser before upload.
 - **Decisions:** open access chosen by the user. The app refuses to start unless access is set on purpose.
-- **State at the end:** merged through https://github.com/gautamhardik/carbon-crunch/pull/1 at the user's request. First CI run (51548290907): 7 jobs passed (tests on Windows and Linux with Python 3.11 and 3.13, audit, web, container). The temporary preview bypass token was revoked and the local server stopped.
+- **State at the end:** merged through https://github.com/gautamhardik/uncrumple/pull/1 at the user's request. First CI run (51548290907): 7 jobs passed (tests on Windows and Linux with Python 3.11 and 3.13, audit, web, container). The temporary preview bypass token was revoked and the local server stopped.
 - **Known limits:** no rate limiting in front of the public app. The container image predates `shrink.ts`; rebuild before using it. Vercel is not connected to GitHub, so a push does not redeploy.
 
 ### S-2026-12-24b — Real receipts in the film
