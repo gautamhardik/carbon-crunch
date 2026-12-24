@@ -150,6 +150,7 @@ python film/mix.py film/out film/out/uncrumple.mp4
 ### S-2026-12-24d — README redesign
 - **Intent:** the user asked for an impressive, visual README.
 - **Changes:** `~` `README.md` rewritten around animated clips, screenshots, an accuracy chart and a steps strip; `+` `docs/media/` (5.5 MB).
+- **Results:** viewed on GitHub in light mode, dark mode and at phone width, no broken images; 257 fast tests and all 7 CI jobs pass. Merged through https://github.com/gautamhardik/carbon-crunch/pull/2.
 - **Decisions:** only fictional sample receipts appear in the graphics, because the licence of the real ones is unknown. The chart reads the current figures from `evaluation/sealed_test_run_3.json`; the version 1 figures are from E11. The accepted-with-errors figure (3 of 18) stays visible, not folded away.
 
 ### S-2026-12-24c — GitHub and Vercel
