@@ -56,6 +56,11 @@ item added together. If nothing on the receipt agrees with the total, it goes to
 It also works with a keyboard, with reduced motion and without WebGL. Filed receipts live in the page only, so
 closing it clears them.
 
+
+
+https://github.com/user-attachments/assets/676f6b35-6e59-4ffe-8c28-e91c65000b25
+
+
 ## Run it yourself
 
 You need [uv](https://docs.astral.sh/uv/) and Python 3.11 or newer.
