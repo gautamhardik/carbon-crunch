@@ -151,7 +151,7 @@ python film/mix.py film/out film/out/uncrumple.mp4
 - **Intent:** the user asked for an impressive, visual README.
 - **Changes:** `~` `README.md` rewritten around animated clips, screenshots, an accuracy chart and a steps strip; `+` `docs/media/` (5.5 MB).
 - **Results:** viewed on GitHub in light mode, dark mode and at phone width, no broken images; 257 fast tests and all 7 CI jobs pass. Merged through https://github.com/gautamhardik/uncrumple/pull/2.
-- **Repository renamed** from `carbon-crunch` to `uncrumple` at the user's request; README and chronicle links updated, old address redirects.
+- **Repository renamed** from `carbon-crunch` to `uncrumple` at the user's request; README and chronicle links updated, old address redirects. Checked afterwards: 257 fast tests pass, the CI badge and live app respond (HTTP 200).
 - **GitHub About box:** description, website (the live app) and 10 topics set at the user's request.
 - **Decisions:** only fictional sample receipts appear in the graphics, because the licence of the real ones is unknown. The chart reads the current figures from `evaluation/sealed_test_run_3.json`; the version 1 figures are from E11. The accepted-with-errors figure (3 of 18) stays visible, not folded away.
 
