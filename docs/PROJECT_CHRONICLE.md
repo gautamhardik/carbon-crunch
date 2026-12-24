@@ -149,10 +149,11 @@ python film/mix.py film/out film/out/uncrumple.mp4
 ## 13. Session Log (newest first; keep ~10, older → archive)
 ### S-2026-12-24c — GitHub and Vercel
 - **Intent:** the user asked to commit and push everything and to deploy the app on Vercel.
-- **Changes:** `+` `app.py`, `vercel.json`, `.vercelignore`, `.python-version`, `web/src/shrink.ts`, `tests/test_hosted_entry.py`; `~` `web/src/main.ts`, `pyproject.toml`, `.gitignore`, `README.md`. First commit on the branch: `4579d08`.
+- **Changes:** `+` `app.py`, `vercel.json`, `.vercelignore`, `.python-version`, `web/src/shrink.ts`, `tests/test_hosted_entry.py`; `~` `web/src/main.ts`, `pyproject.toml`, `.gitignore`, `README.md`. Commits on the branch: `4579d08` (rebuild), `9ed6190` (Vercel).
 - **Results (command output):** bundle 400 MB of 500 MB allowed. Preview: about 5 s per receipt, 11.9 s for a 12-megapixel photo. Public site: page, three uploads and the report correct in a browser with no errors; a 6.6 MB photo was shrunk and read correctly; receipt images and source files return 404. 257 fast tests pass.
 - **Problem & cause:** Vercel refuses request bodies above 4.5 MB, so large photos are now reduced in the browser before upload.
 - **Decisions:** open access chosen by the user. The app refuses to start unless access is set on purpose.
+- **State at the end:** branch pushed, `master` unchanged, no pull request yet. CI runs only on `master` and pull requests, so it has not run. The temporary preview bypass token was revoked and the local server stopped.
 - **Known limits:** no rate limiting in front of the public app. The container image predates `shrink.ts`; rebuild before using it. Vercel is not connected to GitHub, so a push does not redeploy.
 
 ### S-2026-12-24b — Real receipts in the film
