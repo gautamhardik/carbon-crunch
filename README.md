@@ -31,8 +31,8 @@
 
 ## Three facts, one answer
 
-Most scanners hand you a number. Uncrumple shows why the number is right. Cash minus change, subtotal plus tax,
-and every item added up all have to point at the same total.
+Most scanners hand you a number. Uncrumple shows what backs it up: cash minus change, subtotal plus tax, and every
+item added together. If nothing on the receipt agrees with the total, it goes to you.
 
 <img src="docs/media/proof.webp" width="100%" alt="Threads tie the total on a receipt to the cash and change, the subtotal and tax, and the items. Each sum comes to 36.45, and a stamp says Adds up" />
 
